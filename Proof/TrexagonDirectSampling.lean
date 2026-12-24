@@ -1,0 +1,11 @@
+module
+
+public import TrexagonCompat
+public import TrexagonDirectSamplingOuterNegative
+public import TrexagonDirectSamplingOuterPositive
+public import TrexagonDirectSamplingMiddleLow
+public import TrexagonDirectSamplingOuterSector
+
+@[expose] public section
+
+end

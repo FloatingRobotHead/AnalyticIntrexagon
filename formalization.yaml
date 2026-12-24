@@ -1,0 +1,76 @@
+version: v0.4
+project:
+  name: The analytic Intrexagon theorem
+  description: Every nontrivial regular real-analytic knot in three-dimensional Euclidean space contains
+    six distinct points in cyclic order whose consecutive straight segments, including the closing segment,
+    form an embedded trefoil of either handedness.
+  authors:
+  - Gabriel Galileo Aiden
+  - Aviva Presser Aiden
+  - Erez Lieberman Aiden
+  - Jessica Alsing
+  - Jason Cantarella
+  - Vinícius Contessoto
+  - Gabrielle S. Dewson
+  - Olga Dudchenko
+  - Victoria Flores
+  - Dreyanah Fox
+  - Dimos Gkountaroulis
+  - Isha Kalpaguri
+  - Angel Mendieta
+  - Guy Nir
+  - Ronaldo J. Oliveira
+  - José N. Onuchic
+  - Ashna Shrestha
+  - Aditi Singh
+  - De Witt L. Sumners
+  - Yu-Hsiu Wang
+  - David Weisz
+  - Katharine Yao
+  responsible_maintainers:
+  - Gabriel Galileo Aiden
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.GT
+  msc2020:
+  - 57K10
+sources:
+- title: Inscribed trefoils in analytic knots
+  type: original-proof
+  relationship: other
+  note: The original analytic Intrexagon proof developed by this project. The fixed-return formalization
+    reuses earlier project preparation results; the exact regularity and ambient-isotopy conventions are
+    stated in Challenge.lean.
+- title: Inscribed Trefoil Knots
+  authors:
+  - Cole Hugelmeyer
+  id: arXiv:1804.09818
+  relationship: background
+  note: Background for the inscribed-trefoil question; not a formal proof dependency.
+automation:
+  methods:
+  - method: agent
+    tool_setup: AI-assisted proof development, Lean formalization, and submission packaging under the
+      authors' direction.
+  notes: 'The initial concept came from a biological collaboration in which we investigated
+
+    how frequently inscribed hexagonal trefoils appear in knots, with the goal of
+
+    developing methods to identify knotting in cellular genomes. As part of this
+
+    work, we searched online knot databases and found that every nontrivial knot
+
+    we examined contained an inscribed hexagonal trefoil. We then used Claude
+
+    Fable, ChatGPT Astra 6.2, and ChatGPT Astra 6.3 to develop proofs and formalize
+
+    them in Lean. Early versions combined arguments by the authors and ChatGPT.
+
+    In later work, we used ChatGPT to develop substantive mathematical proofs
+
+    and formalize them. OpenAI Codex assisted with this submission package.'
+review:
+  status: Self-assessed. The source archive includes prior machine-verification evidence. Validation of
+    this submission package is recorded in VALIDATION.md; no independent human mathematical review is
+    asserted.
