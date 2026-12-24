@@ -2,6 +2,7 @@ module
 
 public import TrexagonCompat
 public import Trefoil.IncidenceRectangle
+public import Mathlib.Analysis.Calculus.Deriv.Prod
 
 @[expose] public section
 

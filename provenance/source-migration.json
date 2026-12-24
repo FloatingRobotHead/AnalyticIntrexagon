@@ -552,8 +552,11 @@
     {
       "module": "IntrexagonSecantCharts436",
       "source_sha256": "ed2c7324a7a3195a93d6350e19572a5dcbf932f97918581db87b1f50e33116c1",
-      "packaged_sha256": "e7854253614f2041e42a6702ad32246cbd45d21300e9e4d7b59cd8ae820fbb42",
-      "private_helper_compatibility": false
+      "packaged_sha256": "d6618c41e8718efc6a4ea6c0782fa593e00905a72b5353eee7e3c6ec8ebf29a9",
+      "private_helper_compatibility": false,
+      "added_imports": [
+        "Mathlib.Analysis.Calculus.Deriv.Prod"
+      ]
     },
     {
       "module": "IntrexagonSecantRectangle436",
@@ -1422,8 +1425,11 @@
     {
       "module": "Trefoil.IncidenceChart",
       "source_sha256": "e2c53443bb74f66b3cda2f066bf960b6da7e693ac50d1927f5613173d4bc45db",
-      "packaged_sha256": "accd3540973e1fea54117efc1c5b5897674b59affa88ba6b83aea4166d5fe4ff",
-      "private_helper_compatibility": false
+      "packaged_sha256": "b3d0196f5192e857b45cfe4b4c21bd3d8221662d2ebb05b33e032b1e9266808d",
+      "private_helper_compatibility": false,
+      "added_imports": [
+        "Mathlib.Analysis.Calculus.Deriv.Prod"
+      ]
     },
     {
       "module": "Trefoil.IncidenceRectangle",

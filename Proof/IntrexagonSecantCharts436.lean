@@ -2,6 +2,7 @@ module
 
 public import TrexagonCompat
 public import IntrexagonSecantRectangle436
+public import Mathlib.Analysis.Calculus.Deriv.Prod
 
 @[expose] public section
 

@@ -5,6 +5,9 @@ on:
     branches: [main, analytic-submission]
 permissions:
   contents: read
+concurrency:
+  group: analytic-palomar-preflight
+  cancel-in-progress: true
 jobs:
   palomar-preflight:
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@063828e4d5a13cb3a5f7a5f853b3c320e2d980dc
