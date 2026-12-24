@@ -53,23 +53,16 @@ automation:
   - method: agent
     tool_setup: AI-assisted proof development, Lean formalization, and submission packaging under the
       authors' direction.
-  notes: 'The initial concept came from a biological collaboration in which we investigated
-
+  notes: |-
+    The initial concept came from a biological collaboration in which we investigated
     how frequently inscribed hexagonal trefoils appear in knots, with the goal of
-
     developing methods to identify knotting in cellular genomes. As part of this
-
     work, we searched online knot databases and found that every nontrivial knot
-
     we examined contained an inscribed hexagonal trefoil. We then used Claude
-
     Fable, ChatGPT Astra 6.2, and ChatGPT Astra 6.3 to develop proofs and formalize
-
     them in Lean. Early versions combined arguments by the authors and ChatGPT.
-
     In later work, we used ChatGPT to develop substantive mathematical proofs
-
-    and formalize them. OpenAI Codex assisted with this submission package.'
+    and formalize them. OpenAI Codex assisted with this submission package.
 review:
   status: Self-assessed. The source archive includes prior machine-verification evidence. Validation of
     this submission package is recorded in VALIDATION.md; no independent human mathematical review is

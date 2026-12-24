@@ -78,7 +78,7 @@ theorem compact_protected_cutoff (M : Space) {R P : Set Space}
     by_cases nonempty : Q.Nonempty
     · simpa [χ, nonempty, min_comm] using (lipschitz_infDist_pt Q).min_const 1
     · simpa [χ, nonempty] using
-        (LipschitzWith.const' (K := 1) (1 : ℝ) : LipschitzWith 1 (fun _ : Space => 1))
+        (LipschitzWith.const' (K := 1) (1 : ℝ) : LipschitzWith 1 (fun _ : Space => (1 : ℝ)))
   have bounds : ∀ Y, χ Y ∈ Icc (0 : ℝ) 1 := by
     intro Y
     dsimp only [χ]

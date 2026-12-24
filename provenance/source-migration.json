@@ -1,7 +1,7 @@
 {
   "archive": "Intrexagon_FixedReturn_Manuscript_and_Lean436.zip",
   "archive_sha256": "068b462078734f62fdecd76e20e80b62deb3b193b6574e2dc6c29130e15250be",
-  "transformation": "Keep the final theorem import closure; add module, public imports, exposed public section and closing end. Proof bodies unchanged. Enable backward.privateInPublic in modules declaring private helpers to retain their original visibility during elaboration. Add import all for explicitly opened private helpers, preserving original cross-module visibility.",
+  "transformation": "Keep the final theorem import closure; add module, public imports, exposed public section and closing end. Proof bodies unchanged. Enable backward.privateInPublic in modules declaring private helpers to retain their original visibility during elaboration. Add import all for explicitly opened private helpers, preserving original cross-module visibility. Annotate the constant-one function as real-valued in ProtectedContraction; no theorem statement or proof argument changes.",
   "files": [
     {
       "module": "AffineHexagonType",
@@ -395,8 +395,14 @@
     {
       "module": "Intrexagon.FixedReturn.ProtectedContraction",
       "source_sha256": "9e659eeb2f6f0828cf5211b0d144a4fde58d1b79e169da3b4ab2ef9b9667b98b",
-      "packaged_sha256": "863d3696cf13cf0ee81f57025c614c2e25b7cb5f75745dd497201826da67b951",
-      "private_helper_compatibility": false
+      "packaged_sha256": "c7cde42f15b4461ea48b2d04d66aadc42871b27c98d5bb030a764745d4abae5e",
+      "private_helper_compatibility": false,
+      "elaboration_annotations": [
+        {
+          "before": "LipschitzWith 1 (fun _ : Space => 1))",
+          "after": "LipschitzWith 1 (fun _ : Space => (1 : \u211d)))"
+        }
+      ]
     },
     {
       "module": "Intrexagon.FixedReturn.PrunedComparison",
