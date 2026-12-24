@@ -1,41 +1,30 @@
 # Validation
 
-Fresh local checks on December 24, 2026:
+This is the combined Knot Remanence submission candidate. Its three statements
+are listed in comparator.json. The standalone Mathlib-only Challenge compiled
+with Lean 4.36.0; formalization.yaml passed the v0.4 schema. The Challenge is
+expected to contain exactly three proof holes, one for each target theorem.
 
-- `lake build` completed successfully with the pinned Lean 4.36.0 toolchain
-  and dependency manifest (8,231 build jobs).
-- `#print axioms PalomarAnalytic.analytic_intrexagon` reported only
-  `propext`, `Classical.choice`, and `Quot.sound`.
-- The Challenge and Solution have identical definitions and theorem statements.
-- The metadata passes the v0.4 schema; its abstract and 22-author list match
-  the README, with Gabriel Galileo Aiden first.
-- All 369 Lean source files meet the module-header and file-size requirements.
+The analytic Intrexagon source was previously built and passed Palomar's
+mechanical preflight as a separate submission. The original 4d/comparator
+development also compiled with Lean 4.36.0, and the comparator's exported
+proof passed default and paranoid Lean kernel replays. Those are separate
+checks of the source developments, not a report of a successful combined
+submission preflight. The combined module migration and verification must
+pass before submitting this candidate.
 
-The proof package retains the 367 local modules imported by the analytic
-fixed-return conclusion. The source hashes and migration details are recorded
-in [source-migration.json](provenance/source-migration.json). Reversing those
-recorded adaptations recovers the original sources apart from blank lines:
-module wrappers, import visibility, two explicit Mathlib imports, and one
-real-valued type annotation. The theorem statements and mathematical arguments
-are unchanged.
-
-## Palomar preflight
-
-The [Palomar preflight workflow](https://github.com/FloatingRobotHead/AnalyticIntrexagon/actions/workflows/palomar.yml)
-runs the pinned official verifier at each main-branch commit. Use the run whose
-head commit matches the submission. Its report is the evidence for the full
-mechanical preflight; the local checks above are separate from that report.
+The original proof source is retained under Proof/. The provenance manifests
+record the module conversions, import visibility and compatibility settings.
+Only Mathlib is an explicit Lake dependency.
 
 ## Reproduce
 
-Use the pinned Lean toolchain and Lake manifest:
+With the pinned Lean toolchain and Lake manifest:
 
-```sh
-lake exe cache get
-lake build
-lake comparator
-```
+    lake exe cache get
+    lake build
+    lake comparator
 
-The full comparator requires a supported bubblewrap environment. The GitHub
-workflow supplies Palomar's standard verification environment. Preflight does
-not register a result or perform Palomar's editorial review.
+The GitHub workflow runs the pinned Palomar mechanical verifier. Use the run
+whose head commit matches the candidate. A successful action is a preflight,
+not registry publication or human mathematical review.

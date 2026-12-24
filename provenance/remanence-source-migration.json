@@ -1,0 +1,1757 @@
+[
+  {
+    "module": "ActualDeletionFormula",
+    "source_sha256": "d89da6a858b97786ffa1c02d0fd3a290c1e744b6c4fd6e1f18a03aac0a74762e",
+    "packaged_sha256": "e05423515d6784e8add2eb1e44204d9606b1f44c702c6e61ee12fda45a2671c9"
+  },
+  {
+    "module": "ActualPullShadow",
+    "source_sha256": "0e8be866c751439bec1747df50e7da1365af13a69cb10890640c5d31883804de",
+    "packaged_sha256": "f4a0ce9d017850ab8f3c93cd36e553781ac444cb6e1d176a418ffbdf7ebc7939"
+  },
+  {
+    "module": "ActualPullSigns",
+    "source_sha256": "d02e804bfe70f5694a035a76c18571bf595b5d1404a7f3f52d3bbb24a52e9973",
+    "packaged_sha256": "e79e7f84adf5cf1b17e0bd5cb8a9dd3acd337c6486e055aa967e7891217446b5"
+  },
+  {
+    "module": "ActualStrip",
+    "source_sha256": "bbaba3a6fdb0fb289d400099f9dd9a97e23fd2d6067935723514222575725dd4",
+    "packaged_sha256": "de0f5c8d3089db91fc899848cfecb205972f0c677676d7e349d2bb25cb2eea21"
+  },
+  {
+    "module": "ActualTerminalTree",
+    "source_sha256": "e7d804922deef011b5be8b408c57d29fc195ae275d4f4834e95e5b40a7613cef",
+    "packaged_sha256": "57f45e7f6f7f49a7bc9c5f7a0cb00cc8ba43a4b29b7755ec6415bae6cb8a8c21"
+  },
+  {
+    "module": "AnnularChart",
+    "source_sha256": "5c6ae4fec933cdf903adb38b34a766171e7d25e3d1c445fa8e9acdbad8651121",
+    "packaged_sha256": "ff5ad9dfe1239278b25b935b336a30a13d9ad857af17d885990b4baaa63e621c"
+  },
+  {
+    "module": "Approximation",
+    "source_sha256": "cc74ec52d537638570f390102b4d459aa5e33c0a51795ca85d5e5f02280c1578",
+    "packaged_sha256": "e09acc2385152efc0eaa13641b9d64be313f0dcaa6b5ebffb6a1c94074d5316d"
+  },
+  {
+    "module": "ArrowShapeInversion",
+    "source_sha256": "3943c156810241e9403ba3acef620d825708fd4185b62504cd9ff8cbb4959965",
+    "packaged_sha256": "3943c156810241e9403ba3acef620d825708fd4185b62504cd9ff8cbb4959965"
+  },
+  {
+    "module": "BackwardResolutionValue",
+    "source_sha256": "dbcc7e1bea40420a95849de24cd04f45a1f9b0c660ab17982cc761382f13bee5",
+    "packaged_sha256": "dbcc7e1bea40420a95849de24cd04f45a1f9b0c660ab17982cc761382f13bee5"
+  },
+  {
+    "module": "BareChordVisits",
+    "source_sha256": "38e74c94fcbc0bc01d0482ec29307524f3676ef3ed15cdc842d78c08abb20501",
+    "packaged_sha256": "2981ae1eaf1956d0b3d5d144d93d3b72d32fc2fdadfc06b033d978d3c8b092a2"
+  },
+  {
+    "module": "BridgeClock",
+    "source_sha256": "fe04ce5f07cce6394e28462fe50af7d5003ff8040633253c796a397f8617b555",
+    "packaged_sha256": "0b76d5e58d3a6116985ce88adacbda7c550ed9b366cc4a12e9f92c4003e1d215"
+  },
+  {
+    "module": "CanonicalStripPull",
+    "source_sha256": "fc82892203e5e20397f362c14de10cea3a962cc433fb079105d8bbeb32ada2a6",
+    "packaged_sha256": "3e9b2eb8e086ea9bc9adcc8266802ea5414058f1d9baea5e4b289f8b34fd31e1"
+  },
+  {
+    "module": "CappedArc",
+    "source_sha256": "b114fda3b651e1ffa4ee661e73deb31e487c5b639bbbe118997a1df5728e0548",
+    "packaged_sha256": "f37c94ea2df5b6b6768ea2f4f885ea2e142cc8c31bed1d13fa996c97c871b029"
+  },
+  {
+    "module": "CenteredWeights",
+    "source_sha256": "5563c6f272e54c93773b280afc6dc4dff484dfc38c43ed2d6e707b56d0931335",
+    "packaged_sha256": "afa4c7c9d6a588bb6e6ba56548615dd58683d8ac3fabdf74b616ccd061949d91"
+  },
+  {
+    "module": "ChosenArc",
+    "source_sha256": "73429a4dfd899af6ef103f7f49fc8ea6ab9f3742fa7443af1b7db79fd70356bc",
+    "packaged_sha256": "e00f336597bad99d21571f1b6adee6667b2e97d696c3b2744dd8fdcacf74f136"
+  },
+  {
+    "module": "ChosenPull",
+    "source_sha256": "b5e4b2cee0599d83b63c4764621ba4a80c5e470dd1e391c1f6627fc6a6b0e508",
+    "packaged_sha256": "a9c03618e7ca813e32b5cae278efbfbb2091e1c22453507f21acaf1e4be4c8b8"
+  },
+  {
+    "module": "Chunk8Endpoint",
+    "source_sha256": "37220fba6f477eb6541061e1407db781ea28ea064e16e571b77357a536e15b12",
+    "packaged_sha256": "d96562cbd5ce69078dd5d946efcc1b34ffa01e33874495a5b62ef424474c58b3"
+  },
+  {
+    "module": "ChunkSeven",
+    "source_sha256": "4776eefa08292c454f77f0ff29a8136b4e8a07c64a641c66d8be82ed85422f4d",
+    "packaged_sha256": "fbbd2928ebce17b568c22f4bd981b80877084d662e985fb9978c5f370b7c9cb3"
+  },
+  {
+    "module": "Clock",
+    "source_sha256": "f4b21bb6351b5aae0a5c5a054116bf23b751a18631b7b60c8153ce40c88909ea",
+    "packaged_sha256": "23a6871ade8e1c6408cd5136bdf78e46b623c1a3560150697209c7cdfc320adb"
+  },
+  {
+    "module": "ClosedDeletionModels",
+    "source_sha256": "6f8bb2576ff939396c0fe707597e1cb9bf55f4aa5a86500f9913019cc799fb31",
+    "packaged_sha256": "14df42fb1328089767de064a48b0f319deac28ce93b2b0c6ff603b4db8570591"
+  },
+  {
+    "module": "ClosedDiagramFaces",
+    "source_sha256": "8fbd09b19f3626b67bf60391b8f2a396d7f5e4237dd695bc0da87be916f7c437",
+    "packaged_sha256": "777e231ff002c89bf7b4a3eb2d1fa1bde33f60e16438617519b10d69b386eb3b"
+  },
+  {
+    "module": "ClosedDrawingAdapter",
+    "source_sha256": "1f2ece7fc584580b0a36fb27b3ef1c7c02f2542ad77f5c13f8e05644d68002b2",
+    "packaged_sha256": "25ed541a644cf4016a34b2f9a555ca8a1eda751a0f789f0f6b0047f10163e764"
+  },
+  {
+    "module": "ClosedVisitModel",
+    "source_sha256": "2caf32cdd2421852ca2cf4a1f1e18c261e2a0671b797d60b75e8bff3c31c85c4",
+    "packaged_sha256": "8838afe3308a58b22e8c1d282168d83963575419f57f1bd4248df10cc8a8d43b"
+  },
+  {
+    "module": "ClosureComparison",
+    "source_sha256": "9337d005f79293afbdd3f8969b5d2c318acd5ead185ce00eb27a6426d1de7b5c",
+    "packaged_sha256": "fd5dfae1828f3fa209306ab4dfe75cb67b2917265f081f4f6bc7b8b0788ea733"
+  },
+  {
+    "module": "CollaredHalfPlane",
+    "source_sha256": "0e7afd85651ed7677d4c282429ee71a5de871f56778d1f06c44aa2b095cfb55e",
+    "packaged_sha256": "844a50bef4a92bf61de98ce491bdc5ed136b4b7dd7125fd83c6eaa38b835e6d3"
+  },
+  {
+    "module": "CompactChartMotion",
+    "source_sha256": "b00ac2720aaa57fd81c237f64f9f0fd88bffa33ff412ea6973eb8e225efe0ea0",
+    "packaged_sha256": "e12bd6bff12a6fb3320b4f2a784a4e99d62ecf1c65813b818288584d45c3a2a0"
+  },
+  {
+    "module": "Comparator",
+    "source_sha256": "bec4d7d0dc0ebd91e93820c4e4e7cc4c4a7bae7859ce5357bbda3dc3b57d01be",
+    "packaged_sha256": "d79a4707c0fe8839bbcea6ff4679745ab04f4439ff61d9bb0c1e6d136d4f9ac4"
+  },
+  {
+    "module": "Comparison",
+    "source_sha256": "be180843fbcdddb7239f30393b6e75bc448cc00c13e8c209db31c46e06bad660",
+    "packaged_sha256": "b46296f2aa3da6781e2d4db788771b6ce35298bf0f379ce2a4d5f0e7096bf8c9"
+  },
+  {
+    "module": "CompleteStrandPulls",
+    "source_sha256": "e9e8149c525927d27f6dfd46f5a838c48d36f02fd95c9ec3cfe47c50576d9e9e",
+    "packaged_sha256": "4b8b6f8fb021e13dc0de4cc86a29fb0a2f5259d68f4507683c2b17b575fdba43"
+  },
+  {
+    "module": "Compression",
+    "source_sha256": "b92f041f6df91feea717a0b3160123b79432eb286ad700857989e331a1671fe2",
+    "packaged_sha256": "9460dff531c5fff6007987d652cedc63d876e780ad86bdd23a9c901c697288fb"
+  },
+  {
+    "module": "ConvexChartExtension",
+    "source_sha256": "991120f528178991fe68f8036ed4160744400daef0b26b8ae6af08882b5c2151",
+    "packaged_sha256": "1e8ad9d29512389fc475970449758d9ec40fe4466b45f4439fe0b01e701e0c1a"
+  },
+  {
+    "module": "CornerRelabeling",
+    "source_sha256": "650f67f399abd62b9f209697c3118b14663bc55ab1c4af121dd3bc77fe247958",
+    "packaged_sha256": "02f4fe09acb51833832da73df5b7c7843136af52a9dd28a3005a198f37b14b69"
+  },
+  {
+    "module": "CrossingInput",
+    "source_sha256": "43f2eefd2b3ea54dfc6623791848d9856321edd2087673ff059713a3b3446c10",
+    "packaged_sha256": "22ad8e7818753aca8febe09781cefe0d2689f5fc9b79cf90142f7f706d25ca1a"
+  },
+  {
+    "module": "Deletion",
+    "source_sha256": "03bc2f1b7c2250915b3f659e81a617f00a84e01e2bcf14960a892d4fa011b757",
+    "packaged_sha256": "fcd6b35522612aeaf1098f746f19ef6995217788b7adb32b7f2d23a23ce50874"
+  },
+  {
+    "module": "DeletionClocks",
+    "source_sha256": "54657fc88014a811bf17c2487fbea2381340753c09687d13efcd9bb488701f7d",
+    "packaged_sha256": "3e29f382c3b01d6a98e4f8f67676350db11b8f9c10873b13cb234cda7bfd8f4d"
+  },
+  {
+    "module": "DeletionPolygonRounding",
+    "source_sha256": "7b480358045fd2e3b905ee332580416698fa3adb3c5ce9389c831442fa9b9e1a",
+    "packaged_sha256": "286f6433ac25259d91ab998fdbc042a0bb236a4aaff99839f5205f0c3832922e"
+  },
+  {
+    "module": "DetectionEndpoints",
+    "source_sha256": "8042cf7809449c372f8d65013f460e197f39d0cf987a3b1d61e271e7d9b6f8ca",
+    "packaged_sha256": "621e8aceef3be5d0d152d533898e47b6b0be0eb0876c4edec5244dc6ec3255de"
+  },
+  {
+    "module": "DiffeomorphicLeafComparison",
+    "source_sha256": "f838f4c36db941e7f468948fe8f572cfc42e429f042ca4a3d1a53aae49d80bc5",
+    "packaged_sha256": "5f0a9515348435e94d4db57f7f198939eb372fec07345f19699b0e9136272bdb"
+  },
+  {
+    "module": "DiskAlignedAfter",
+    "source_sha256": "4cb162a0678bf3878fe47961db51fd66684317fc0999b9fa11e90eb0c923880e",
+    "packaged_sha256": "6c837e317722b55f4543dc0d448be16dcba2c17c4566cd8731a2ce627e963798"
+  },
+  {
+    "module": "DiskExteriorChart",
+    "source_sha256": "0bab4b76e4a149eac207abcdaa74c1bcbf19499b214059e6b115b74f11555634",
+    "packaged_sha256": "6bbc8e65e70c82a301a419c7f864f33bfec8c4e78b51cbbc27d684a7ac7b9b50"
+  },
+  {
+    "module": "DrawingCrossingGerms",
+    "source_sha256": "0624b4afc44bfdb8ccb79c624bf99d29d1e01be6f709f1c1e42a621d1aefe855",
+    "packaged_sha256": "043e2c08b28ef5d01900217250691f9e66659f0a9c62febb6ecb55931d3f999b"
+  },
+  {
+    "module": "EndpointStrip",
+    "source_sha256": "9cda324e14ed287caa5f0be50f5cc27cbd9a895d02afc8648b60a45b5ed4a29e",
+    "packaged_sha256": "b451ce607c4becaab365f2ffcc4e2411ddc93e89995de19c0e6545b8e1ef20a4"
+  },
+  {
+    "module": "ExactCutTime",
+    "source_sha256": "9da985093f13974f70c85f9dabb464298555747008577d2b77e03bb79d0e1ddb",
+    "packaged_sha256": "dfe5a99984edf755688227b1ddee912177046473ac535427f7c32197ca2e42e9"
+  },
+  {
+    "module": "ExactSmoothRepresentative",
+    "source_sha256": "4515b03db9347ba44687cd650facfd3acdbd011e2c3bbc5bb307a5cc3c28c0f9",
+    "packaged_sha256": "4607009f0675bcdb60e9e4fcf1667fbd8db959dd2e9fb57f29c274234fb4d9f5"
+  },
+  {
+    "module": "ExteriorClosedCurves",
+    "source_sha256": "2b024058233d75785d60088123514d666717ac111a99e3fcfb690ca564057480",
+    "packaged_sha256": "2eafef05d9cf12b4ca48a92645e50c9ec46fed40c3ce4f0f4fdac04bec7e173e"
+  },
+  {
+    "module": "ExteriorDiskComparison",
+    "source_sha256": "120baa185543435064df4363f01e5ee2112b22499cc43b1c3f4f64ebad946d8d",
+    "packaged_sha256": "6f4909c2d5b11fda452594a78cd3bf060098c785725c559a201de9ec49ec3605"
+  },
+  {
+    "module": "FinalActualTrees",
+    "source_sha256": "e95ca9f9e13573d5b0500fa6cfb45f94c6dc8182e4551cf20891fbd7f9f11832",
+    "packaged_sha256": "3dcacac8ac934f235ed28457921192f6e28f2d65c6ed056a61b53f6643a63528"
+  },
+  {
+    "module": "FiniteBatch",
+    "source_sha256": "cc03109867de4813ba6b1d907b7a5dbbbb57144910e05d7c4bf684724ce62af4",
+    "packaged_sha256": "940324d59e962e0168163c3febe8a01b0078b8e4e7268ede2b06521daa37e90c"
+  },
+  {
+    "module": "FinitePlaneGerms",
+    "source_sha256": "c4027a66113c99dd16db6d30236aa68db385b2739c1e7a5f6c715f2b43420daa",
+    "packaged_sha256": "f975ae1f03765ae7694adbd6c2737b78e6477c44425c49b5a7421b73da68ef87"
+  },
+  {
+    "module": "FixedShadowBackward",
+    "source_sha256": "8c2c9040fc7168e86d607fdccbe8cd2fe7140ec85296f9e06494c67f62bd7aa7",
+    "packaged_sha256": "ddbe00f30b0b385c0343aad177aa0b00f639135a48af3ad3fb7b5e2e16a76c2a"
+  },
+  {
+    "module": "Four",
+    "source_sha256": "2028da0aebf9182d5444573b74cc9b532cac1e518af0236332ddff57424066ba",
+    "packaged_sha256": "c3bb3d1254954c0519706bcbdf884cd26fe26ad20da437ddf1388008d532fc81"
+  },
+  {
+    "module": "FreeTipRepair",
+    "source_sha256": "6acc0b0f64ee534a8fced8afd33e729c3ca2cc814d52c898af517d0356946a47",
+    "packaged_sha256": "0369f86040d3eca8b3f178f14fea62948b095f032c09c8e2ed1155bd00175385"
+  },
+  {
+    "module": "FreshPullPackets",
+    "source_sha256": "198bed920d472bcad18101138fcd8d297c9f48df2b67959067642c0b85c61fe8",
+    "packaged_sha256": "198bed920d472bcad18101138fcd8d297c9f48df2b67959067642c0b85c61fe8"
+  },
+  {
+    "module": "GPVPullMarks",
+    "source_sha256": "907b3902e5d3621cba57ac8b1da174af2c6c209937a7744281b718d7b28d7889",
+    "packaged_sha256": "1118052fa18ce8dc725dcccbf47e3c655a0625038dd1eb879883afcc6c8b90c1"
+  },
+  {
+    "module": "GPVPullVisitOrder",
+    "source_sha256": "6687d7e2a299fca8f83e50e32d63a541ac61f6556f47fbf741b3468eedd0f96b",
+    "packaged_sha256": "4fd0faf6d74cdc91a7e54e3647d12f9375018b7dfcc3f25fff6e16c6fca24108"
+  },
+  {
+    "module": "GeometricPullValue",
+    "source_sha256": "eeec1709e845498a4b8edd79dad37830cef17c3fde1a8f2a9d04a07e37ad29f9",
+    "packaged_sha256": "1a1df6808167b119f6cb760bb1a716abe1533f17c1806298d8296a0da88bad10"
+  },
+  {
+    "module": "GlobalCrossingNeighborhoods",
+    "source_sha256": "b38949053fbb47667bf6f5ab26a9ecc56ece35ed299da7c13fa66375fa4f9f82",
+    "packaged_sha256": "d0f44816bc228983d25c0a26979af47610753989671eaccfc6fcf5f5bd2d76e2"
+  },
+  {
+    "module": "GlobalDrawingValue",
+    "source_sha256": "b6c614698c94a712c67fe1fa9fcfc02fee4237b136cb0744cc3b64cb3e34dd6f",
+    "packaged_sha256": "e93659066794e0e5e7f2cacdde3e7aa907b68e33d711d06c91a83ae1a6057525"
+  },
+  {
+    "module": "GlobalPullShadow",
+    "source_sha256": "bab980372db4a858d4e88f8c89fa0dbf3ec83a1e22b970e8661416cf1a124bc5",
+    "packaged_sha256": "41dfb608a16af7afa0cc373e2445b36dd39ff3bfde88e259835afea04c6c71ac"
+  },
+  {
+    "module": "IntrinsicChildren",
+    "source_sha256": "432cd61da913656a596c0e5fa41031e411a9ed0dd8b1a9500d5cf0e93ead1179",
+    "packaged_sha256": "bdd200187a988d46263ba0f4829b52240a9bc92b6863bb77f8f6d5a0a58b64c5"
+  },
+  {
+    "module": "IntrinsicEndpoint",
+    "source_sha256": "87a2e0250d5a678544c8d2f7ea3fa85fd38863356c18b9f972471c125214d857",
+    "packaged_sha256": "df2b3ca1551408f947dd7ba94530ae8e393352302d7e3afece4f6d093ebcffe9"
+  },
+  {
+    "module": "IsolatedStrip",
+    "source_sha256": "e325fecbbf3929fcb5b9a7b5a5bf22f06a7b2e88d04d80894da330199f86d2a9",
+    "packaged_sha256": "868a6bf77de663ef5a6c3e08a4ccef54be78718cdf255798331cacaafb77949f"
+  },
+  {
+    "module": "KnotRemanence",
+    "source_sha256": "293606fc08ef917916aced07f63824c251c43c4b78f39c240646ba94ddb3f56d",
+    "packaged_sha256": "293606fc08ef917916aced07f63824c251c43c4b78f39c240646ba94ddb3f56d"
+  },
+  {
+    "module": "KnotRemanence.ActiveGauss",
+    "source_sha256": "bbe430eb844f23b76be75c5948b6a9c34412ff019bb8ff59d51bdefef21bcfa7",
+    "packaged_sha256": "bbe430eb844f23b76be75c5948b6a9c34412ff019bb8ff59d51bdefef21bcfa7"
+  },
+  {
+    "module": "KnotRemanence.AmbientIsotopy",
+    "source_sha256": "3ee8807fa475268af44e56a2e3742db487cc538ec403a307305a99aeec9761c5",
+    "packaged_sha256": "3ee8807fa475268af44e56a2e3742db487cc538ec403a307305a99aeec9761c5"
+  },
+  {
+    "module": "KnotRemanence.AmbientMotionGluing",
+    "source_sha256": "4fd01dbd024c05d8cc560647cefa245bf2f717e451d656ab54d23f5fba95310f",
+    "packaged_sha256": "4fd01dbd024c05d8cc560647cefa245bf2f717e451d656ab54d23f5fba95310f"
+  },
+  {
+    "module": "KnotRemanence.AmbientPolygonMotion",
+    "source_sha256": "0d0d719edde46c5e1837c2164731be0241ede71a7a4488094237861d56ed7a87",
+    "packaged_sha256": "0d0d719edde46c5e1837c2164731be0241ede71a7a4488094237861d56ed7a87"
+  },
+  {
+    "module": "KnotRemanence.AnalyticDensity",
+    "source_sha256": "c5e9e53db407643a7bf61263a96415b882a7db71543185aa7256913c4fad428d",
+    "packaged_sha256": "c5e9e53db407643a7bf61263a96415b882a7db71543185aa7256913c4fad428d"
+  },
+  {
+    "module": "KnotRemanence.AnalyticEvents",
+    "source_sha256": "3224a8fc42329399fa23492c4834b7658997e2f799904e5c9688b2825b8f5bfd",
+    "packaged_sha256": "3224a8fc42329399fa23492c4834b7658997e2f799904e5c9688b2825b8f5bfd"
+  },
+  {
+    "module": "KnotRemanence.AnalyticFiberDimension",
+    "source_sha256": "7aec0c42784004b439a842d65ee4a594d6f8d835177172a724fc92c8bfc93f0e",
+    "packaged_sha256": "7aec0c42784004b439a842d65ee4a594d6f8d835177172a724fc92c8bfc93f0e"
+  },
+  {
+    "module": "KnotRemanence.AnalyticKnotRemanence",
+    "source_sha256": "aed28104360292ee837994ff33ed586c2ca68253240a2f4819264c303722362b",
+    "packaged_sha256": "aed28104360292ee837994ff33ed586c2ca68253240a2f4819264c303722362b"
+  },
+  {
+    "module": "KnotRemanence.AnalyticPathGeometry",
+    "source_sha256": "f251a7c0f1ace47bb72c5f8bf7242cdce37380962466143adda9d07ce19d59aa",
+    "packaged_sha256": "f251a7c0f1ace47bb72c5f8bf7242cdce37380962466143adda9d07ce19d59aa"
+  },
+  {
+    "module": "KnotRemanence.AnalyticPolygonPadding",
+    "source_sha256": "39f7de7512232b38adcf77ef9c7dfceaa7ad6b17f58ea197991e714d169dc507",
+    "packaged_sha256": "39f7de7512232b38adcf77ef9c7dfceaa7ad6b17f58ea197991e714d169dc507"
+  },
+  {
+    "module": "KnotRemanence.AnalyticWronskian",
+    "source_sha256": "84b5557f0c2590cd81d2bc70a5a0a24e32416a5718867565f4fe53e732314a82",
+    "packaged_sha256": "84b5557f0c2590cd81d2bc70a5a0a24e32416a5718867565f4fe53e732314a82"
+  },
+  {
+    "module": "KnotRemanence.AnchorSelection",
+    "source_sha256": "a829a2a9a7aa21763075e8e418886127e36d74d0010725047619e3e4b2a3a321",
+    "packaged_sha256": "a829a2a9a7aa21763075e8e418886127e36d74d0010725047619e3e4b2a3a321"
+  },
+  {
+    "module": "KnotRemanence.ArbitraryProtectedSelection",
+    "source_sha256": "246e029ba5dd1efd87945ecb24918155c78970d3fe929202d63c369ce96ac9c0",
+    "packaged_sha256": "246e029ba5dd1efd87945ecb24918155c78970d3fe929202d63c369ce96ac9c0"
+  },
+  {
+    "module": "KnotRemanence.ArrowSupport",
+    "source_sha256": "51070338b6dbed5f7a3764d87ac843f249fb02e194f190eadefec108d8718ca3",
+    "packaged_sha256": "51070338b6dbed5f7a3764d87ac843f249fb02e194f190eadefec108d8718ca3"
+  },
+  {
+    "module": "KnotRemanence.AxialCandidateDiagrams",
+    "source_sha256": "86ad08dd360dc65ff8b37e1f298301bc5bc54aa304527cb257321d8d13308cd7",
+    "packaged_sha256": "86ad08dd360dc65ff8b37e1f298301bc5bc54aa304527cb257321d8d13308cd7"
+  },
+  {
+    "module": "KnotRemanence.AxialGauss",
+    "source_sha256": "0f023c65394800620d846cf727057eff246ed7b5ace808882179ab5ddd2edf73",
+    "packaged_sha256": "0f023c65394800620d846cf727057eff246ed7b5ace808882179ab5ddd2edf73"
+  },
+  {
+    "module": "KnotRemanence.AxialLongFrame",
+    "source_sha256": "507e4038817c01f4d57e1505fc83a7afd909886ce9942369f681bd14378e067c",
+    "packaged_sha256": "507e4038817c01f4d57e1505fc83a7afd909886ce9942369f681bd14378e067c"
+  },
+  {
+    "module": "KnotRemanence.AxialLongFrameGeometry",
+    "source_sha256": "fb6e2056271771fec82d383d2513ec9f731225ff99cdb7bab3e8b45371d23f7f",
+    "packaged_sha256": "fb6e2056271771fec82d383d2513ec9f731225ff99cdb7bab3e8b45371d23f7f"
+  },
+  {
+    "module": "KnotRemanence.AxialStability",
+    "source_sha256": "01fb61adf17dd23bc7e1e1e4e8698cf4406a3ae2dd3fac686b608b21ea13c347",
+    "packaged_sha256": "01fb61adf17dd23bc7e1e1e4e8698cf4406a3ae2dd3fac686b608b21ea13c347"
+  },
+  {
+    "module": "KnotRemanence.AxialTripleAvoidance",
+    "source_sha256": "6f757635910322118482ba7757b44f1c3025228ca07e58f7d10fc2b00d6cb1bb",
+    "packaged_sha256": "6f757635910322118482ba7757b44f1c3025228ca07e58f7d10fc2b00d6cb1bb"
+  },
+  {
+    "module": "KnotRemanence.BadConfigurations",
+    "source_sha256": "c6f23ce72ec49e0ef77611638b211bbad0c278e0f6d9a103e38acece9354d4da",
+    "packaged_sha256": "c6f23ce72ec49e0ef77611638b211bbad0c278e0f6d9a103e38acece9354d4da"
+  },
+  {
+    "module": "KnotRemanence.Cancellation",
+    "source_sha256": "d5fb42bf93dfec3b43fe72bdad35858eb78a07427f137d6b443e09fa903ab78d",
+    "packaged_sha256": "d5fb42bf93dfec3b43fe72bdad35858eb78a07427f137d6b443e09fa903ab78d"
+  },
+  {
+    "module": "KnotRemanence.CandidateSegments",
+    "source_sha256": "525ee6e9da2ac1a85738dc79989275182fb750ef24b56dd6126b327cb56a5c83",
+    "packaged_sha256": "525ee6e9da2ac1a85738dc79989275182fb750ef24b56dd6126b327cb56a5c83"
+  },
+  {
+    "module": "KnotRemanence.ChainedFiberDimension",
+    "source_sha256": "4e96abf4964347cbfb28a97a2f8d36b698fdd85598ea7ecbf37c48aec279696a",
+    "packaged_sha256": "4e96abf4964347cbfb28a97a2f8d36b698fdd85598ea7ecbf37c48aec279696a"
+  },
+  {
+    "module": "KnotRemanence.ChordApproximationBounds",
+    "source_sha256": "da35e276071fbc09825d55dd00224113bca7108fcbcad321615c7c6e5783cccf",
+    "packaged_sha256": "da35e276071fbc09825d55dd00224113bca7108fcbcad321615c7c6e5783cccf"
+  },
+  {
+    "module": "KnotRemanence.ChordGraphGeometry",
+    "source_sha256": "83c05fa1ac9ad285ff10c4120d2b55c07f0094ba2471999520fef489286a8c18",
+    "packaged_sha256": "83c05fa1ac9ad285ff10c4120d2b55c07f0094ba2471999520fef489286a8c18"
+  },
+  {
+    "module": "KnotRemanence.CircleCrossing",
+    "source_sha256": "452cc5ac376785bba7a786be43b47461efc0af34e028675e45bbc429dbc3bd6b",
+    "packaged_sha256": "452cc5ac376785bba7a786be43b47461efc0af34e028675e45bbc429dbc3bd6b"
+  },
+  {
+    "module": "KnotRemanence.ClosedSourceEmbedding",
+    "source_sha256": "4e534a0d7dba78eb4f291c299df4583e7d1927a8d24c44a5805b2b4a2ed9000d",
+    "packaged_sha256": "4e534a0d7dba78eb4f291c299df4583e7d1927a8d24c44a5805b2b4a2ed9000d"
+  },
+  {
+    "module": "KnotRemanence.ClosedSourceParameters",
+    "source_sha256": "b1c8ca14086993cf88a0b8b951d35df18e8a39f8eefd63f2042d23698a68e208",
+    "packaged_sha256": "b1c8ca14086993cf88a0b8b951d35df18e8a39f8eefd63f2042d23698a68e208"
+  },
+  {
+    "module": "KnotRemanence.ClosingEdgePadding",
+    "source_sha256": "572e227cd98a6ca010b8715c913e9ace73849a271746869fa723dfa9dee6820c",
+    "packaged_sha256": "572e227cd98a6ca010b8715c913e9ace73849a271746869fa723dfa9dee6820c"
+  },
+  {
+    "module": "KnotRemanence.CollinearDimension",
+    "source_sha256": "739531e4099006cce815045bdecfc5af1860ba91173e1277b678bb6173cbe203",
+    "packaged_sha256": "739531e4099006cce815045bdecfc5af1860ba91173e1277b678bb6173cbe203"
+  },
+  {
+    "module": "KnotRemanence.CollisionSupport",
+    "source_sha256": "b256fa20f4cbc706f109e09f71f4cd50e8bb6b72243f7c5ab0483b0a3c7d5750",
+    "packaged_sha256": "b256fa20f4cbc706f109e09f71f4cd50e8bb6b72243f7c5ab0483b0a3c7d5750"
+  },
+  {
+    "module": "KnotRemanence.Compression",
+    "source_sha256": "b860982a0e15c50e411c95ad5238138f896f6c29ef9950af7cf5323479e31ce5",
+    "packaged_sha256": "b860982a0e15c50e411c95ad5238138f896f6c29ef9950af7cf5323479e31ce5"
+  },
+  {
+    "module": "KnotRemanence.CoordinatePaths",
+    "source_sha256": "e0a8033bc4342daf6cc9a155e2ea4105af1481047fe8ad91ba8d32dcfada2645",
+    "packaged_sha256": "e0a8033bc4342daf6cc9a155e2ea4105af1481047fe8ad91ba8d32dcfada2645"
+  },
+  {
+    "module": "KnotRemanence.CoordinateSplitting",
+    "source_sha256": "8ba02e4c860ad5dc56becf9b54784114b94cc05558878114ee963a3248e87dc6",
+    "packaged_sha256": "8ba02e4c860ad5dc56becf9b54784114b94cc05558878114ee963a3248e87dc6"
+  },
+  {
+    "module": "KnotRemanence.CoplanarityFiberDimension",
+    "source_sha256": "9ea396bb9f53fd5eba48a4a3225694110d67247bb04dc1bd7c6baecf5ab40f3c",
+    "packaged_sha256": "9ea396bb9f53fd5eba48a4a3225694110d67247bb04dc1bd7c6baecf5ab40f3c"
+  },
+  {
+    "module": "KnotRemanence.Counting",
+    "source_sha256": "f965f1be9d2d312238441c2dbcd5cdb06b65b477d02e022be4c107a4a7485994",
+    "packaged_sha256": "f965f1be9d2d312238441c2dbcd5cdb06b65b477d02e022be4c107a4a7485994"
+  },
+  {
+    "module": "KnotRemanence.CriticalCollinearDimension",
+    "source_sha256": "6b421d21f1615a7a40a28ecce9dd8fd82106ee443ec08df7dd0ecaab17d5443e",
+    "packaged_sha256": "6b421d21f1615a7a40a28ecce9dd8fd82106ee443ec08df7dd0ecaab17d5443e"
+  },
+  {
+    "module": "KnotRemanence.CrossingCoordinates",
+    "source_sha256": "058e49340c0b2fbe3ea341cf0184244b20f66efb3012975384c5bf150bd9adce",
+    "packaged_sha256": "058e49340c0b2fbe3ea341cf0184244b20f66efb3012975384c5bf150bd9adce"
+  },
+  {
+    "module": "KnotRemanence.CrossingIsolation",
+    "source_sha256": "b6a6961c71d1a14f805bfe49c0d75cbc7056a1ae9315d5d10bb977df7bc37cff",
+    "packaged_sha256": "b6a6961c71d1a14f805bfe49c0d75cbc7056a1ae9315d5d10bb977df7bc37cff"
+  },
+  {
+    "module": "KnotRemanence.CutCollisionExhaustion",
+    "source_sha256": "7d995d538ea9aed0ac07294a1a78074af74888b2c713967e29e5bffd296c71b6",
+    "packaged_sha256": "7d995d538ea9aed0ac07294a1a78074af74888b2c713967e29e5bffd296c71b6"
+  },
+  {
+    "module": "KnotRemanence.CyclicDeletion",
+    "source_sha256": "97e7a1dad79c02dcd946166dff06614cf1200778ce814f6c68738b07b9999759",
+    "packaged_sha256": "97e7a1dad79c02dcd946166dff06614cf1200778ce814f6c68738b07b9999759"
+  },
+  {
+    "module": "KnotRemanence.DeletionCrossing",
+    "source_sha256": "47615bd0feb74082e6419f84f37eacaa8c961eba0bf24a987c3ea86df0f6cb66",
+    "packaged_sha256": "47615bd0feb74082e6419f84f37eacaa8c961eba0bf24a987c3ea86df0f6cb66"
+  },
+  {
+    "module": "KnotRemanence.DeletionCutOrder",
+    "source_sha256": "3241a22d057dc1ffda9edafd29a2bf1525224c2984363775678c3aa009d276e2",
+    "packaged_sha256": "3241a22d057dc1ffda9edafd29a2bf1525224c2984363775678c3aa009d276e2"
+  },
+  {
+    "module": "KnotRemanence.DeletionCutVisits",
+    "source_sha256": "564f17cd3ddc760ff8353f03216ff06b22fe62cb007c2570165274a22260644e",
+    "packaged_sha256": "564f17cd3ddc760ff8353f03216ff06b22fe62cb007c2570165274a22260644e"
+  },
+  {
+    "module": "KnotRemanence.DeletionGaussCompleteness",
+    "source_sha256": "17bac46de84a7642a9802a5d68e6d182e2a55768da2dc1737e8ebb116e306531",
+    "packaged_sha256": "17bac46de84a7642a9802a5d68e6d182e2a55768da2dc1737e8ebb116e306531"
+  },
+  {
+    "module": "KnotRemanence.DeletionLinearOrder",
+    "source_sha256": "6a8a56a1c64e198179d2fbc8f7f9889698000d3bd8effeb66c82553429ef1221",
+    "packaged_sha256": "6a8a56a1c64e198179d2fbc8f7f9889698000d3bd8effeb66c82553429ef1221"
+  },
+  {
+    "module": "KnotRemanence.DescendingAlignedShadows",
+    "source_sha256": "fdae7e69bc1186de364a4d67de7886fcbf5849fb78a70241b619715d4db4f077",
+    "packaged_sha256": "fdae7e69bc1186de364a4d67de7886fcbf5849fb78a70241b619715d4db4f077"
+  },
+  {
+    "module": "KnotRemanence.DescendingChordTree",
+    "source_sha256": "d2243a195f01f578eb0f9a92b214096b2f85c2ca1f72c3eeabed21dd04c2f628",
+    "packaged_sha256": "d2243a195f01f578eb0f9a92b214096b2f85c2ca1f72c3eeabed21dd04c2f628"
+  },
+  {
+    "module": "KnotRemanence.DescendingCoreComparison",
+    "source_sha256": "558ac06b3905069a70ad4adcedcdb82480c19cbd60e67d304f5e42c3fa213402",
+    "packaged_sha256": "558ac06b3905069a70ad4adcedcdb82480c19cbd60e67d304f5e42c3fa213402"
+  },
+  {
+    "module": "KnotRemanence.DescendingCrossingChart",
+    "source_sha256": "1e2563c66ed8283a0a2c1f89d4753e40d38ad08a12b2d588fb9274f771a038fa",
+    "packaged_sha256": "1e2563c66ed8283a0a2c1f89d4753e40d38ad08a12b2d588fb9274f771a038fa"
+  },
+  {
+    "module": "KnotRemanence.DescendingCrossingNeighborhoods",
+    "source_sha256": "a6a728413fbaed6fb339ebc33fd61e97715e7c88bbda7084b4742ce5df1707ca",
+    "packaged_sha256": "a6a728413fbaed6fb339ebc33fd61e97715e7c88bbda7084b4742ce5df1707ca"
+  },
+  {
+    "module": "KnotRemanence.DescendingGauss",
+    "source_sha256": "19e7fd4743bc2859446efa863755fa97573f2455b47d6de6435c0a3f4d0fa5b2",
+    "packaged_sha256": "19e7fd4743bc2859446efa863755fa97573f2455b47d6de6435c0a3f4d0fa5b2"
+  },
+  {
+    "module": "KnotRemanence.DescendingGraphAlignment",
+    "source_sha256": "e793bc24c26c79872b670d583f38f9e1907517bdebe100a758f16cd0a3abf977",
+    "packaged_sha256": "e793bc24c26c79872b670d583f38f9e1907517bdebe100a758f16cd0a3abf977"
+  },
+  {
+    "module": "KnotRemanence.DescendingGraphComparison",
+    "source_sha256": "4a1f251a32438eb72f083c2c0177b6b70cf01a16d24d55b6c1ba3fe088037a51",
+    "packaged_sha256": "4a1f251a32438eb72f083c2c0177b6b70cf01a16d24d55b6c1ba3fe088037a51"
+  },
+  {
+    "module": "KnotRemanence.DescendingGraphOrder",
+    "source_sha256": "acbfdc6fc569dd615a845bb6c8b3b0bdc51bcb663cd224de1822e85cad18d4f1",
+    "packaged_sha256": "acbfdc6fc569dd615a845bb6c8b3b0bdc51bcb663cd224de1822e85cad18d4f1"
+  },
+  {
+    "module": "KnotRemanence.DescendingHeightLift",
+    "source_sha256": "22cbe54e05efecad648f431792425f657181f0f1072639cd1b65b6e9818d04d5",
+    "packaged_sha256": "22cbe54e05efecad648f431792425f657181f0f1072639cd1b65b6e9818d04d5"
+  },
+  {
+    "module": "KnotRemanence.DescendingLayerIsotopy",
+    "source_sha256": "57e89f19f3e23bdd8c4a2279e39f1126b416db2da9365cf2f0b9b9c47068d56c",
+    "packaged_sha256": "57e89f19f3e23bdd8c4a2279e39f1126b416db2da9365cf2f0b9b9c47068d56c"
+  },
+  {
+    "module": "KnotRemanence.DescendingLayeredForms",
+    "source_sha256": "848564e3d0ad6f33057bf10b877305afa90e4454e08009875d456ab3d878fde5",
+    "packaged_sha256": "848564e3d0ad6f33057bf10b877305afa90e4454e08009875d456ab3d878fde5"
+  },
+  {
+    "module": "KnotRemanence.DescendingLiftIsotopy",
+    "source_sha256": "917073100243539f7e6bbdb89933d9a4657011177010131b48eebe3614b0d2d9",
+    "packaged_sha256": "917073100243539f7e6bbdb89933d9a4657011177010131b48eebe3614b0d2d9"
+  },
+  {
+    "module": "KnotRemanence.DescendingNoChords",
+    "source_sha256": "0e4ebc9ec15da2021b661c38f60203aecc3b991697e7826aa4cb2cb3d0cb8e42",
+    "packaged_sha256": "0e4ebc9ec15da2021b661c38f60203aecc3b991697e7826aa4cb2cb3d0cb8e42"
+  },
+  {
+    "module": "KnotRemanence.DescendingParameters",
+    "source_sha256": "fad79b21748a98ce3877acb7002acc61a8b41134e7a7581093575227d6b3e7dd",
+    "packaged_sha256": "fad79b21748a98ce3877acb7002acc61a8b41134e7a7581093575227d6b3e7dd"
+  },
+  {
+    "module": "KnotRemanence.DescendingPlanarCore",
+    "source_sha256": "4fe3ebc8ccd557a563ece72559a5b1674f07d68052b8a3170e7e865173a2123a",
+    "packaged_sha256": "4fe3ebc8ccd557a563ece72559a5b1674f07d68052b8a3170e7e865173a2123a"
+  },
+  {
+    "module": "KnotRemanence.DescendingStripAlignment",
+    "source_sha256": "39904830fc71053e137c550860763a33a613a99bdb8dda107d10b292f8374269",
+    "packaged_sha256": "39904830fc71053e137c550860763a33a613a99bdb8dda107d10b292f8374269"
+  },
+  {
+    "module": "KnotRemanence.DescendingTransverseGerms",
+    "source_sha256": "b4319076b08db4646f5988a0e5b4d3e4aa0a22e61f479cf3821483b4d1c7c85c",
+    "packaged_sha256": "b4319076b08db4646f5988a0e5b4d3e4aa0a22e61f479cf3821483b4d1c7c85c"
+  },
+  {
+    "module": "KnotRemanence.DimensionProjection",
+    "source_sha256": "22772e0ffb2305a391d9f989f578e6f3b22765bdb25845d50c39e656118b7292",
+    "packaged_sha256": "22772e0ffb2305a391d9f989f578e6f3b22765bdb25845d50c39e656118b7292"
+  },
+  {
+    "module": "KnotRemanence.DoubleEvents",
+    "source_sha256": "a7309fa77dba3b46a7f23bfa5cee304a5d30e571e5713099414dc07495f29e05",
+    "packaged_sha256": "a7309fa77dba3b46a7f23bfa5cee304a5d30e571e5713099414dc07495f29e05"
+  },
+  {
+    "module": "KnotRemanence.EmbeddingIsotopy",
+    "source_sha256": "9d992c4a930cbb131d49e1e57d4eb79ed5820841eadba58ba504631a138c67d4",
+    "packaged_sha256": "9d992c4a930cbb131d49e1e57d4eb79ed5820841eadba58ba504631a138c67d4"
+  },
+  {
+    "module": "KnotRemanence.EventsOutsideBad",
+    "source_sha256": "fed2ae010b149af042ce1dc18b9d24875606607157a48c935c7cc00b583c636b",
+    "packaged_sha256": "fed2ae010b149af042ce1dc18b9d24875606607157a48c935c7cc00b583c636b"
+  },
+  {
+    "module": "KnotRemanence.FiniteContact",
+    "source_sha256": "c3642244d219641b258d6ca9700571238565edd957fb8f643c96f18515e4b549",
+    "packaged_sha256": "c3642244d219641b258d6ca9700571238565edd957fb8f643c96f18515e4b549"
+  },
+  {
+    "module": "KnotRemanence.FiniteType",
+    "source_sha256": "6e12577a04d69b1cd964fd01934c3402ef910f8d99dc20582bad4b2e41871c53",
+    "packaged_sha256": "6e12577a04d69b1cd964fd01934c3402ef910f8d99dc20582bad4b2e41871c53"
+  },
+  {
+    "module": "KnotRemanence.FixedSourceGenericPath",
+    "source_sha256": "704071688c7c9089205f21418447bb21a7e6a578dd1bd7f6d9b2decae67ef466",
+    "packaged_sha256": "704071688c7c9089205f21418447bb21a7e6a578dd1bd7f6d9b2decae67ef466"
+  },
+  {
+    "module": "KnotRemanence.GPVActiveArrow",
+    "source_sha256": "2654b1168595b14d3dea429cea6bf454d69eca8c983ab36ee78ed82b542d4084",
+    "packaged_sha256": "2654b1168595b14d3dea429cea6bf454d69eca8c983ab36ee78ed82b542d4084"
+  },
+  {
+    "module": "KnotRemanence.GPVActivePackets",
+    "source_sha256": "0b39f18061c388e652412fa0873ec9b68595219d3b4f2625ce4ccc8de84983f1",
+    "packaged_sha256": "0b39f18061c388e652412fa0873ec9b68595219d3b4f2625ce4ccc8de84983f1"
+  },
+  {
+    "module": "KnotRemanence.GPVArrowDescent",
+    "source_sha256": "5ba7a8267e234c02a67bcf51af243ffda2eb39ff93433547d72c05608f144904",
+    "packaged_sha256": "5ba7a8267e234c02a67bcf51af243ffda2eb39ff93433547d72c05608f144904"
+  },
+  {
+    "module": "KnotRemanence.GPVChordPullGeometry",
+    "source_sha256": "b169494877d912a36e6d28fe5490207515236b176625d43cf7b1fcff159a431c",
+    "packaged_sha256": "b169494877d912a36e6d28fe5490207515236b176625d43cf7b1fcff159a431c"
+  },
+  {
+    "module": "KnotRemanence.GPVCompression",
+    "source_sha256": "f4bc07950f3b027064d886986b63393ed10918072535936871400b8479994f91",
+    "packaged_sha256": "f4bc07950f3b027064d886986b63393ed10918072535936871400b8479994f91"
+  },
+  {
+    "module": "KnotRemanence.GPVExtension",
+    "source_sha256": "0cbdd91799aff4de3a361711ea4e59423d1b7bd66e4184453d7ac806c9791b25",
+    "packaged_sha256": "0cbdd91799aff4de3a361711ea4e59423d1b7bd66e4184453d7ac806c9791b25"
+  },
+  {
+    "module": "KnotRemanence.GPVFirstBad",
+    "source_sha256": "7f8ad1cfb03e01a3d0302c163b4b29292eac938c76c83f313347dda842a662a2",
+    "packaged_sha256": "7f8ad1cfb03e01a3d0302c163b4b29292eac938c76c83f313347dda842a662a2"
+  },
+  {
+    "module": "KnotRemanence.GPVFreshLabels",
+    "source_sha256": "326ad80ad2b50af2bcfb273cf83f1ff4d34cebaceca1f94a5a916097b6949802",
+    "packaged_sha256": "326ad80ad2b50af2bcfb273cf83f1ff4d34cebaceca1f94a5a916097b6949802"
+  },
+  {
+    "module": "KnotRemanence.GPVGapPlacement",
+    "source_sha256": "2d2749cc626cfae98a772c2ee8ef0c1abfabe1175576b919e62fa2ef7b50be59",
+    "packaged_sha256": "2d2749cc626cfae98a772c2ee8ef0c1abfabe1175576b919e62fa2ef7b50be59"
+  },
+  {
+    "module": "KnotRemanence.GPVGapReduction",
+    "source_sha256": "2fbfd3bb5a526e71c0148b35551b1176fe176db7d692047d4296392a46e8c6c4",
+    "packaged_sha256": "2fbfd3bb5a526e71c0148b35551b1176fe176db7d692047d4296392a46e8c6c4"
+  },
+  {
+    "module": "KnotRemanence.GPVLocalMoves",
+    "source_sha256": "1817722a2d2ea56337b827149f05b43e84bba159c33bb25396e09892ad862c4c",
+    "packaged_sha256": "1817722a2d2ea56337b827149f05b43e84bba159c33bb25396e09892ad862c4c"
+  },
+  {
+    "module": "KnotRemanence.GPVPacketDescent",
+    "source_sha256": "2d6a09fef1827cb311ef3d325a5b7d263011fbd1a729d038f5d178ff8a860e2e",
+    "packaged_sha256": "2d6a09fef1827cb311ef3d325a5b7d263011fbd1a729d038f5d178ff8a860e2e"
+  },
+  {
+    "module": "KnotRemanence.GPVPlacedPacket",
+    "source_sha256": "879d87170ce0e9c7873af43b793d59e3fe6eb084b0638d96f6948031a3304dad",
+    "packaged_sha256": "879d87170ce0e9c7873af43b793d59e3fe6eb084b0638d96f6948031a3304dad"
+  },
+  {
+    "module": "KnotRemanence.GPVPositionedGauss",
+    "source_sha256": "28dc27ca56b50be07d5aac44c5e338ec7cf075bd4686e2272fa2aaab061b2453",
+    "packaged_sha256": "28dc27ca56b50be07d5aac44c5e338ec7cf075bd4686e2272fa2aaab061b2453"
+  },
+  {
+    "module": "KnotRemanence.GPVPositionedReduction",
+    "source_sha256": "6ff97f4cc1a7d22443cad0689a2ebe209aab2916a8df06b8d84152d90eeaa27b",
+    "packaged_sha256": "6ff97f4cc1a7d22443cad0689a2ebe209aab2916a8df06b8d84152d90eeaa27b"
+  },
+  {
+    "module": "KnotRemanence.GPVPullOrder",
+    "source_sha256": "25f7cea032462875f044b5cb795c7381ac375fc52d3ae5e4529095d40c88f842",
+    "packaged_sha256": "25f7cea032462875f044b5cb795c7381ac375fc52d3ae5e4529095d40c88f842"
+  },
+  {
+    "module": "KnotRemanence.GPVReduction",
+    "source_sha256": "73db8e01aefc1cf45a371fad32ec5da7eba7dbd48bcab64ae88c90edac8e4c9f",
+    "packaged_sha256": "73db8e01aefc1cf45a371fad32ec5da7eba7dbd48bcab64ae88c90edac8e4c9f"
+  },
+  {
+    "module": "KnotRemanence.GPVTerminalTable",
+    "source_sha256": "183ad774f1c6ecc1eedb2c6d2a9773db2d226bfe3ce85715a057fbb77b26d1bd",
+    "packaged_sha256": "183ad774f1c6ecc1eedb2c6d2a9773db2d226bfe3ce85715a057fbb77b26d1bd"
+  },
+  {
+    "module": "KnotRemanence.GPVTermination",
+    "source_sha256": "0d7e739ba9d89a8db4cd4d09c6f9ff921ac630920f34c2ead96f9054050e9fed",
+    "packaged_sha256": "0d7e739ba9d89a8db4cd4d09c6f9ff921ac630920f34c2ead96f9054050e9fed"
+  },
+  {
+    "module": "KnotRemanence.GPVWeights",
+    "source_sha256": "ab9e0a65cfdc6e57577f44b34c6a469a7c2392d4a1f1e5c14457ba74d9b5fb60",
+    "packaged_sha256": "ab9e0a65cfdc6e57577f44b34c6a469a7c2392d4a1f1e5c14457ba74d9b5fb60"
+  },
+  {
+    "module": "KnotRemanence.GaussAxisPairGeometry",
+    "source_sha256": "482d1e55b8ccb5818f6d943953eaabe3c53d115ff0babe8e0444cda7cb34b8bf",
+    "packaged_sha256": "482d1e55b8ccb5818f6d943953eaabe3c53d115ff0babe8e0444cda7cb34b8bf"
+  },
+  {
+    "module": "KnotRemanence.GaussAxisTripleGeometry",
+    "source_sha256": "0ac8f1428db9a626c9091fff27ce5c7bb2327122c102d880f7c10300cd90e739",
+    "packaged_sha256": "0ac8f1428db9a626c9091fff27ce5c7bb2327122c102d880f7c10300cd90e739"
+  },
+  {
+    "module": "KnotRemanence.GaussLocality",
+    "source_sha256": "d32ffd8d5e2f8eaadf7967dd7dcce40fe349d61b1e71da7c0f1e790786262960",
+    "packaged_sha256": "d32ffd8d5e2f8eaadf7967dd7dcce40fe349d61b1e71da7c0f1e790786262960"
+  },
+  {
+    "module": "KnotRemanence.GenericGaussAxis",
+    "source_sha256": "60f3fac5854b698d2544bb5866eb6ae7094d278a8f56612417fc3d1ed8305785",
+    "packaged_sha256": "60f3fac5854b698d2544bb5866eb6ae7094d278a8f56612417fc3d1ed8305785"
+  },
+  {
+    "module": "KnotRemanence.GenericIncidenceDimension",
+    "source_sha256": "fb0e7d72026cd9dc429b91042d2059ac7cfad818c4753d39e00ac2f8734b93de",
+    "packaged_sha256": "fb0e7d72026cd9dc429b91042d2059ac7cfad818c4753d39e00ac2f8734b93de"
+  },
+  {
+    "module": "KnotRemanence.GenericPolygons",
+    "source_sha256": "4646b8c750ba8405d26e2a026d821c925d6e4a6647302ee6722e080bf1c32981",
+    "packaged_sha256": "4646b8c750ba8405d26e2a026d821c925d6e4a6647302ee6722e080bf1c32981"
+  },
+  {
+    "module": "KnotRemanence.GeometricGaussCancellation",
+    "source_sha256": "4731d6d8560ca06a19140cb539cc21e798376331adad5fd8b416e2007296044e",
+    "packaged_sha256": "4731d6d8560ca06a19140cb539cc21e798376331adad5fd8b416e2007296044e"
+  },
+  {
+    "module": "KnotRemanence.Geometry",
+    "source_sha256": "54053f9291d2d031787e03ebec9194408b8e816f1b664f73bdc4f44983040b95",
+    "packaged_sha256": "54053f9291d2d031787e03ebec9194408b8e816f1b664f73bdc4f44983040b95"
+  },
+  {
+    "module": "KnotRemanence.IndependentFiberDimension",
+    "source_sha256": "6b6b5799f0785236db6c4ef3067810e80d1c8b0dfdd9c6977a198c4007f5d1f2",
+    "packaged_sha256": "6b6b5799f0785236db6c4ef3067810e80d1c8b0dfdd9c6977a198c4007f5d1f2"
+  },
+  {
+    "module": "KnotRemanence.IndexedCriticalDimension",
+    "source_sha256": "99f7d223e2b4472f376d5bb72419b9f46c13cb0c0768450f412eeb9a7530e26d",
+    "packaged_sha256": "99f7d223e2b4472f376d5bb72419b9f46c13cb0c0768450f412eeb9a7530e26d"
+  },
+  {
+    "module": "KnotRemanence.IndexedDoubleDimension",
+    "source_sha256": "c389353c198a6befb959f06bb5b3fa5004073bdb0ffbc03f82857596098ee803",
+    "packaged_sha256": "c389353c198a6befb959f06bb5b3fa5004073bdb0ffbc03f82857596098ee803"
+  },
+  {
+    "module": "KnotRemanence.InscribedApproximation",
+    "source_sha256": "17059638c7895a479af7eeba3128a261e6ed89bb55293cee68092f2d39b534f0",
+    "packaged_sha256": "17059638c7895a479af7eeba3128a261e6ed89bb55293cee68092f2d39b534f0"
+  },
+  {
+    "module": "KnotRemanence.LocalCrossings",
+    "source_sha256": "b743c24d8868778487586659728c36902ca92170be5411d42ffff1198a45f3ec",
+    "packaged_sha256": "b743c24d8868778487586659728c36902ca92170be5411d42ffff1198a45f3ec"
+  },
+  {
+    "module": "KnotRemanence.LocalToGlobalConnections",
+    "source_sha256": "a84c23f7c1fd0f1efafaaee0253a00b8007d76256ae8eb904713b5f313df429b",
+    "packaged_sha256": "a84c23f7c1fd0f1efafaaee0253a00b8007d76256ae8eb904713b5f313df429b"
+  },
+  {
+    "module": "KnotRemanence.LongCutAmbient",
+    "source_sha256": "abcd25aa6bee38299047d77e638c9fd1ea0ee6560480b5cbb3a26a84c9404aa6",
+    "packaged_sha256": "abcd25aa6bee38299047d77e638c9fd1ea0ee6560480b5cbb3a26a84c9404aa6"
+  },
+  {
+    "module": "KnotRemanence.LongCutChoice",
+    "source_sha256": "803c9f2b2f5f7cf11f4eae82d661aef85363e723b07f20ad398785558ceae5ca",
+    "packaged_sha256": "803c9f2b2f5f7cf11f4eae82d661aef85363e723b07f20ad398785558ceae5ca"
+  },
+  {
+    "module": "KnotRemanence.LongCutClock",
+    "source_sha256": "440bde1eaa1a2dbe9b216f33ef6af07fbf1326ae13d731b90455eccccbc11a0e",
+    "packaged_sha256": "440bde1eaa1a2dbe9b216f33ef6af07fbf1326ae13d731b90455eccccbc11a0e"
+  },
+  {
+    "module": "KnotRemanence.LongCutClosure",
+    "source_sha256": "3b434602df30b115366023d886d69f1fd35fbae6d5a716940a7885d749281893",
+    "packaged_sha256": "3b434602df30b115366023d886d69f1fd35fbae6d5a716940a7885d749281893"
+  },
+  {
+    "module": "KnotRemanence.LongCutCompactIsotopy",
+    "source_sha256": "5b450a577fd8ec72f507a70266bd1ffb9cd342a635b525e943cf730392fff854",
+    "packaged_sha256": "5b450a577fd8ec72f507a70266bd1ffb9cd342a635b525e943cf730392fff854"
+  },
+  {
+    "module": "KnotRemanence.LongCutCurve",
+    "source_sha256": "a0e6bc1d520dbb98a52de8061e26a64c2039f5a4726dd48089d4dfe47d7ae119",
+    "packaged_sha256": "a0e6bc1d520dbb98a52de8061e26a64c2039f5a4726dd48089d4dfe47d7ae119"
+  },
+  {
+    "module": "KnotRemanence.LongCutFrame",
+    "source_sha256": "317bbb0c511e6f7580de3d880e711c312050f23f7f6144379aa4221416201083",
+    "packaged_sha256": "317bbb0c511e6f7580de3d880e711c312050f23f7f6144379aa4221416201083"
+  },
+  {
+    "module": "KnotRemanence.LongCutGauss",
+    "source_sha256": "03b8c225422253552b77bb7aaa23a69fb41a546497aa5d95c13cdf231c9ba8ae",
+    "packaged_sha256": "03b8c225422253552b77bb7aaa23a69fb41a546497aa5d95c13cdf231c9ba8ae"
+  },
+  {
+    "module": "KnotRemanence.LongCutInversion",
+    "source_sha256": "20d142f3e4fd5bed145f9e5f19a8a4825cfd98236cac7fc92d05692cd88f1f68",
+    "packaged_sha256": "20d142f3e4fd5bed145f9e5f19a8a4825cfd98236cac7fc92d05692cd88f1f68"
+  },
+  {
+    "module": "KnotRemanence.LongCutSigns",
+    "source_sha256": "4766eefaf3858b0139f17ae4b411c54c7ea8fdcb23744f9dbc152588f0919ad4",
+    "packaged_sha256": "4766eefaf3858b0139f17ae4b411c54c7ea8fdcb23744f9dbc152588f0919ad4"
+  },
+  {
+    "module": "KnotRemanence.LongCutSphere",
+    "source_sha256": "e3da6381b74c0b71b3c0d58bf3120fb3ff62bda369b04ca001c37e613a11d06c",
+    "packaged_sha256": "e3da6381b74c0b71b3c0d58bf3120fb3ff62bda369b04ca001c37e613a11d06c"
+  },
+  {
+    "module": "KnotRemanence.LongCutSphereRotation",
+    "source_sha256": "f904a89667b0534f166f45f18e74b5de4631f5b55bae94c66dee8c1ae4c4ab90",
+    "packaged_sha256": "f904a89667b0534f166f45f18e74b5de4631f5b55bae94c66dee8c1ae4c4ab90"
+  },
+  {
+    "module": "KnotRemanence.LongDiagramRemanence",
+    "source_sha256": "f01f77ebcbd9a13d73a5081880132d9fa991c09f25683bd3d633663e71074a0b",
+    "packaged_sha256": "f01f77ebcbd9a13d73a5081880132d9fa991c09f25683bd3d633663e71074a0b"
+  },
+  {
+    "module": "KnotRemanence.MixedGaussDiagrams",
+    "source_sha256": "e259b4754c7d7b39bec3c996069e7ba74544becb89032aa94c2394ea6844baee",
+    "packaged_sha256": "e259b4754c7d7b39bec3c996069e7ba74544becb89032aa94c2394ea6844baee"
+  },
+  {
+    "module": "KnotRemanence.NumberedDeletionGauss",
+    "source_sha256": "e8e9f1fb42e919b19cf22aaad1ee91d03ff824e0b6b7f4199cb578d2de1db651",
+    "packaged_sha256": "e8e9f1fb42e919b19cf22aaad1ee91d03ff824e0b6b7f4199cb578d2de1db651"
+  },
+  {
+    "module": "KnotRemanence.NumberedPolygons",
+    "source_sha256": "040d670fc838b62aa363c07b5e1ec950771056337acf607ff2a0ece036fb2994",
+    "packaged_sha256": "040d670fc838b62aa363c07b5e1ec950771056337acf607ff2a0ece036fb2994"
+  },
+  {
+    "module": "KnotRemanence.OrderZeroBoundary",
+    "source_sha256": "b3ac345740c9f83c4879648effcb81b02f060733ade41a88400c08e3275cb37e",
+    "packaged_sha256": "b3ac345740c9f83c4879648effcb81b02f060733ade41a88400c08e3275cb37e"
+  },
+  {
+    "module": "KnotRemanence.OrderedDeletionWitnesses",
+    "source_sha256": "273ef9b8d89560186db4e3bf28303046e376f9121e21bd4eb445fa49f7bebc38",
+    "packaged_sha256": "273ef9b8d89560186db4e3bf28303046e376f9121e21bd4eb445fa49f7bebc38"
+  },
+  {
+    "module": "KnotRemanence.OrderedGaussCompression",
+    "source_sha256": "6bca508521623218184dad5e19663e107e45079355cf99d7e483d76a0822c09c",
+    "packaged_sha256": "6bca508521623218184dad5e19663e107e45079355cf99d7e483d76a0822c09c"
+  },
+  {
+    "module": "KnotRemanence.OrderedMotionValues",
+    "source_sha256": "e48e8bccd892a567592681f10c8b577517ee7d05f0a4cf1a9efc7b9945f8fb09",
+    "packaged_sha256": "e48e8bccd892a567592681f10c8b577517ee7d05f0a4cf1a9efc7b9945f8fb09"
+  },
+  {
+    "module": "KnotRemanence.OrderedSourceCompression",
+    "source_sha256": "180dd94713c28d2b8b0aedb3b1044888ae7b7490d681cd74f6451c9032cb0692",
+    "packaged_sha256": "180dd94713c28d2b8b0aedb3b1044888ae7b7490d681cd74f6451c9032cb0692"
+  },
+  {
+    "module": "KnotRemanence.OrderedSourcePaths",
+    "source_sha256": "0818736e891dcb17c518f2051ce728f8eef94f6865c071a055cac516ac8aeabb",
+    "packaged_sha256": "0818736e891dcb17c518f2051ce728f8eef94f6865c071a055cac516ac8aeabb"
+  },
+  {
+    "module": "KnotRemanence.PassiveCollinearDimension",
+    "source_sha256": "edd8903aafc51a4cf4becfcb49f3e0a8e9e246289241a9abd016bed5cfb613f2",
+    "packaged_sha256": "edd8903aafc51a4cf4becfcb49f3e0a8e9e246289241a9abd016bed5cfb613f2"
+  },
+  {
+    "module": "KnotRemanence.PassiveTangentDimension",
+    "source_sha256": "9b924b0b57128d0eed145bb72a3bf17fe3cf70f3596287d20d908a8364da4b40",
+    "packaged_sha256": "9b924b0b57128d0eed145bb72a3bf17fe3cf70f3596287d20d908a8364da4b40"
+  },
+  {
+    "module": "KnotRemanence.PlaneIncidenceDimension",
+    "source_sha256": "b6c854934f448227f892a9ec24e5341213ed4e5489d0bfe932cdf2a306b3537a",
+    "packaged_sha256": "b6c854934f448227f892a9ec24e5341213ed4e5489d0bfe932cdf2a306b3537a"
+  },
+  {
+    "module": "KnotRemanence.PlaneSections",
+    "source_sha256": "4e36fe9233db92011ab2ad8cc9b019e2619fc3f15d31739152ad72e22587bfd1",
+    "packaged_sha256": "4e36fe9233db92011ab2ad8cc9b019e2619fc3f15d31739152ad72e22587bfd1"
+  },
+  {
+    "module": "KnotRemanence.PolygonCircle",
+    "source_sha256": "18adebda052c030f7fd94b30a80e8aa976a47dd39101b67b3097d38d3dd579c4",
+    "packaged_sha256": "18adebda052c030f7fd94b30a80e8aa976a47dd39101b67b3097d38d3dd579c4"
+  },
+  {
+    "module": "KnotRemanence.PolygonCrossing",
+    "source_sha256": "9f72a53e609f03b59ccb798b9596d9668a1e3407bebb5d2af2005bc073a0d366",
+    "packaged_sha256": "9f72a53e609f03b59ccb798b9596d9668a1e3407bebb5d2af2005bc073a0d366"
+  },
+  {
+    "module": "KnotRemanence.PolygonDeletion",
+    "source_sha256": "5e7ffcade25fa3a90faa5d5b81e8089804655053028a923992e496fd037c7b48",
+    "packaged_sha256": "5e7ffcade25fa3a90faa5d5b81e8089804655053028a923992e496fd037c7b48"
+  },
+  {
+    "module": "KnotRemanence.PolygonDisplacement",
+    "source_sha256": "eddec4b63bd4853d2c24a55625f6d356e0b46d02a35d6ff40c06e383a279b7c8",
+    "packaged_sha256": "eddec4b63bd4853d2c24a55625f6d356e0b46d02a35d6ff40c06e383a279b7c8"
+  },
+  {
+    "module": "KnotRemanence.PolygonEdgeSubdivision",
+    "source_sha256": "8b505eaea85c3d03046efa47e5520fd1bd0565f2f5a7423914b5fa3896cd3074",
+    "packaged_sha256": "8b505eaea85c3d03046efa47e5520fd1bd0565f2f5a7423914b5fa3896cd3074"
+  },
+  {
+    "module": "KnotRemanence.PolygonEmbedding",
+    "source_sha256": "0af377866ebb34421abeb542974596d2aa45490a4d1aef7d7f75decef4bbb996",
+    "packaged_sha256": "0af377866ebb34421abeb542974596d2aa45490a4d1aef7d7f75decef4bbb996"
+  },
+  {
+    "module": "KnotRemanence.PolygonEvent",
+    "source_sha256": "9b53eef538f900a14894021e333bf41ed053b61f1e1ff8d266fb8cb3d5011578",
+    "packaged_sha256": "9b53eef538f900a14894021e333bf41ed053b61f1e1ff8d266fb8cb3d5011578"
+  },
+  {
+    "module": "KnotRemanence.PolygonGaussEvent",
+    "source_sha256": "a3a41caae336bdc269c4c4bd7a9efc206fd5e4b67f91e4f6c1c29f20677d1c31",
+    "packaged_sha256": "a3a41caae336bdc269c4c4bd7a9efc206fd5e4b67f91e4f6c1c29f20677d1c31"
+  },
+  {
+    "module": "KnotRemanence.PolygonGaussSigns",
+    "source_sha256": "c5fcf4d167efa7f21cc04afeeda9ff1754a27dcc10405c58101770adae4a347a",
+    "packaged_sha256": "c5fcf4d167efa7f21cc04afeeda9ff1754a27dcc10405c58101770adae4a347a"
+  },
+  {
+    "module": "KnotRemanence.PolygonLongCut",
+    "source_sha256": "b026317d51c9e903232aca554ea4e609a6e331e321d1ae7178396874b03870df",
+    "packaged_sha256": "b026317d51c9e903232aca554ea4e609a6e331e321d1ae7178396874b03870df"
+  },
+  {
+    "module": "KnotRemanence.PolygonLongCutData",
+    "source_sha256": "3263b35e8c897498918bf62234f0937568caa74c285ed2f92b45261eef922520",
+    "packaged_sha256": "3263b35e8c897498918bf62234f0937568caa74c285ed2f92b45261eef922520"
+  },
+  {
+    "module": "KnotRemanence.PolygonLongCutSigns",
+    "source_sha256": "5338649016a94d13797c1da92224c72cadbd5fb6242ee8079caa703345174a55",
+    "packaged_sha256": "5338649016a94d13797c1da92224c72cadbd5fb6242ee8079caa703345174a55"
+  },
+  {
+    "module": "KnotRemanence.PolygonPeriodic",
+    "source_sha256": "7e55aae7a9ee7529343c23bf58063795a614b556f52fd72790b4eb553cadc501",
+    "packaged_sha256": "7e55aae7a9ee7529343c23bf58063795a614b556f52fd72790b4eb553cadc501"
+  },
+  {
+    "module": "KnotRemanence.PolygonProjectionVisits",
+    "source_sha256": "1c0fcf52a80e0590a64dc5aebe7a4c571db447f0a9881e7b3d110d729f1cb088",
+    "packaged_sha256": "1c0fcf52a80e0590a64dc5aebe7a4c571db447f0a9881e7b3d110d729f1cb088"
+  },
+  {
+    "module": "KnotRemanence.PolygonResolutionRealization",
+    "source_sha256": "7c674997fc38d9136657bd881ce74e64afac68e2c66f7072626c4d975c18bc1a",
+    "packaged_sha256": "7c674997fc38d9136657bd881ce74e64afac68e2c66f7072626c4d975c18bc1a"
+  },
+  {
+    "module": "KnotRemanence.PolygonSimplicity",
+    "source_sha256": "fa1f878108f3c37fa92b497633c5e247ab3a8d36fe4977a2799680103b474569",
+    "packaged_sha256": "fa1f878108f3c37fa92b497633c5e247ab3a8d36fe4977a2799680103b474569"
+  },
+  {
+    "module": "KnotRemanence.PolygonTraversalOrder",
+    "source_sha256": "247a97a3d0d6893cf78d28c6a347ff28c650b4ced595812d1c0b9419d2ca5c78",
+    "packaged_sha256": "247a97a3d0d6893cf78d28c6a347ff28c650b4ced595812d1c0b9419d2ca5c78"
+  },
+  {
+    "module": "KnotRemanence.PrescribedEndpoints",
+    "source_sha256": "249332b11beb857588aed5b849fa19ee12d45c89972fbb8b5ca29b0a8c378c7e",
+    "packaged_sha256": "249332b11beb857588aed5b849fa19ee12d45c89972fbb8b5ca29b0a8c378c7e"
+  },
+  {
+    "module": "KnotRemanence.ProtectedSelection",
+    "source_sha256": "4bedac45657b8b1e4a07ee44a8f292dcbafa7d833b9b2e1f01c838e58efd7111",
+    "packaged_sha256": "4bedac45657b8b1e4a07ee44a8f292dcbafa7d833b9b2e1f01c838e58efd7111"
+  },
+  {
+    "module": "KnotRemanence.QuadrupleReordering",
+    "source_sha256": "44b517fad183c4b23739e7980db0968332bc9e601150c559f5be2418446748ad",
+    "packaged_sha256": "44b517fad183c4b23739e7980db0968332bc9e601150c559f5be2418446748ad"
+  },
+  {
+    "module": "KnotRemanence.Reconstruction",
+    "source_sha256": "d47f31e1f68174bb9e331084b023e482c239981f0b75c6e316edc049e267ffbc",
+    "packaged_sha256": "d47f31e1f68174bb9e331084b023e482c239981f0b75c6e316edc049e267ffbc"
+  },
+  {
+    "module": "KnotRemanence.RegularCollinearDimension",
+    "source_sha256": "c576fec1c8c87cfea5e3bafc2b09f8bfbe86df100cdede04c414470871ec2c86",
+    "packaged_sha256": "c576fec1c8c87cfea5e3bafc2b09f8bfbe86df100cdede04c414470871ec2c86"
+  },
+  {
+    "module": "KnotRemanence.RegularLevelDimension",
+    "source_sha256": "64e0fec51fb8eb3b0157de117c7b36f4b9a5eeb5d52ac8e7215f6c31d16fee05",
+    "packaged_sha256": "64e0fec51fb8eb3b0157de117c7b36f4b9a5eeb5d52ac8e7215f6c31d16fee05"
+  },
+  {
+    "module": "KnotRemanence.RegularSliceLongCut",
+    "source_sha256": "5257b2459194370a71bdab8b5447e4f4ad67e05a852ddd7984944d66b8e63e5a",
+    "packaged_sha256": "5257b2459194370a71bdab8b5447e4f4ad67e05a852ddd7984944d66b8e63e5a"
+  },
+  {
+    "module": "KnotRemanence.ResolutionClosure",
+    "source_sha256": "452cf5b938cc3f1666aa3bdf33580b8df3cfc6167b923123b83779dabed0eac1",
+    "packaged_sha256": "452cf5b938cc3f1666aa3bdf33580b8df3cfc6167b923123b83779dabed0eac1"
+  },
+  {
+    "module": "KnotRemanence.ResolutionCutoff",
+    "source_sha256": "946d1617b46bc311e538b3077b24ccf0cf72923880f978b7ad8bf0c6d73cacb9",
+    "packaged_sha256": "946d1617b46bc311e538b3077b24ccf0cf72923880f978b7ad8bf0c6d73cacb9"
+  },
+  {
+    "module": "KnotRemanence.ResolutionTransport",
+    "source_sha256": "2cd2924f0b62b1cfcc3d92171e56c2a91e5768bd53a21bcf3c047599c2a3d3d5",
+    "packaged_sha256": "2cd2924f0b62b1cfcc3d92171e56c2a91e5768bd53a21bcf3c047599c2a3d3d5"
+  },
+  {
+    "module": "KnotRemanence.ScalarRegularLevels",
+    "source_sha256": "cfe391a41c1241ef7ba3eb6ccb363cd633a786d8780cf35825e8bcf4d5303390",
+    "packaged_sha256": "cfe391a41c1241ef7ba3eb6ccb363cd633a786d8780cf35825e8bcf4d5303390"
+  },
+  {
+    "module": "KnotRemanence.SecantTangents",
+    "source_sha256": "fa29cc24c1b3435931f9d40b1104012ad275209135f5177ce0c88aff639d1817",
+    "packaged_sha256": "fa29cc24c1b3435931f9d40b1104012ad275209135f5177ce0c88aff639d1817"
+  },
+  {
+    "module": "KnotRemanence.SignedHeightIsotopy",
+    "source_sha256": "07d41a80aa5b06e84a4f771f54d6136a118f6736b78cdfefba10a205f6f54a8b",
+    "packaged_sha256": "07d41a80aa5b06e84a4f771f54d6136a118f6736b78cdfefba10a205f6f54a8b"
+  },
+  {
+    "module": "KnotRemanence.SingularResolutionValue",
+    "source_sha256": "91eab9504782c8e451e79f0668653e7efc7bfe9896082fce1f141a267b03dad1",
+    "packaged_sha256": "91eab9504782c8e451e79f0668653e7efc7bfe9896082fce1f141a267b03dad1"
+  },
+  {
+    "module": "KnotRemanence.SmallAmbientMotion",
+    "source_sha256": "ece5a2c1c0852d145902b5a5aeedb22f912335bc595163541fb2df8c14aeb2c3",
+    "packaged_sha256": "ece5a2c1c0852d145902b5a5aeedb22f912335bc595163541fb2df8c14aeb2c3"
+  },
+  {
+    "module": "KnotRemanence.SmoothCrossingResolution",
+    "source_sha256": "e8d7f97a16623ef6d951add6a8986daaca03594270b77043fad4a3a5d40fdcc5",
+    "packaged_sha256": "e8d7f97a16623ef6d951add6a8986daaca03594270b77043fad4a3a5d40fdcc5"
+  },
+  {
+    "module": "KnotRemanence.SmoothResolutionFamily",
+    "source_sha256": "19a4f0691143a2771562c5f82cbf9ea46dfcf0adecfd572010d9d3e197d351cc",
+    "packaged_sha256": "19a4f0691143a2771562c5f82cbf9ea46dfcf0adecfd572010d9d3e197d351cc"
+  },
+  {
+    "module": "KnotRemanence.SourceMotion",
+    "source_sha256": "bf51066ee277c0ea160ffebeb6b3b30153b6e172d7eb0ec77c2d354aaa15e6a8",
+    "packaged_sha256": "bf51066ee277c0ea160ffebeb6b3b30153b6e172d7eb0ec77c2d354aaa15e6a8"
+  },
+  {
+    "module": "KnotRemanence.SpatialWitness",
+    "source_sha256": "489f348d1ee07510d21f239d2de4b31f0011dc0b8b39b386d45508c25d264df3",
+    "packaged_sha256": "489f348d1ee07510d21f239d2de4b31f0011dc0b8b39b386d45508c25d264df3"
+  },
+  {
+    "module": "KnotRemanence.StaircaseEvents",
+    "source_sha256": "3eadc0a2f75fc2c96892786dcc67cb974a7eb27acc6910253616c861ccbb3f6d",
+    "packaged_sha256": "3eadc0a2f75fc2c96892786dcc67cb974a7eb27acc6910253616c861ccbb3f6d"
+  },
+  {
+    "module": "KnotRemanence.SubdiagramInversion",
+    "source_sha256": "4f74e86745dac7b71284282658dec01bce6e80f404861295cf86f464d47c4303",
+    "packaged_sha256": "4f74e86745dac7b71284282658dec01bce6e80f404861295cf86f464d47c4303"
+  },
+  {
+    "module": "KnotRemanence.TangentIncidenceDimension",
+    "source_sha256": "d993321a69384524c912a1a5e240280017706b05241516c5741b66e3c3ac3545",
+    "packaged_sha256": "d993321a69384524c912a1a5e240280017706b05241516c5741b66e3c3ac3545"
+  },
+  {
+    "module": "KnotRemanence.TangentPlanes",
+    "source_sha256": "64069dd6c69953ff26b79d17ed0d56f69d28d5df4a9e0dc7118fe55c5d04f893",
+    "packaged_sha256": "64069dd6c69953ff26b79d17ed0d56f69d28d5df4a9e0dc7118fe55c5d04f893"
+  },
+  {
+    "module": "KnotRemanence.UniformChordInterpolation",
+    "source_sha256": "5773f9bb5fcb7bedbd1c7f13e0fd8d1843da8cf4e1a5152c17b20cf398d44159",
+    "packaged_sha256": "5773f9bb5fcb7bedbd1c7f13e0fd8d1843da8cf4e1a5152c17b20cf398d44159"
+  },
+  {
+    "module": "KnotRemanence.VectorFiberDimension",
+    "source_sha256": "1c5686b5a1029d5c9c669c0327a862824ed585b2a16de1fd3a6f7a6b4ae23d53",
+    "packaged_sha256": "1c5686b5a1029d5c9c669c0327a862824ed585b2a16de1fd3a6f7a6b4ae23d53"
+  },
+  {
+    "module": "KnotRemanence.WallFreeIsotopy",
+    "source_sha256": "9e9f157b55c9db5de82fcd71f457bb123b07adf2577fb6aacaf2e12ea080b758",
+    "packaged_sha256": "9e9f157b55c9db5de82fcd71f457bb123b07adf2577fb6aacaf2e12ea080b758"
+  },
+  {
+    "module": "LabelTransport",
+    "source_sha256": "77401f91608f1c8421b33f124579bde852d5ed7cb51672fdc1f1d55f45e3414a",
+    "packaged_sha256": "7f8037365524a8ce527d9c43a433f233cad3ffffbcb2033c5fcbc55615fa345d"
+  },
+  {
+    "module": "LeafStripShrink",
+    "source_sha256": "c5dc6c6887e89a73db24ab5b594f8134288e417c86167b86803399a484477de6",
+    "packaged_sha256": "091035c20056398fc72679ea4189fb1e1223c09b1c6db97b51d8fc6e84a186fe"
+  },
+  {
+    "module": "LeafTipDeterminant",
+    "source_sha256": "18443ca32553f08a35244a770fb3ba7dfa400f7543288ee1b3476dab3293500e",
+    "packaged_sha256": "98a64f9bdf0cb9fa682e5ccbbbbd8fb3a1c7ca4bf948d3a4f7fc0e17fcdd48d2"
+  },
+  {
+    "module": "LiftPlanarMotion",
+    "source_sha256": "bbbe807fcb9fd94bda65e7d63878a558de28d18baa2ebde2faa3cacb8325ae23",
+    "packaged_sha256": "204f1e886e5c4bd369da1b773292f029f7309b404c6e7d33ab3c950deb30845f"
+  },
+  {
+    "module": "LocalCrossingFamily",
+    "source_sha256": "dcb6b359b5d67314a9383c67eecad1e50d972ab87cac10edcfc471163e1b7065",
+    "packaged_sha256": "78d3c7cc7249f7f6c4d06a9b95298464dba7709ee4d8e78a3930e7a4711630b8"
+  },
+  {
+    "module": "LocalJump",
+    "source_sha256": "2d7e997c9eeba35affa08bbe176265d954b2c5292fe1c15de247c7c39e4f8145",
+    "packaged_sha256": "5fe4809d06e77b3dfc75d6818af9f54cc7f7f44adf28982d9f07ee90c627cc6a"
+  },
+  {
+    "module": "LocalValueLaws",
+    "source_sha256": "3cd59346108182a115e281b12bb93d1b9a2aea4dc9bb39883e7d0a5bf1205886",
+    "packaged_sha256": "37391abc4cc4766c1af34d70f2bff09182dc6965922581d9b4ceb84a091fa2b4"
+  },
+  {
+    "module": "LocalizedPlaneGerms",
+    "source_sha256": "2007748df36419bf9af629079b0e49cda0b47e61b9b72b8cabe59cbe6efec96b",
+    "packaged_sha256": "29d2e99875a693cdf8242cdee460523a5f5abff2c1303e829fb0454f5388184e"
+  },
+  {
+    "module": "LongResolutionClosure",
+    "source_sha256": "288e7315977b181070a33b7cfcfa6dd101ce89d9fb809c173caa03708850dbcb",
+    "packaged_sha256": "ac3487605491b2bae20ab23c3c8ec3b09d735263fca1e645f03cf32dfc01fb22"
+  },
+  {
+    "module": "ManuscriptFromDrawings",
+    "source_sha256": "f29f00151d533e3959d4591439659adcede92befaffe6053d9ea587ac278d9ae",
+    "packaged_sha256": "e156d985c8b8bdecc2e65e291011598f149bc0987a35c1eeb65f8a43a05b2f84"
+  },
+  {
+    "module": "MarkedPlaneAlignment",
+    "source_sha256": "982ce897d7529b9649b910bd885e4dec5bfcee2fa5640cb65a37d970a7ead53b",
+    "packaged_sha256": "7bfd0b64a013e9dc412352366d9853e685a087869005fcfe2570e0d98c266bb7"
+  },
+  {
+    "module": "MatchedSlides",
+    "source_sha256": "757067c0707b4d22e71cf60e0d8844441b84320f161401ec3a9b54c75538361b",
+    "packaged_sha256": "9c01c39afdb33b2e281f42c7eea47ff8040aebb73226d033e83120039e128574"
+  },
+  {
+    "module": "MatchedSmoothTreeClock",
+    "source_sha256": "297d0322fb627ef00dd88d8d7c84e15abc3f19c2beda8cd7be68fb87dde2efe2",
+    "packaged_sha256": "d261d47e7df74d17d6f27ed888be4f87edb7d744b9fc088d4fce6c9c0e308ad0"
+  },
+  {
+    "module": "MatchedTerminalIntervals",
+    "source_sha256": "4feb3ebb45b47db57c4f29c28d82e6706399e0389d5b4bd268946bed55869b2b",
+    "packaged_sha256": "e7b9f1d034f407f677f04df743d247c3c6100bca2ea67b0588662ed494607db8"
+  },
+  {
+    "module": "Mesh",
+    "source_sha256": "1bbd4f3829ca952dd81f38e42080026b9e971814e24a9b5c7b4a88028b50459f",
+    "packaged_sha256": "848cec742afcbd01f8a1b85db27feafe909e5362e23d89de9a679b22cd5f0763"
+  },
+  {
+    "module": "NamedPullCorners",
+    "source_sha256": "9f243b7d71f3f46fe51243b94e8988125260b8e0a99af7926f309774ced4a5a3",
+    "packaged_sha256": "1ecacd84253022af96c613f9951d24b3f5a95d92925faa5ea0a15359bd95c0a4"
+  },
+  {
+    "module": "NamedResolutionValue",
+    "source_sha256": "9ec56e95f59174711ec9c2340eecafabf42ccd6a947efcde5eddab282b9a1232",
+    "packaged_sha256": "08042dd0366db7700dec40c21c1a3825311934eeef010d3a9f85bd1f7d2beb8c"
+  },
+  {
+    "module": "OneHoleDefinitions",
+    "source_sha256": "1fd53059622097e4abc6401f22964c2f9c910b2ae4d6c61d0f43f4ae10075b0c",
+    "packaged_sha256": "1fd53059622097e4abc6401f22964c2f9c910b2ae4d6c61d0f43f4ae10075b0c"
+  },
+  {
+    "module": "OrientedBackwardValue",
+    "source_sha256": "9af12792064340137ca731900664cda01aa5e6ee395bdcfaa7ec76889c43f7c6",
+    "packaged_sha256": "5a03b0ee49b328435f9fbb98ff868e7a63b4972f42587ade4f63769e8d5d393b"
+  },
+  {
+    "module": "OrientedCut",
+    "source_sha256": "41225c06de643ebce37eb6339b0b40c57bbcbd58ed26ab7f70d2e70299d81be0",
+    "packaged_sha256": "840a560f7fdc343aab770e9ddb8106802738db5365d24f6622074307e4f35280"
+  },
+  {
+    "module": "OrientedPolygonFormula",
+    "source_sha256": "13c54de8453e9c04d8960b68b857dcef1e944e2da630756c5d9b55afb3aa2982",
+    "packaged_sha256": "fd853a8a4485d45dabcc71ca49efe82fccb156e2919cf0ee5566b52c21c418ec"
+  },
+  {
+    "module": "OrientedRemanence",
+    "source_sha256": "9d9982aa1e1c68bbc1dfd3c6340a97aa761ef27cd78e78a1040e9a929d599deb",
+    "packaged_sha256": "31d0781d442802adf9df968124ad4b1f24f689f4690a2d1989b0e19a8e33ca2f"
+  },
+  {
+    "module": "OrientedRemanenceCore",
+    "source_sha256": "83bf29d69db304168cbb3911505f74bd67d6a528b5fc2cf769c8df68b8ce2dc9",
+    "packaged_sha256": "09103ba4342ec396aeed4275cb8df3f4e1f16fb12dd05941d89bfbe40fe25a32"
+  },
+  {
+    "module": "OutsideMarkedPoint",
+    "source_sha256": "f9a6dc6b8e4cd7ab17a3ff2cc0c67c4bd01c8d791a382685917658ca031192e7",
+    "packaged_sha256": "95e66c2a8f2a91c5a9405e2a59e8ddcbf46a98720f13dc76cdbad9dae7f13a50"
+  },
+  {
+    "module": "Padding",
+    "source_sha256": "309862f598ad05ec257b672fc1f80df28ca957e09382efbe8c14d4fe368b75c8",
+    "packaged_sha256": "ac718f165b74664439c374c05ff6497fccdcfb7dc0f148e025add585fdda9875"
+  },
+  {
+    "module": "PartialTreeAlignment",
+    "source_sha256": "863085beb35a28c4eeb50e099f29aee4edca44535567d7636a97a5003ddb21f5",
+    "packaged_sha256": "b4dde759d6d903d9901ec5d40e724bd782ab43500d85520c5a238f39e467a6ec"
+  },
+  {
+    "module": "PeriodicPull",
+    "source_sha256": "f1d7b4fa83d3328906ceb7edcbbe87a7f1173f6f394ca02ca563fe6baa3698f6",
+    "packaged_sha256": "222ba8de3bba76306b3b3a0cd787cb6326a34c9dfd0740e726a12d68b2093d0f"
+  },
+  {
+    "module": "PeriodicRoundedShadow",
+    "source_sha256": "6037f7a8bb40d5073cee141739c366475f33b43fa38d52cbe13122438ddb54ff",
+    "packaged_sha256": "bfdd48929597ecaca4abf7ad7d4ae4d63b658db892d24078a7dfc95cee3b5654"
+  },
+  {
+    "module": "PeriodicSmoothClock",
+    "source_sha256": "b9e28ae20f951948074830100e5616401749a12bdd28022d23a25d66aa3d3996",
+    "packaged_sha256": "93cd78487d5ed84933c3ad426c9a3ce6a3619fd06beea37a2d3a46fb6f9665d6"
+  },
+  {
+    "module": "PhysicalReduction",
+    "source_sha256": "9084eb9bde099263d6c9324012c035ca354d8334b020be70debcdcb29a393a38",
+    "packaged_sha256": "158016477eed67ec34461a56c972ccaa1eaebfb067f4dfb1da1c9d577560ad0e"
+  },
+  {
+    "module": "PlacedStripMotion",
+    "source_sha256": "084592bd85e5afe671c55f8a101054e43f1703f6439188e97db0d7536c0f0fc3",
+    "packaged_sha256": "8253061168be5a8217dc2787e8c76f6ede15dc8177d44377fd8f450188fbdf2a"
+  },
+  {
+    "module": "PolygonCornerChart",
+    "source_sha256": "683ac003e70d6d43eb6c93334053f445f48c08c518a1664f64949a8b5accc43d",
+    "packaged_sha256": "174fcda6ddfc5481e98572376af94bd4cb1aa92f95d5923862487d12b4c19870"
+  },
+  {
+    "module": "PositionedMoveSelection",
+    "source_sha256": "6751cdf03df7c6adf3ad5fcb548d52126fa167d2bf4bb42352094a38aa5e99ad",
+    "packaged_sha256": "6751cdf03df7c6adf3ad5fcb548d52126fa167d2bf4bb42352094a38aa5e99ad"
+  },
+  {
+    "module": "PositiveEnds",
+    "source_sha256": "e07771e11b33dcb17c8ea0c2687a0beaf94dc560100a39e3721953502012a4c1",
+    "packaged_sha256": "c6aad4c1927c5bd992dc989f1e938cebfb516263cc4d3ab5591b98c04f3169d7"
+  },
+  {
+    "module": "PositivePlaneFactors",
+    "source_sha256": "42a90f41df20cb1e2e2b5195a91f9586db0fcf973abb812d0dbc8c9bad559e3d",
+    "packaged_sha256": "ee3cbfccc6c9fec121e089f06d3f1ed511b267e12d75bc80643473ff03b8bcc1"
+  },
+  {
+    "module": "ProtectedEdgeRepair",
+    "source_sha256": "6603ad320cc209823a62ebf12dc9f8cb1a88002316fe20df4bdfe21461ee8181",
+    "packaged_sha256": "429b7017f78ffe3677239109582177082a6e570be96fabaf139a6851397c6d5f"
+  },
+  {
+    "module": "ProtectedForestGerms",
+    "source_sha256": "a4de2afed86bbee46dcdd1d83af6ffe78e29252469e7ed44232019a6eacd307f",
+    "packaged_sha256": "d905c811bd3f56cbe18db392b7a335af613b5b22939600b987169cd8c188256f"
+  },
+  {
+    "module": "PullChildLabels",
+    "source_sha256": "95ff88ca81e3b381c342ac5ebc6009e746cd6cb32aa27f393ed148376c49c2fe",
+    "packaged_sha256": "58554c02474c05e67933f6b94a46e158598822898129b233c76189d58d8e4095"
+  },
+  {
+    "module": "PullCornerHeights",
+    "source_sha256": "c1ebc160b7fa93e7c53befa42c84f41bdc8f7bb98e67c8a1675c085150d33682",
+    "packaged_sha256": "ff1d78424ec11b4ac3e4b20ac848a96e3ee6c55e186b1b32cdffec6ff687757f"
+  },
+  {
+    "module": "PullDoublePoints",
+    "source_sha256": "105c1085b7a0af156989cea24b6c21fdf2f7490b9e13450a9cbc7c6fcaa36bd8",
+    "packaged_sha256": "86ca11aa2dfd6d8dc57c8e0d14772d69177369181759503dc0774e3628e48b70"
+  },
+  {
+    "module": "PullProfile",
+    "source_sha256": "a5a6203955fe8cd94b8d2e3f7af71d0916da1b0305ffb6c819b3cfb781c6e18e",
+    "packaged_sha256": "bd327cbcc21970c10d473d9cd8f4f0b75a721b00762d1c17e3a3c90166e7fe6d"
+  },
+  {
+    "module": "PullSignRule",
+    "source_sha256": "64d2cb5b5ef2f443231b3755cafb8052b718ed08b6f70453ec3e3584b6fd526f",
+    "packaged_sha256": "1a49b6b5d90993d6100156fc6d6462648e40b2efbf7d439cb4db62ad0a4dd67e"
+  },
+  {
+    "module": "PullSites",
+    "source_sha256": "957bd14d336beee4fd0dba0d89eab98172b8dcd16a574e8aef84bc1c56e7e002",
+    "packaged_sha256": "95e4148e60bababc96d0e027425d65da48269ec7e3e95ea3974d377ab58aaec2"
+  },
+  {
+    "module": "PullTangent",
+    "source_sha256": "d6b7f53872bf26ac3dd2b5208f831f940716db5326aa4c3a4408748886c5abd7",
+    "packaged_sha256": "ea6d49d5f0e12d62e50bc217dff95fc71643e0aeae79af5f18e66ad49e851c2f"
+  },
+  {
+    "module": "PullTransport",
+    "source_sha256": "2bfe7d1629a174e971951730b7f4cee89c0bdc081db1934c2f5da6b5e7d506b3",
+    "packaged_sha256": "5f39fbe55443169ca39df8b97b4b8132cf5b01cc70f3df724feabd61821625a7"
+  },
+  {
+    "module": "PullVisitOrder",
+    "source_sha256": "9794433bd6cba78bc30c4beacfcb1fab6c79700bb4e9e3589431bd509ad0b7c1",
+    "packaged_sha256": "c01a149a732dcc0d70d7135b4579987cc547f39be40280369d223c517add2497"
+  },
+  {
+    "module": "PulledChildDisplay",
+    "source_sha256": "928852f0088abfbded4c7b7ea47121027af5525a70a270f2fbca7450984bc471",
+    "packaged_sha256": "696babb4e57af83cfb422c3e88d9a579b8b8a4f73c6c82c01e671e7037527719"
+  },
+  {
+    "module": "PulledCrossings",
+    "source_sha256": "4ee9ff6f00eb0e97197c3f6532d828c1b7234f9b22a22816779edca2c7810504",
+    "packaged_sha256": "e3e16a93a9699b98fe8c54a82e8b40a08cbe66bad0674ef72ced80faca495ca5"
+  },
+  {
+    "module": "PuncturedIsotopy",
+    "source_sha256": "17d002b06bcf90ff15114775d2d24ad635be2509bfe9aba2f5e61b8e10431c04",
+    "packaged_sha256": "1d08fc549c02e920ddba8cf36d97235d3a2b2ea62871c74fec6de645bff15ed8"
+  },
+  {
+    "module": "RealizedEncoding",
+    "source_sha256": "742ad2f2b5cb05acdfefaaeb1c467f3b92b2fef2618d6d8b60221d2a45ded6ff",
+    "packaged_sha256": "cd669d4f96cb74cea71817232cdb33f6cc9eb2e06329368a0777a76ca51cfa0f"
+  },
+  {
+    "module": "RealizedLongCurve",
+    "source_sha256": "5b68c7c6a630cd8d24f0836f3494f5958750ba52567959680ec9a1fed0b5a188",
+    "packaged_sha256": "62abccf24faf6ce64bdf7b2f81719ef931167ceb82eb25a8a28b4ac6b608f53c"
+  },
+  {
+    "module": "RealizedSignedShadow",
+    "source_sha256": "e8b6f99a16329dcf0842326be665d499c0e9ff3c9dead35644c3dadff99d653b",
+    "packaged_sha256": "ab4be60bb56f562885b3a82a9882697b1f0f730470dabc37a25fe40d0aba3a16"
+  },
+  {
+    "module": "ReclockedExteriorCorners",
+    "source_sha256": "cf042b94adcb9ee9654b7e1b402da117ef040f4b1c7dfc7191e7d89f9d357651",
+    "packaged_sha256": "1cc00b6f731c266d23dd8790f2498c0a328da608d8063109359feb4fc4bc223f"
+  },
+  {
+    "module": "RegularArcDisk",
+    "source_sha256": "b88efa28d4cd3d7a8cf3da81161766d4eb55defbab952db4f5b7615a40c66b5a",
+    "packaged_sha256": "fad35c7b8d3afba94238646bec32d98b055f258474a27bde33a8b221bb617baf"
+  },
+  {
+    "module": "RelativePlaneGerms",
+    "source_sha256": "8804cf61bb4190113dda6f0aab93e1dd2a5e3dff2c3e56bdf466500f772e1ecc",
+    "packaged_sha256": "3350abfc13f75c21d8bf1e9bd83fd9be347650e8681150be6aeb9860abb2c0d7"
+  },
+  {
+    "module": "RephaseDrawing",
+    "source_sha256": "fffb5445fa09b0c516929f844e9b3d878bcbe93dcf7b8919bc2489d75faa48c4",
+    "packaged_sha256": "3e41b0d55a05c15df0cf0440ffbefc9e5a4a76fee4b35cf067dc2222c100ad7f"
+  },
+  {
+    "module": "ResolvedExteriorHeights",
+    "source_sha256": "8d0a69d105d94eec5ebe223528a5f2f0b1819e3e32642611a1946bc5dd15c308",
+    "packaged_sha256": "23bb052aaf32bbe42b4777ce1e2eb705090c4977c41cb762885a5f02d735c4be"
+  },
+  {
+    "module": "RoundedClosedVisits",
+    "source_sha256": "38d84c7fd43cd6cf77dbe139d01eebdfac0afae571689e0c5c2c51b1111d6a98",
+    "packaged_sha256": "b0abd7bd06abdfb0d2d37df6bacd5cfa35f7de7ec0941b46cafdc226b1433bc7"
+  },
+  {
+    "module": "RoundedDeletionType",
+    "source_sha256": "01e02ace74edcc50d2a90cf23be9032e1c9c48ceebd8cb3077c2962988237d23",
+    "packaged_sha256": "b3336016c6693fc1014c1838f76bdd43c69e31e12765867f91252cd152344af0"
+  },
+  {
+    "module": "RoundedFlatCut",
+    "source_sha256": "6e8b29db89f3303a4fa7c8c498151216b8aed17401c3fb38a0a56e0f2cd83f00",
+    "packaged_sha256": "63e0cb529bf1336389f4992a146a3cb59806472338876319881a7f4d78a3d270"
+  },
+  {
+    "module": "SeamDiskPole",
+    "source_sha256": "6196b395581eb5486058cdd477e18914809bd7c399d1a5eedb7e76da0aa9c658",
+    "packaged_sha256": "9f3a21bcbcb8cc27130a8f8bd18a810d332a07a6c64d4c489ba990228c77b240"
+  },
+  {
+    "module": "SignedBackwardArrow",
+    "source_sha256": "7bb1a6c94c82a9e71d35b75d15c88e77e55fd8654cc4a29b5fd7ecde93217c6a",
+    "packaged_sha256": "7bb1a6c94c82a9e71d35b75d15c88e77e55fd8654cc4a29b5fd7ecde93217c6a"
+  },
+  {
+    "module": "SignedChordSplit",
+    "source_sha256": "46e14498c1cd2c0c86a032c00bd4872d997c37ac31815ed008a2f78e56c83747",
+    "packaged_sha256": "46e14498c1cd2c0c86a032c00bd4872d997c37ac31815ed008a2f78e56c83747"
+  },
+  {
+    "module": "SignedMoveSplit",
+    "source_sha256": "c032cca4a96405fef4a74e31267b2ce5730a626a1ed3de86bb026983ad94bb52",
+    "packaged_sha256": "c032cca4a96405fef4a74e31267b2ce5730a626a1ed3de86bb026983ad94bb52"
+  },
+  {
+    "module": "SimultaneousPolygonRounding",
+    "source_sha256": "32bb6024f4ed104bd55dfc5f1c7f192a739f5605e7e2b2c650204d8c24225524",
+    "packaged_sha256": "fa6e646834dcd555db7e437430c78563f6f5e4fe464af2f708ff5b687c2280ea"
+  },
+  {
+    "module": "SingularPullChart",
+    "source_sha256": "f3fcff04fe3e2fbd8aa0ed380e7db99d3d6b0bf4515cc18a1e32b3d90d843fd9",
+    "packaged_sha256": "80c8107e1f8f8fe0503b607bdcf15c30b4ade5f179c35fab4cf5abefef046940"
+  },
+  {
+    "module": "SmoothAxisMotion",
+    "source_sha256": "a6d6951ce2cc4ec10a37dcfbe95421b6cb4bf7da15d25ce0749932b2d253d7fc",
+    "packaged_sha256": "94ebf778ef2b9342816710642953b51731d2ddbde6fcecbb2907d91e8cd6b87b"
+  },
+  {
+    "module": "SmoothBranchNormalization",
+    "source_sha256": "6c103b44846c2cea358d6851c3d536188b3aea4c472dfa4b067d98370f47dbed",
+    "packaged_sha256": "1e28d55913f19081f84200efccc3b3a13d6a647a09d291cbfd0347f0fd188d05"
+  },
+  {
+    "module": "SmoothChartTransplant",
+    "source_sha256": "fa938c636ff00ec75ed864da271b9dbca4442d3bed1ef2221d578cf5803d6a24",
+    "packaged_sha256": "db508c8ead06e2211fb54d51aff1783cc12e823a479ad09ba14b13ce1965455e"
+  },
+  {
+    "module": "SmoothChordPull",
+    "source_sha256": "320587f3c68fea178e29783f796a70cdb03e615e81b35bce196211c44a3f6c8c",
+    "packaged_sha256": "407e900aefef3f1a4f631a5a7ab8ec86ab77e2eb4d7ed996eca66f0d2c58dbdc"
+  },
+  {
+    "module": "SmoothCutClock",
+    "source_sha256": "e9f972783a92e75ac4306eaaf283f1306f64f9f15370f38a8737f8f09bd1951c",
+    "packaged_sha256": "aeb86c60c70f145a3c8064866d2456ffc0d12a2a8ed197a197a701e98ae5b9f3"
+  },
+  {
+    "module": "SmoothDeletionDiagram",
+    "source_sha256": "c6f547437df0addc2e9d9e34e89e9a0a52199a1c81c39aae661d724f386290de",
+    "packaged_sha256": "6ef1afa434bde4e660d8c1e9f9a31ff562e4163df492fa5da599bcd06936a967"
+  },
+  {
+    "module": "SmoothDiagramCorner",
+    "source_sha256": "515fd8995ab2d786fa955e5135fb60a0ce860a18ef825348d4a71a30eddaa5e5",
+    "packaged_sha256": "99e691b877d3dd5f23d4eb780973cd8b72db0b6ce004a2490e8e08ec65a36664"
+  },
+  {
+    "module": "SmoothLeafComparison",
+    "source_sha256": "170ddd263e0acde01875c32495fc99b53c5eea89924e92bc60d027492921f65c",
+    "packaged_sha256": "2a32086ede6dcd0bc0f64135467efe83d23c9ee49c026a6950283cc06471a1e2"
+  },
+  {
+    "module": "SmoothLongOpening",
+    "source_sha256": "1636430ebb9cba88402fa629f8b08ad7fa7bdd3220bde627e3449d4f90ad905f",
+    "packaged_sha256": "1c3ec3b62b918e4b254a26e169d6e9ab3b1ab523fdeaa16c91197cb27bb540f4"
+  },
+  {
+    "module": "SmoothPlaneGermExtension",
+    "source_sha256": "7d67b7ebefe53ffb96e8c1473824b4048455bad362d6ac2685df9a1d15427c12",
+    "packaged_sha256": "0273f18c1546cde7c553586c4a9ce56b7808ec4982a0f72fb1a44b11d32107cb"
+  },
+  {
+    "module": "SmoothPlaneOrientation",
+    "source_sha256": "cdceebfe8960c126e8824330d171d9fd49a8e3834a39831640d31bd49b612571",
+    "packaged_sha256": "8cc777b86fc7eb02d285f2c765fa8ecc5ee91f04c27ded62f3742a620a676042"
+  },
+  {
+    "module": "SmoothPolygonEndpoint",
+    "source_sha256": "4572fe7f181ee6dae4540eb54b7862da4c35621de33c76b1a7299a0b833508e0",
+    "packaged_sha256": "7cf30c05a2938fa887896d99cad7fedb512663e6e2922c1d2992fa15e406710d"
+  },
+  {
+    "module": "SmoothPolygonIntegration",
+    "source_sha256": "c0061d07ac616faefce8178b0b4f598fddc19bc6feefb8a205a323b3a63c6b8e",
+    "packaged_sha256": "d3cf42ed116e77df10a19cc5a6556766b9e7fbed82bb034cf6a2fc37db0a9b9a"
+  },
+  {
+    "module": "SmoothRelativeCutoff",
+    "source_sha256": "94b4676227aeda2e27525187efd8bf5f0678872d87b7482f30e9aaff09d00dec",
+    "packaged_sha256": "acaa8f08189d9d77ee3077060cb3fc8b8f9f1492d28bb5db40d526e5cc48be4c"
+  },
+  {
+    "module": "SmoothSeam",
+    "source_sha256": "52b5cd4ffd1d8c4068844b47b80bdb019fca58bf2f880265b8add144c2c18c86",
+    "packaged_sha256": "9b237a78338159706ca3f2314cef983fee01444d28a5c59ef28f21d2ec36162a"
+  },
+  {
+    "module": "SmoothSmallDisplacement",
+    "source_sha256": "dd8bfcdd755e5732286925c8a8a8fdc4ba6bcffdecd636f29dadad823ac09107",
+    "packaged_sha256": "48056c75772314ba8f5e531c90feaf39f487ec0f95c8f5cb14d7dfa8adcc7368"
+  },
+  {
+    "module": "SmoothTransverseGerms",
+    "source_sha256": "bc87238aa40b1e83dc12df9227dd029487c743896a3571f6876a6264f92b7633",
+    "packaged_sha256": "4fef309232bbc3ccfb93032e924de38a2ef9459f74fa87bcdb7d6bc28430ecc3"
+  },
+  {
+    "module": "SmoothTreeStages",
+    "source_sha256": "fb95e79b0dbfea110a6e28c63f07abf9bf49133b31996d3ba040c1fd2ac7d88f",
+    "packaged_sha256": "2154591f47615be96b4b3f11fd087b843f20397a0de492f06ade12d077529dd5"
+  },
+  {
+    "module": "SmoothVisitClock",
+    "source_sha256": "a1d1c017ae612c939da6ffeafa24e422ac55ca950a903cc2c8e5a6bd87c8d6a4",
+    "packaged_sha256": "7bc36399036885344e64d2ebae180bc65a5ff46bf14cbc8ad9a672671e9c4bcf"
+  },
+  {
+    "module": "SortedStripPull",
+    "source_sha256": "c9a8ddc1c27af4abf66699596320d7930c1f4300ee19ba3c9c8bcca9ae769736",
+    "packaged_sha256": "bfa456acaa1ae4e803ffee12904dd697138bb76279697443ec7af8cdb6162ad2"
+  },
+  {
+    "module": "SpatialOrderAudit",
+    "source_sha256": "8af0c50c1c0d04dcd571a8a9a944df2782f599965b43dae53320eedfb3826158",
+    "packaged_sha256": "34a20399f2432bcdda9fb162f06dbe7562a77de301eb1aa79ed71411180441c0"
+  },
+  {
+    "module": "SpatialRoundedPolygon",
+    "source_sha256": "4826fc5fe1d7cf25a49a9da56146196eeb41b7b40ba644b07bf0e3c6c828f189",
+    "packaged_sha256": "fd9b43443da14739248724fa10c5902777a687f6741b24b22240b22ddf620cfd"
+  },
+  {
+    "module": "SpherePole",
+    "source_sha256": "6b789c490a8305fefcb353fb5bdaa046177254563c165d3f51dbe800dff286e4",
+    "packaged_sha256": "4c41e50bfd7947cabc8eaa93f2ecc8d8aa5089b55c60dcaffdca5f22c713824c"
+  },
+  {
+    "module": "StripNeighborhood",
+    "source_sha256": "102860b88535d31408569e51db88e4d15045d405c96a88b23de52f6b9865a080",
+    "packaged_sha256": "450345a6e0b7e0dde0de7194aeeeedc1aff5a801231247c5dfdce3bf06003ca5"
+  },
+  {
+    "module": "StripResolutionTransport",
+    "source_sha256": "f7ca47d41ef21bf597ad0c71b84b2265c25f59d301fe61116d9b18a8560d5e6f",
+    "packaged_sha256": "3ad374dad3c9a1c1ff6e487a0680077aa2793b10fdde1a653b77072237aa2e20"
+  },
+  {
+    "module": "StripResolvedKnots",
+    "source_sha256": "92f272c80a3060c77ccc29bd4cd192077086254762c2c2337501f1fe1394e66d",
+    "packaged_sha256": "2e9ec57044e4b94359441531e904028a6c22da5e9b4b077ad747db75ba6713e5"
+  },
+  {
+    "module": "TailClockMotion",
+    "source_sha256": "7ac5d09a282dbecb85c88e8005c96eeaee15202bd900a3182c075161374af5f2",
+    "packaged_sha256": "9a860defaaddb25871e424071c8225d7e01ab3bde7e04dae564f4207309d5c86"
+  },
+  {
+    "module": "TerminalConnectorIntervals",
+    "source_sha256": "eab4a15c69733aff57f4a0a960affe985161134b728a5ee19b26f723963ca670",
+    "packaged_sha256": "a91e4a6c8cacc5c27f80364e713b4dabc837870eb79576f4af8b3f97196fa60b"
+  },
+  {
+    "module": "TerminalDiskCorners",
+    "source_sha256": "4516634e9e02a8f2fa4201cb970d0e40a9fb80d7ba399166a7c879434c2da4da",
+    "packaged_sha256": "a4d6a6c0f5a268c1ec862eb16a68842a764b499df9c8a58c1b5daeeb6712ea03"
+  },
+  {
+    "module": "TerminalDiskLocalization",
+    "source_sha256": "a9cf28132e3c18d3bee8d017023741436fcc4a4ac6253f7a5e023530204f1ae0",
+    "packaged_sha256": "ac1d29ce2732cdeb7086ec4d15d477c47a3e35dae55ad87b7779e40d1095cd7a"
+  },
+  {
+    "module": "TerminalForestAssembly",
+    "source_sha256": "3f3c81acfac619a18912c7a967460916d63883e5938e35be5a3559f9eec7e43d",
+    "packaged_sha256": "c7ebe92a8a2dcf30eca7e1f1a8b3c602dd43fe2b52f07d26aef3fafe79e890cd"
+  },
+  {
+    "module": "TerminalForestEndpoint",
+    "source_sha256": "106fc6cd73b977ca9898290591e7d861368187706e25ccfbe90786be93f53a09",
+    "packaged_sha256": "f364cb883e6ec219dafdebfbf9efe45d6b5776398c0f8f985c922a1f3bf5aa0e"
+  },
+  {
+    "module": "TerminalGermDisk",
+    "source_sha256": "e87f698480154e0cd2eb3c74651d2a6fdd4124e167266ea59cf1f12c6be8366e",
+    "packaged_sha256": "f47fa4d9d4b5686a44d6719a2a5840ffd4f8be57fb108873df78c6d6225a2473"
+  },
+  {
+    "module": "TerminalIntervalLocalization",
+    "source_sha256": "ccc142dd258f94445433fa852cb8a42a8b9411dbfee45afae3633a33a45b0a97",
+    "packaged_sha256": "b95a111f3c465dc45514b0b41593119aa0f01bb7dc5a0ed90776fc8cbfef2916"
+  },
+  {
+    "module": "TerminalSuccessor",
+    "source_sha256": "e6ebef7938222b1d4ac668b3080f25d9ca0fac4469105a7259262a5e618905e2",
+    "packaged_sha256": "1a85480318d0b349fc7ab9bad4ea68630e49db5a12f783372fa374bde049daa9"
+  },
+  {
+    "module": "TerminalSuccessorStage",
+    "source_sha256": "f2062254a68ee40df1d8798de4faeb94d6aa0e90775582efc4edf80fc40044b5",
+    "packaged_sha256": "2582dc7c16d895df9cdc6bfc37972cbaaec439c4bec45dd8bb5b12b127ded634"
+  },
+  {
+    "module": "TerminalTreeDisk",
+    "source_sha256": "580c2b75d52034d19243b596e72b4da9ecd4f312579a8fa8676d1d0cbd362ac4",
+    "packaged_sha256": "ef23275c3177fea6983f54d4f262b73a82306842ec1f8bb7fc73cca1739deb8b"
+  },
+  {
+    "module": "TerminalTreePruning",
+    "source_sha256": "400383df7d5f1b01c8a3b73e4ede4282985fbdac471726a4019b15410740241e",
+    "packaged_sha256": "825d746c3152a35c3aaf3ce223eaae0ef26e1af8dbbc210d44737524ba0d1652"
+  },
+  {
+    "module": "TerminalVisitIntervals",
+    "source_sha256": "0bf2c34a34996ea999d8b196e441a806e0f84363f1b2599df7796d5fa9d1a7bb",
+    "packaged_sha256": "ad7f521243bb2353b86937f80735cc40c2a44cd4479a55a824be6def23f0743d"
+  },
+  {
+    "module": "TranslationClocks",
+    "source_sha256": "3d7b6fd6aaa287ee3a9afd8ff0fb2aeb3bcb787b6eed25b73fb7f12e114881c4",
+    "packaged_sha256": "4dbce52798078b9b7fc05564fd97aaa15bc9ae7869a51d44928ee896625e70c5"
+  },
+  {
+    "module": "TreeExteriorSeparation",
+    "source_sha256": "e54e9c668db856ac685e3a49e958fca12b4c94d6a154f3eafb94cc91d3213bd7",
+    "packaged_sha256": "ffc90c3b6b4a46350a0f428e708aad76e281eb4e72c42be1607394a456f86424"
+  },
+  {
+    "module": "UniformWeights",
+    "source_sha256": "56b4691a20a1e748a7f017ccdb9fcd145553388298f25c0b7f227b32de9c92f4",
+    "packaged_sha256": "476e10a231f41c96cd12afd37bd36636145114400381e85527bbc28d3cedf251"
+  },
+  {
+    "module": "UnusedDiskPole",
+    "source_sha256": "56b6b9eb5237c57d00975b4abef83e2fc8facc0e62c2d43daca7727647e59810",
+    "packaged_sha256": "8bca254c92366fb82d0843afc2b1312a88399c8b9093170c8671ad3eba1cfdf6"
+  },
+  {
+    "module": "WeightAssembly",
+    "source_sha256": "1f55a2eaf60e3abed31ce6f4ee861e298fda296a4acae2c7bce983177314f763",
+    "packaged_sha256": "0685184ff07a16345277a9caec3f92e2bd9d117c3a9134a52ac73d783f2b671e"
+  },
+  {
+    "module": "WeightNaturality",
+    "source_sha256": "9c1ce3599ad32431dad70f74e9d9d680ab39a08c77e1e2b8827b3b34407c607b",
+    "packaged_sha256": "81cfa5d494f0a32f6413aa8bc6f66acba00dcff9d28bd428e669713db7b59713"
+  },
+  {
+    "module": "WeightPatterns",
+    "source_sha256": "998a6a04667a01420fa19d956c511a39aba7e4f5fa6dd5b23e1a08edfe08de43",
+    "packaged_sha256": "f477b9cd9c46e37c88a3d6a5c489b174387def77160d7a29bed6f890bb4cf844"
+  },
+  {
+    "module": "WeightRecursion",
+    "source_sha256": "a9903eca567324c358d5d6529073b4c7f6501cd2274e04eaa2a5041271c5b7c6",
+    "packaged_sha256": "633a32a6bf5ed4f8e0d44e96cd5c01daf089ff6e54bf6024ba26a24d9a7450ac"
+  }
+]

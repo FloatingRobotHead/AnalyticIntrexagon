@@ -111,7 +111,7 @@
       "configFile": "lakefile.toml"
     }
   ],
-  "name": "AnalyticIntrexagon",
+  "name": "KnotRemanence",
   "lakeDir": ".lake",
   "fixedToolchain": false
 }

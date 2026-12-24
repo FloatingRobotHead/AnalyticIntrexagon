@@ -1,9 +1,16 @@
 version: v0.4
 project:
-  name: The analytic Intrexagon theorem
-  description: Every nontrivial regular real-analytic knot in three-dimensional Euclidean space contains
-    six distinct points in cyclic order whose consecutive straight segments, including the closing segment,
-    form an embedded trefoil of either handedness.
+  name: Knot Remanence
+  description: |-
+    Three results on inscribed polygons in regular real-analytic knots in three-dimensional space: the analytic Intrexagon theorem, the 4d-vertex theorem, and the comparator theorem.
+
+    Analytic Intrexagon: Every nontrivial regular real-analytic knot contains six points in cyclic order whose consecutive chords form an embedded trefoil of either handedness.
+
+    4d-vertex theorem: If a finite-type invariant of order at most d, with d ≥ 1, distinguishes a regular real-analytic knot from the unknot, there is an embedded inscribed polygon with at most 4d vertices distinguished from the unknot by that same invariant. Successive insertions of one original point give embedded polygons of the same oriented knot type for every larger vertex count.
+
+    Comparator theorem: Given two regular real-analytic knots not contained in affine planes, a fixed orientation-preserving homeomorphism of their parameter circles, and a finite-type invariant of order at most d, with d ≥ 1, distinguishing them, there are exactly 4d corresponding vertices on each knot whose inscribed polygons are embedded and are distinguished by the same invariant.
+
+    The finite-type invariants take values in arbitrary abelian groups and use the oriented singular-knot resolution convention in the Lean statements.
   authors:
   - Gabriel Galileo Aiden
   - Aviva Presser Aiden
@@ -36,12 +43,11 @@ classification:
   msc2020:
   - 57K10
 sources:
-- title: Inscribed trefoils in analytic knots
+- title: 'Knot Remanence: analytic Intrexagon, 4d-vertex theorem, and comparator theorem'
   type: original-proof
   relationship: other
-  note: The original analytic Intrexagon proof developed by this project. The fixed-return formalization
-    reuses earlier project preparation results; the exact regularity and ambient-isotopy conventions are
-    stated in Challenge.lean.
+  note: The three original results developed by this project. The comparator proof builds on the 4d development;
+    the analytic Intrexagon proof uses the fixed-return construction.
 - title: Inscribed Trefoil Knots
   authors:
   - Cole Hugelmeyer
@@ -63,7 +69,6 @@ automation:
     them in Lean. Early versions combined arguments by the authors and ChatGPT.
     In later work, we used ChatGPT to develop substantive mathematical proofs
     and formalize them. OpenAI Codex assisted with this submission package.
+    The comparator proof was completed using ChatGPT with the existing 4d formalization.
 review:
-  status: Self-assessed. The source archive includes prior machine-verification evidence. Validation of
-    this submission package is recorded in VALIDATION.md; no independent human mathematical review is
-    asserted.
+  status: Self-assessed; see VALIDATION.md for the verification of this combined package.

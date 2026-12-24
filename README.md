@@ -1,8 +1,8 @@
-# The analytic Intrexagon theorem
+# Knot Remanence
 
-Every nontrivial regular real-analytic knot in three-dimensional Euclidean space contains six distinct points in cyclic order whose consecutive straight segments, including the closing segment, form an embedded trefoil of either handedness.
+Three results on inscribed polygons in regular real-analytic knots in three-dimensional space: the analytic Intrexagon theorem, the 4d-vertex theorem, and the comparator theorem.
 
-**Authors:**
+**Authors**
 
 - Gabriel Galileo Aiden
 - Aviva Presser Aiden
@@ -27,13 +27,17 @@ Every nontrivial regular real-analytic knot in three-dimensional Euclidean space
 - David Weisz
 - Katharine Yao
 
-The proof uses the fixed-return construction. The six vertices lie on the
-original knot. Regularity means that the derivative never vanishes;
-nontriviality means that the knot is not ambient isotopic to a round circle.
+## Theorems
 
-[Challenge.lean](Challenge.lean) gives the standalone statement using only
-Mathlib. [Solution.lean](Solution.lean) proves that statement from the
-[analytic development](Proof/Intrexagon/FixedReturn/Conclusion.lean).
+1. **Analytic Intrexagon.** Every nontrivial regular real-analytic knot contains six points in cyclic order whose consecutive chords form an embedded trefoil of either handedness.
+
+2. **4d-vertex theorem.** If a finite-type invariant of order at most d, with d ≥ 1, distinguishes a regular real-analytic knot from the unknot, there is an embedded inscribed polygon with at most 4d vertices distinguished from the unknot by that same invariant. Successive insertions of one original point give embedded polygons of the same oriented knot type for every larger vertex count.
+
+3. **Comparator theorem.** Given two regular real-analytic knots not contained in affine planes, a fixed orientation-preserving homeomorphism of their parameter circles, and a finite-type invariant of order at most d, with d ≥ 1, distinguishing them, there are exactly 4d corresponding vertices on each knot whose inscribed polygons are embedded and are distinguished by the same invariant.
+
+The finite-type invariants take values in arbitrary abelian groups and use the oriented singular-knot resolution convention in the Lean statements.
+
+[Challenge.lean](Challenge.lean) contains the three statements and their definitions, importing only Mathlib. [Solution.lean](Solution.lean) proves them.
 
 ## Development and use of AI
 
@@ -46,3 +50,4 @@ Fable, ChatGPT Astra 6.2, and ChatGPT Astra 6.3 to develop proofs and formalize
 them in Lean. Early versions combined arguments by the authors and ChatGPT.
 In later work, we used ChatGPT to develop substantive mathematical proofs
 and formalize them. OpenAI Codex assisted with this submission package.
+The comparator proof was completed using ChatGPT with the existing 4d formalization.
