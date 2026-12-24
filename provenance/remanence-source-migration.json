@@ -102,7 +102,8 @@
   {
     "module": "ClosedDiagramFaces",
     "source_sha256": "8fbd09b19f3626b67bf60391b8f2a396d7f5e4237dd695bc0da87be916f7c437",
-    "packaged_sha256": "777e231ff002c89bf7b4a3eb2d1fa1bde33f60e16438617519b10d69b386eb3b"
+    "packaged_sha256": "bf56bdcfed24ff7b2d472bda438dbdb651fc1ba64c032e8ae52f565d4ea4bf53",
+    "migration_note": "Tactic elaboration adapted for module visibility; proposition unchanged."
   },
   {
     "module": "ClosedDrawingAdapter",
@@ -1487,7 +1488,8 @@
   {
     "module": "RoundedFlatCut",
     "source_sha256": "6e8b29db89f3303a4fa7c8c498151216b8aed17401c3fb38a0a56e0f2cd83f00",
-    "packaged_sha256": "63e0cb529bf1336389f4992a146a3cb59806472338876319881a7f4d78a3d270"
+    "packaged_sha256": "e2a9ac8ba02db048850e7b2132f1b2ca4a4505502f6b7a01fb89bf8b4809b3a9",
+    "migration_note": "Tactic elaboration adapted for module visibility; proposition unchanged."
   },
   {
     "module": "SeamDiskPole",

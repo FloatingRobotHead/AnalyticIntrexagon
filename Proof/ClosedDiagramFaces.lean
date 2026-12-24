@@ -182,10 +182,11 @@ private theorem image_cons {k n : ℕ} (mark : Fin (k+1) ↪ Fin n) (x : Cube k)
       have out : mark 0 ∉ (falseSet x).map ((Fin.succEmb k).trans mark) := by
         rintro h; obtain ⟨i,_,e⟩ := Finset.mem_map.mp h
         exact Fin.succ_ne_zero i (mark.injective e)
-      cases b <;> simp [falseSet,cubeCons]
-      · exact Finset.mem_filter.mpr ⟨Finset.mem_univ _,rfl⟩
-      · intro h
-        exact Bool.noConfusion (show true=false from (Finset.mem_filter.mp h).2)
+      cases b <;> simp [falseSet,cubeCons] <;>
+        first
+        | exact Finset.mem_filter.mpr ⟨Finset.mem_univ _,rfl⟩
+        | intro h
+          exact Bool.noConfusion (show true=false from (Finset.mem_filter.mp h).2)
     | succ i =>
       have test : mark i.succ∈(falseSet x).map ((Fin.succEmb k).trans mark) ↔ i∈falseSet x := by
         exact Finset.mem_map' _ 

@@ -16,7 +16,7 @@ private theorem complexLinear_regular {z : ℂ} (hz : z ≠ 0) {u : Plane} (hu :
   intro h
   have hc : z * (⟨u.1,u.2⟩ : ℂ) = 0 := by
     apply Complex.ext
-    · exact congrArg Prod.fst h
+    · simpa [Complex.mul_re,cutFramePlanarLinear] using congrArg Prod.fst h
     · simpa [Complex.mul_im,cutFramePlanarLinear,add_comm,mul_comm] using congrArg Prod.snd h
   have u0 := (mul_eq_zero.mp hc).resolve_left hz
   exact hu (Prod.ext (congrArg Complex.re u0) (congrArg Complex.im u0))
