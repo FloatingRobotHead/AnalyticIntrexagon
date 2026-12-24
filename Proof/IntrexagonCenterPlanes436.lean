@@ -3,6 +3,8 @@ module
 public import Trefoil.ExposedPlaneAnchor
 public import IntrexagonSecantCenters436
 
+import all Trefoil.PlanesThroughAnchor
+
 @[expose] public section
 
 /-!

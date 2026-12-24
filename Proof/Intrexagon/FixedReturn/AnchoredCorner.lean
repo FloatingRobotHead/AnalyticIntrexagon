@@ -3,6 +3,9 @@ module
 public import Intrexagon.FixedReturn.AnchoredRecognition
 public import IntrexagonCorner436
 
+import all GoodPlaneExtraction
+import all Intrexagon.FixedReturn.AnchoredRecognition
+
 @[expose] public section
 
 /-!

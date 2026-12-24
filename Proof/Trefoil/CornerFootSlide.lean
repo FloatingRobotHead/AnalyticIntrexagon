@@ -6,6 +6,9 @@ public import Trefoil.AsymmetricSmoothing
 public import MarkedChordSlide
 public import RestoreTransverseSite
 
+import all RestoreTransverseSite
+import all Trefoil.DisplacedContraction
+
 @[expose] public section
 
 namespace Trefoil.OneHole.Extraction

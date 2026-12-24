@@ -4,6 +4,9 @@ public import TrexagonCompat
 public import Trefoil.PhysicalExteriorTransport
 public import Trefoil.RelativeCrossingClosure
 
+import all CrossingBands
+import all Trefoil.PhysicalExteriorTransport
+
 @[expose] public section
 
 set_option backward.privateInPublic true

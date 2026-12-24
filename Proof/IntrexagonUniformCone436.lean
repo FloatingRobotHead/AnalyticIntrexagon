@@ -3,6 +3,9 @@ module
 public import TrexagonCompat
 public import PrivateRadialClearance
 
+import all ExtractFromLoops
+import all PrivateRadialClearance
+
 @[expose] public section
 
 /-!

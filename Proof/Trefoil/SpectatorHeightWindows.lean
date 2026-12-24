@@ -4,6 +4,9 @@ public import TrexagonCompat
 public import Trefoil.FourMarkedSmoothing
 public import RestoreEndpointSectors
 
+import all PhysicalEventApproximation
+import all RestoreEndpointSectors
+
 @[expose] public section
 
 namespace Trefoil.OneHole.Extraction

@@ -4,6 +4,8 @@ public import Intrexagon.FixedReturn.StageComparison
 public import Intrexagon.FixedReturn.PreparationGeometry
 public import Intrexagon.FixedReturn.SupportedPruning
 
+import all PhysicalEventApproximation
+
 @[expose] public section
 
 /-!

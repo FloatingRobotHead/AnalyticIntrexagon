@@ -5,6 +5,9 @@ public import Trefoil.PlanesThroughAnchor
 public import RestoreTransverseSite
 public import Mathlib.Analysis.LocallyConvex.SeparatingDual
 
+import all RestoreTransverseSite
+import all Trefoil.GenericSecants
+
 @[expose] public section
 
 namespace Trefoil.OneHole.Extraction

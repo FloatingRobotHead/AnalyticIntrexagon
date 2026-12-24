@@ -3,6 +3,9 @@ module
 public import TrexagonCompat
 public import Trefoil.SingleSiteEndpointFocus
 
+import all RestoreEndpointSectors
+import all RestoreTransverseSite
+
 @[expose] public section
 
 namespace Trefoil.OneHole.Extraction

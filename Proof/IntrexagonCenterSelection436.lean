@@ -3,6 +3,10 @@ module
 public import IntrexagonCenterPlanes436
 public import Trefoil.AnchoredSecantSelection
 
+import all RestoreTransverseSite
+import all Trefoil.AnchoredSecantSelection
+import all Trefoil.GenericSecants
+
 @[expose] public section
 
 /-!

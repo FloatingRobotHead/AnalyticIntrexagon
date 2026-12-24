@@ -6,6 +6,8 @@ public import Intrexagon.FixedReturn.GraphFamilyMotion
 public import Mathlib.Analysis.InnerProductSpace.Dual
 public import Mathlib.Analysis.Calculus.Deriv.Inverse
 
+import all GoodPlaneExtraction
+
 @[expose] public section
 
 /-!

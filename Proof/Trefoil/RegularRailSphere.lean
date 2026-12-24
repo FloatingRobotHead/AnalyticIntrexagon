@@ -5,6 +5,10 @@ public import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 public import Trefoil.TransverseLevel
 public import Trefoil.TransverseRailCrossing
 
+import all CrossingBands
+import all Trefoil.FullBandSpanningArc
+import all Trefoil.LocalProductCrossing
+
 @[expose] public section
 
 namespace Trefoil.Tangle

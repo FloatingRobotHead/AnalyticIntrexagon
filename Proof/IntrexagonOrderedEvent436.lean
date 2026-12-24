@@ -4,6 +4,9 @@ public import TrexagonCompat
 public import Trefoil.SimultaneousGoodPlaneCuts
 public import IntrexagonSourceOrderedCuts436
 
+import all Trefoil.AnchoredLossResolution
+import all Trefoil.SimultaneousCuts
+
 @[expose] public section
 
 /-!

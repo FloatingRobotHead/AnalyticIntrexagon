@@ -3,6 +3,8 @@ module
 public import Intrexagon.FixedReturn.CornerClearance
 public import Intrexagon.FixedReturn.ProtectedContraction
 
+import all SmoothedDiskPiercing
+
 @[expose] public section
 
 /-!

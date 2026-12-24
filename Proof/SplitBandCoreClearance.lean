@@ -3,6 +3,8 @@ module
 public import TrexagonCompat
 public import TransferProgress
 
+import all TransferGeometry
+
 @[expose] public section
 
 namespace Trefoil.OneHole.Extraction

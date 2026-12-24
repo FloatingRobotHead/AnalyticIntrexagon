@@ -3,6 +3,10 @@ module
 public import IntrexagonOriginalArcCone436
 public import ReversePrivateProtection
 
+import all GoodPlaneExtraction
+import all ReversePrivateProtection
+import all TransferGeometry
+
 @[expose] public section
 
 /-!

@@ -4,6 +4,9 @@ public import TrexagonCompat
 public import Trefoil.FullLineBranches
 public import RestoreTransverseSite
 
+import all RestoreTransverseSite
+import all Trefoil.TangentRulingJets
+
 @[expose] public section
 
 namespace Trefoil.OneHole.Extraction

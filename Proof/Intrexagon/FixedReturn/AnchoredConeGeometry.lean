@@ -2,6 +2,8 @@ module
 
 public import Intrexagon.FixedReturn.AnchoredGeometry
 
+import all ExtractFromLoops
+
 @[expose] public section
 
 /-!

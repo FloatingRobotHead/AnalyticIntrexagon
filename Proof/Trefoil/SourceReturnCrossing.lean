@@ -4,6 +4,9 @@ public import TrexagonCompat
 public import Trefoil.PhysicalRadialObstruction
 public import AlignedSpectatorClearance
 
+import all Trefoil.FullBandSpanningArc
+import all Trefoil.PhysicalCrossingConvexHulls
+
 @[expose] public section
 
 namespace Trefoil.OneHole.Extraction

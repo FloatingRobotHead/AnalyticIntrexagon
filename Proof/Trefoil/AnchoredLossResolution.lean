@@ -4,6 +4,10 @@ public import TrexagonCompat
 public import Trefoil.AnchoredSecantSelection
 public import Trefoil.IsolatedGoodPlane
 
+import all GoodPlaneExtraction
+import all RestoreTransverseSite
+import all Trefoil.SimultaneousCuts
+
 @[expose] public section
 
 namespace Trefoil.OneHole.Extraction

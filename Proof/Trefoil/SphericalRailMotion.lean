@@ -4,6 +4,8 @@ public import TrexagonCompat
 public import EndpointBall
 public import CurvedModelClassification
 
+import all EndpointBall
+
 @[expose] public section
 
 set_option backward.privateInPublic true

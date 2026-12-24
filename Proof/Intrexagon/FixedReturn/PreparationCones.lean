@@ -3,6 +3,8 @@ module
 public import Intrexagon.FixedReturn.OrderedChords
 public import IntrexagonContactWindows436
 
+import all PhysicalEventApproximation
+
 @[expose] public section
 
 /-!

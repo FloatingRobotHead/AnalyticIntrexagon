@@ -3,6 +3,8 @@ module
 public import IntrexagonUniformCone436
 public import TransferProgress
 
+import all GoodPlaneExtraction
+
 @[expose] public section
 
 /-!

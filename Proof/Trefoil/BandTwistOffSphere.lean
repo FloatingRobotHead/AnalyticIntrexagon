@@ -3,6 +3,10 @@ module
 public import TrexagonCompat
 public import Trefoil.FullBandSpanningArc
 
+import all CrossingBands
+import all Trefoil.BandTwistLocalization
+import all Trefoil.FullBandSpanningArc
+
 @[expose] public section
 
 namespace Trefoil.Tangle

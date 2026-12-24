@@ -3,6 +3,9 @@ module
 public import TrexagonCompat
 public import Trefoil.PhysicalRailClosure
 
+import all Trefoil.PhysicalRailClosure
+import all Trefoil.RegularBandSphere
+
 @[expose] public section
 
 namespace Trefoil.Tangle

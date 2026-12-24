@@ -3,6 +3,8 @@ module
 public import Intrexagon.FixedReturn.ConeComparison
 public import Intrexagon.FixedReturn.PrescribedSeparator
 
+import all GoodPlaneExtraction
+
 @[expose] public section
 
 /-!

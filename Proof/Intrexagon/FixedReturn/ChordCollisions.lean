@@ -3,6 +3,8 @@ module
 public import Intrexagon.FixedReturn.AnchoredGeometry
 public import Trefoil.Planarity
 
+import all GoodPlaneExtraction
+
 @[expose] public section
 
 /-!

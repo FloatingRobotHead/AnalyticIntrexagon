@@ -3,6 +3,8 @@ module
 public import IntrexagonOriginalArcCone436
 public import IntrexagonNewConeAlgebra436
 
+import all GoodPlaneExtraction
+
 @[expose] public section
 
 /-!

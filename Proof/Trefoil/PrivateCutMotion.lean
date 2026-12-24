@@ -5,6 +5,8 @@ public import LoopPersistence
 public import TransferProgress
 public import Trefoil.SingleSiteCornerSplit
 
+import all LoopPersistence
+
 @[expose] public section
 
 namespace Trefoil.OneHole.Extraction

@@ -4,6 +4,8 @@ public import TrexagonCompat
 public import Trefoil.BandTwistOffSphere
 public import Trefoil.SphericalRailMotion
 
+import all Trefoil.FullBandSpanningArc
+
 @[expose] public section
 
 namespace Trefoil.Tangle

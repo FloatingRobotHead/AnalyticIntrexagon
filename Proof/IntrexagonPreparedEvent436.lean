@@ -5,6 +5,11 @@ public import IntrexagonCenterSelection436
 public import Trefoil.SelectedContact
 public import IntrexagonGraphCutData436
 
+import all IntrexagonOrderedEvent436
+import all PhysicalEventApproximation
+import all Trefoil.AnchoredLossResolution
+import all Trefoil.SimultaneousCuts
+
 @[expose] public section
 
 /-!

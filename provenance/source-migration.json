@@ -1,7 +1,7 @@
 {
   "archive": "Intrexagon_FixedReturn_Manuscript_and_Lean436.zip",
   "archive_sha256": "068b462078734f62fdecd76e20e80b62deb3b193b6574e2dc6c29130e15250be",
-  "transformation": "Keep the final theorem import closure; add module, public imports, exposed public section and closing end. Proof bodies unchanged. Enable backward.privateInPublic in modules declaring private helpers to retain their original visibility during elaboration.",
+  "transformation": "Keep the final theorem import closure; add module, public imports, exposed public section and closing end. Proof bodies unchanged. Enable backward.privateInPublic in modules declaring private helpers to retain their original visibility during elaboration. Add import all for explicitly opened private helpers, preserving original cross-module visibility.",
   "files": [
     {
       "module": "AffineHexagonType",
@@ -18,8 +18,11 @@
     {
       "module": "AlternateWallCircle",
       "source_sha256": "6ef3f37aaf88e98ab57bfc324520a7f7e6713a201af2f10aefb8fb3d534801b9",
-      "packaged_sha256": "779ffe665490bb419a683257bcbf193f703d1500f799a2f9bab36ace45aaed25",
-      "private_helper_compatibility": false
+      "packaged_sha256": "05b67dfb19e4f831be5e492da2d9e98fe3831748ca6345d2a67712cd9538c24d",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "AlternateWallComponents"
+      ]
     },
     {
       "module": "AlternateWallCircleFamily",
@@ -150,38 +153,60 @@
     {
       "module": "Intrexagon.FixedReturn.AnchoredConeGeometry",
       "source_sha256": "9d878efda75611c98adae6a1b8817a7814194f2769a194495e938faaf791bc23",
-      "packaged_sha256": "8ddad1571567bf684685683d82bb22a6510b4ae269d4cd524638e7dd81942aea",
-      "private_helper_compatibility": false
+      "packaged_sha256": "92710ef6dfdbd14c01fbffef7e485754432f9e8cf782d79230a6051cdb40d23b",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "ExtractFromLoops"
+      ]
     },
     {
       "module": "Intrexagon.FixedReturn.AnchoredCorner",
       "source_sha256": "a2cc142e7264d4c7932fdddbefe71d093013710d3c2afee5e4abde0a33cffc3c",
-      "packaged_sha256": "b77247398f27ddd3148fe183c30c614f3cc21c8d0d79acb17bd103d15eb7bb36",
-      "private_helper_compatibility": false
+      "packaged_sha256": "31cdbb111e724876a2fc0e5624ed384c2f6d63f2a804cc2ec9877de561f6182a",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "GoodPlaneExtraction",
+        "Intrexagon.FixedReturn.AnchoredRecognition"
+      ]
     },
     {
       "module": "Intrexagon.FixedReturn.AnchoredGeometry",
       "source_sha256": "988d2b5ca5ffde51acf1d8ba2707b64bac11bcf1e1ae85ba902d96fcc54786dd",
-      "packaged_sha256": "bf328cc9d262eb48be313954b57d65d973de00f8e0d51cdeb6e86e0a61ed787d",
-      "private_helper_compatibility": false
+      "packaged_sha256": "dbfbb0f7b3d5bb5941140dfcf33a0d53d198e7276ec4c60d46503eec90daeceb",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "GoodPlaneExtraction",
+        "ReversePrivateProtection",
+        "TransferGeometry"
+      ]
     },
     {
       "module": "Intrexagon.FixedReturn.AnchoredRecognition",
       "source_sha256": "67635c66449f97269f6953021bde046e50f31fac67d81843d7293bc82447c34d",
-      "packaged_sha256": "e6c659e11c7bc48e2b64af833a7b186c511ad86cac94dca962577c8a4abae4ca",
-      "private_helper_compatibility": false
+      "packaged_sha256": "3c0fb46b1e16a50f5d39b77df0e6aa263f2043000feca22da6812102ce78e9a3",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "GoodPlaneExtraction",
+        "SixSourceResolutions"
+      ]
     },
     {
       "module": "Intrexagon.FixedReturn.ChordCollisions",
       "source_sha256": "1362ddd0232cc807eed43ee6050f4959522bb3a27b09fbfda0c23cf8505ab92c",
-      "packaged_sha256": "e8aea016b73cb35670821bc004744d999804292a9f36687ad7eddab077df4f4c",
-      "private_helper_compatibility": false
+      "packaged_sha256": "ee97f2f3952ce891a5c62d0515c2c7667912bebe8a95090002ce8ad606e6f09b",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "GoodPlaneExtraction"
+      ]
     },
     {
       "module": "Intrexagon.FixedReturn.ClearedSeparator",
       "source_sha256": "5abb2e6dee51dd4fe87ab1001d0da585a1d154e60bd91cad550c37c31cb2653b",
-      "packaged_sha256": "837ebe470bbc6ee0ad186f9e3aeb533ca2a783f49aa99fc2fef40f0bfe9dc9a6",
-      "private_helper_compatibility": false
+      "packaged_sha256": "8a2f822a145561b8976dc039a0d62fdf40da8f0717800382f2816dffd3d83ecd",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "GoodPlaneExtraction"
+      ]
     },
     {
       "module": "Intrexagon.FixedReturn.ClearingTransport",
@@ -204,14 +229,21 @@
     {
       "module": "Intrexagon.FixedReturn.ConeComparison",
       "source_sha256": "dbe2e7a0f605f20e5bc111e1dab117da6ec9aed9b33f49cc1247b046c2cd361e",
-      "packaged_sha256": "e4e5b4c4400a578f7138efe410a3b1806247398749fa26831a450d7641a7c5d0",
-      "private_helper_compatibility": false
+      "packaged_sha256": "03c5bcdc9acb2d21d525f45d67c3e8c7544f70183ec419313e0c0858a0eb7ceb",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "SmoothedDiskPiercing"
+      ]
     },
     {
       "module": "Intrexagon.FixedReturn.CornerClearance",
       "source_sha256": "9e5a763d6e70c4ff68d7b97cc4c1067e086de7de21fa7915034c822adec4fb26",
-      "packaged_sha256": "86e943d192f7dc618ea59d2e92934b270594c23a3d23dd2188eb28f3efd16fa7",
-      "private_helper_compatibility": false
+      "packaged_sha256": "5bce94bde7bbbeeb58601fe6239e884598dd3010613faafb46e540db0af598dd",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "GoodPlaneExtraction",
+        "SixSourceResolutions"
+      ]
     },
     {
       "module": "Intrexagon.FixedReturn.EndpointPerturbation",
@@ -270,20 +302,29 @@
     {
       "module": "Intrexagon.FixedReturn.OriginalResolution",
       "source_sha256": "ef91a66e0fc154cb3ac89bcd6182aa203cdcbf04dc908d888cc712ec19bf4ece",
-      "packaged_sha256": "24ef2c7f501d4d314437706ea9081620a351d8dde992cff8186edecdf49d6f39",
-      "private_helper_compatibility": false
+      "packaged_sha256": "534cf7313bfc20200768fdf8a01f9e9d34626ba7f3aa11ca4d3e6d00eaf5218b",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "GoodPlaneExtraction"
+      ]
     },
     {
       "module": "Intrexagon.FixedReturn.PhysicalResolution",
       "source_sha256": "6d84c7506f76db348bec93ff422d90eabd50e900cc3882010b96ca4b81af51e6",
-      "packaged_sha256": "f69f97fde03e2b3511e49bd7fca46e95b0d0d2317e96c2b528106f46b680be29",
-      "private_helper_compatibility": false
+      "packaged_sha256": "5435666c4a55746be8a64f17bfaa1e17785d0eb67b0f5c405bb159576843a7c1",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "GoodPlaneExtraction"
+      ]
     },
     {
       "module": "Intrexagon.FixedReturn.PreparationCones",
       "source_sha256": "cb01757b561ece22e29b97ef5d703a7498bb495acd22cb089b37f56ddc85579c",
-      "packaged_sha256": "e5a43fd8014df02943faa4b94361573c4bfcacb364b9e47e6e137f78c1a1e143",
-      "private_helper_compatibility": false
+      "packaged_sha256": "5081d69a6b561b834a47224a54f303a9ccbbcb5f44c41a1910aa4e3bfe6999d9",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "PhysicalEventApproximation"
+      ]
     },
     {
       "module": "Intrexagon.FixedReturn.PreparationGeometry",
@@ -306,14 +347,20 @@
     {
       "module": "Intrexagon.FixedReturn.PreparationReturn",
       "source_sha256": "4af911636ae211972b5ebbcb9ff8647b6c1d353edbc8c508dfbc0521dad9b9b0",
-      "packaged_sha256": "b5e6290574df277d92d4c8893e8218bd424a1cb56ba80e92b0ddd900a5f582dc",
-      "private_helper_compatibility": false
+      "packaged_sha256": "cec019d1aead8a21f94357f191ec058d81a7fb2918a60c6502af7e1088c99e00",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "PhysicalEventApproximation"
+      ]
     },
     {
       "module": "Intrexagon.FixedReturn.PreparationScale",
       "source_sha256": "1adea85a73d2c8b1183304d74df829aa57d1123b8567b5a585f80627ec904b23",
-      "packaged_sha256": "915885fb81a2eeb6a161959be5ed9bffba9a43003fee23d3aebcb5c7de8b3ae4",
-      "private_helper_compatibility": false
+      "packaged_sha256": "011dc88d96d46ac8b17ada94046848e0f3458f2855b635a39922e44227eb736a",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "PhysicalEventApproximation"
+      ]
     },
     {
       "module": "Intrexagon.FixedReturn.PreparationStatus",
@@ -354,8 +401,11 @@
     {
       "module": "Intrexagon.FixedReturn.PrunedComparison",
       "source_sha256": "e2bb138b23a59a816671414c3185fd8d7fa299cb0d7666344735e806a83a6b6c",
-      "packaged_sha256": "4060ec337bc5f33dcf8cc084d063c70df8a4198e98eb1a8bf4ddcae02a45fae7",
-      "private_helper_compatibility": false
+      "packaged_sha256": "9e5d2ad7a33281310016af79f42117ac6912bd2bfeb84399b394184be9f3b6b9",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "PhysicalEventApproximation"
+      ]
     },
     {
       "module": "Intrexagon.FixedReturn.RadialMotion",
@@ -378,8 +428,11 @@
     {
       "module": "Intrexagon.FixedReturn.Restoration",
       "source_sha256": "71567b73bae6f58da45cdc450d5f08b83142b953462d4b47580df29d488975e4",
-      "packaged_sha256": "8a5296ad0a7dc3646c7167d05fc97ccff5ace82f1afaec6b9be80c7047cc5a6d",
-      "private_helper_compatibility": false
+      "packaged_sha256": "2d9cc749040daa8ab9a85991618fb9ff1e2e4d2867567991ea5ccf781834a41e",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "IntrexagonRelativeGraph436"
+      ]
     },
     {
       "module": "Intrexagon.FixedReturn.RetainedFamily",
@@ -426,8 +479,11 @@
     {
       "module": "Intrexagon.FixedReturn.Support",
       "source_sha256": "127186159a4746fad9164f49704c854e889a3e04703324b85a1bd90d0d3697d4",
-      "packaged_sha256": "bc8ce2cc66d56d09b4e19e864c54abd2723159dfc6674ad1c6f23cc045ec14c6",
-      "private_helper_compatibility": false
+      "packaged_sha256": "537153ed65c72148882e449eccc237ed8d11d23f1c99b05b6b3d25bb6750e835",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "GoodPlaneExtraction"
+      ]
     },
     {
       "module": "Intrexagon.FixedReturn.SupportedPruning",
@@ -444,14 +500,22 @@
     {
       "module": "IntrexagonCenterPlanes436",
       "source_sha256": "24f77f86844106fd30e5008648df4d2deda3a916b615164eefbc4e5d69dc6960",
-      "packaged_sha256": "7888d38e2bbb68a693328a7e6a146015f72bb102db4648ba31a7bdfc44b96dff",
-      "private_helper_compatibility": false
+      "packaged_sha256": "9243de9e2527fac2b45ee6d5aa25d0000d0fe273cecd427b95f661436027809f",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "Trefoil.PlanesThroughAnchor"
+      ]
     },
     {
       "module": "IntrexagonCenterSelection436",
       "source_sha256": "4ada8fa11d497d230ccd99ced802a1caeebf5912ceb87ffd35519be6f5a4e90d",
-      "packaged_sha256": "19e7c036f331c98f812339a3a674eed822e13572d15604a83407d148a155aa83",
-      "private_helper_compatibility": false
+      "packaged_sha256": "efebf891d3e48e4db0d0c06111d6aa97e8cfe6908d5cc9e8d6f1ce051073224e",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "RestoreTransverseSite",
+        "Trefoil.AnchoredSecantSelection",
+        "Trefoil.GenericSecants"
+      ]
     },
     {
       "module": "IntrexagonConeAlgebra436",
@@ -462,8 +526,11 @@
     {
       "module": "IntrexagonConeBudget436",
       "source_sha256": "9d6181b2e5506ab8ab80af2b4d8f89efdb91c50af5db35c014d369b9ffc147b0",
-      "packaged_sha256": "f9d7fe0d6b62d5323afb833d5e07ea0fc89c337ea46bec232aea1441fcc75a61",
-      "private_helper_compatibility": false
+      "packaged_sha256": "15487d72afb16ba0645f0133dc06616ce8b57750182a4433b65e4fc0ea476b1d",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "PhysicalEventApproximation"
+      ]
     },
     {
       "module": "IntrexagonContactOrder436",
@@ -474,14 +541,21 @@
     {
       "module": "IntrexagonContactWindows436",
       "source_sha256": "04c868f3b8212618b30df24845b0d0435ae670bc9e211741d078e0ebe08be763",
-      "packaged_sha256": "3f3d1b982730b032842c13e00d85e5f6fb5e738d0a2082443c8a5e159d08a712",
-      "private_helper_compatibility": false
+      "packaged_sha256": "a49f3ea77fb02ee72ff0d41c3221ce9cee472e71db013018065f935762d31157",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "GoodPlaneExtraction",
+        "PhysicalEventApproximation"
+      ]
     },
     {
       "module": "IntrexagonCorner436",
       "source_sha256": "bcf641a1c4b1ec7f5bb7bbf81253e5aa6a1eba9c9205337f39cc708adfacf70f",
-      "packaged_sha256": "6796c51be905c593810789f4ea2304a3a9659298078a54b9abf53f277160a292",
-      "private_helper_compatibility": false
+      "packaged_sha256": "0159c1ab65bced82bd3c20ff1bc2f9f2f8135058103a60d9a21fc61c33fb1f35",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "GoodPlaneExtraction"
+      ]
     },
     {
       "module": "IntrexagonFiniteRestoration436",
@@ -510,20 +584,33 @@
     {
       "module": "IntrexagonOrderedEvent436",
       "source_sha256": "7097f719e12f314e7788d73ccd5f66574e6a1af57f6c1c16e07abcbd75e76968",
-      "packaged_sha256": "dd4a70f8978817f0ea9c7a2611fa9042c1f94f035efc8bb61756ec7a00f95021",
-      "private_helper_compatibility": false
+      "packaged_sha256": "2b95cf0f3579185d0ab849a5a2a9f60550642f407c486dfe28f2ed3a31839075",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "Trefoil.AnchoredLossResolution",
+        "Trefoil.SimultaneousCuts"
+      ]
     },
     {
       "module": "IntrexagonOriginalArcCone436",
       "source_sha256": "f6950aa99f6b52ddab2fb4841c96f225a16248e6a1f9639566d8ab12ad2b752b",
-      "packaged_sha256": "7df5faa170f2478a45e39187a755ded68aa979de3b4d4fe3886c9c52d12049ee",
-      "private_helper_compatibility": false
+      "packaged_sha256": "d9d957b14815becfe4664c23e94a3123371a1fe721338b5259ee196301e0ae68",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "GoodPlaneExtraction"
+      ]
     },
     {
       "module": "IntrexagonPreparedEvent436",
       "source_sha256": "d87893a72f89e50101193fc9a9d979765898fdb202a70aa410a14635b9a9a1bc",
-      "packaged_sha256": "a0e097a7595589711cf16a3d4cd26ebe44fa9cde432af8941a7682cc3900ef2d",
-      "private_helper_compatibility": false
+      "packaged_sha256": "3ba6ce8da95d0150909faea006b3fb9282b7aebe3f9cbd0a047cbdbf4b57f5cb",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "IntrexagonOrderedEvent436",
+        "PhysicalEventApproximation",
+        "Trefoil.AnchoredLossResolution",
+        "Trefoil.SimultaneousCuts"
+      ]
     },
     {
       "module": "IntrexagonRadialChart436",
@@ -579,8 +666,12 @@
     {
       "module": "IntrexagonUniformCone436",
       "source_sha256": "278851d9c3b172fcdda764c963d501fc23c35b27f5725683b909b790156a81fe",
-      "packaged_sha256": "179f61bedc4774d5be4c803ee1840f649e56cd4ea79664ef0fda28fb76961f18",
-      "private_helper_compatibility": false
+      "packaged_sha256": "1e156ec36387b597d78b01ba0b16374dd6b8e8b16d16481578c61cfefd8305f3",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "ExtractFromLoops",
+        "PrivateRadialClearance"
+      ]
     },
     {
       "module": "LocalMeridianCrossing",
@@ -771,8 +862,11 @@
     {
       "module": "RestoreEndpointSectors",
       "source_sha256": "80cb65c1b07f377270698f250e15d62df1640e137f960a133daa7ce097571161",
-      "packaged_sha256": "d0ce29513f8d5ea0dd0e8775aa127c7d99b7dcbbba2c8b5fe077403a1dfc9e35",
-      "private_helper_compatibility": false
+      "packaged_sha256": "cb1e0144319320cb02f59959561957ba9a51b0d6a0a87e27793e154d3f92cb2a",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "RestoreTransverseSite"
+      ]
     },
     {
       "module": "RestoreSectorLimits",
@@ -873,8 +967,11 @@
     {
       "module": "SplitBandCoreClearance",
       "source_sha256": "b6f14700c35a3cab321ff66e87eb5e4e77843d1eccc67d12c5cd16d6c5791237",
-      "packaged_sha256": "3bde60d1b5c297bb7ee55bf18354335ba3a460e68e09b57e4c47c869ce872ff9",
-      "private_helper_compatibility": false
+      "packaged_sha256": "8e76bb138edeabc6012a62db9db52f237ecf72b8348703ce03bd43076a83f7c0",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "TransferGeometry"
+      ]
     },
     {
       "module": "SplitBandMarkedContraction",
@@ -885,8 +982,11 @@
     {
       "module": "SplitBandOriginalReturn",
       "source_sha256": "8db3382f4589cf8b1e0689d8bc137521b1bdf1bd84096219aa9b624fc650c851",
-      "packaged_sha256": "2b3f9207734f0f29967b0b1d312be26829b5b3e921497b9d7efaf91e75f5e2d8",
-      "private_helper_compatibility": false
+      "packaged_sha256": "3827412ddf23e9098ce64e34962980696515bf1cb9220cfe78bdfdea482e318f",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "Trefoil.DisplacedContraction"
+      ]
     },
     {
       "module": "SplitBandTwist",
@@ -921,8 +1021,11 @@
     {
       "module": "StandardTorusCrossingOrder",
       "source_sha256": "b21172057555e1459adba355c7ccf438741d31d72e087ffc5bfdf366bb2db37c",
-      "packaged_sha256": "7e7433f0b04675a1d3bcf36f9da6373e399dc7cafe7f700d6f879797fc9e3a62",
-      "private_helper_compatibility": false
+      "packaged_sha256": "2c76892876a3e5016b684839faa1545edade7d3e25aa46442ac72f0e25c9041e",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "InscribedTrefoilWithHole"
+      ]
     },
     {
       "module": "StandardTorusCrossings",
@@ -933,8 +1036,11 @@
     {
       "module": "StandardTorusDiagramLift",
       "source_sha256": "6f9e6f1ec581e6998f9b6db0fa095f700c01562cdcfc0aad3cb7f4ae8100f9fa",
-      "packaged_sha256": "7d7bbff14f6a39273d48ea686c196c43c4bb8cfd8f3a69698896b25419fae3dd",
-      "private_helper_compatibility": false
+      "packaged_sha256": "eb08182f00f9e7018790ef27037d73f645b490574484cddee08960ce8aa77bb3",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "InscribedTrefoilWithHole"
+      ]
     },
     {
       "module": "StandardTorusGaugeOrder",
@@ -963,8 +1069,11 @@
     {
       "module": "StandardTorusLiftedProfile",
       "source_sha256": "3fae89d546d6491408d9719096be334592c3fad67ab20464fac8ba7f6747239e",
-      "packaged_sha256": "17f401787fdeb0f4a24d11c26111fa494a14b9875995f1b5d7c9f3157e6a5ced",
-      "private_helper_compatibility": true
+      "packaged_sha256": "d562cb6c7236f444f5b28ef0c62baea4f8f5a3719d585c2eff5a1b672ac89749",
+      "private_helper_compatibility": true,
+      "private_imports": [
+        "StandardTorusProfiles"
+      ]
     },
     {
       "module": "StandardTorusMatching",
@@ -1095,14 +1204,23 @@
     {
       "module": "Trefoil.AnchoredLossResolution",
       "source_sha256": "d65a73649739e79896ad0f8a9951df1be877f085d9c9807e7e6f03dc89d488cf",
-      "packaged_sha256": "f86c4b132429a1c087daae4d41f8395d742927f1eaa75ce743d4623780e9bd31",
-      "private_helper_compatibility": false
+      "packaged_sha256": "70633542d8c24139d3854ad44bf2d02e0aacfeebb9685425c56cc2859bececfa",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "GoodPlaneExtraction",
+        "RestoreTransverseSite",
+        "Trefoil.SimultaneousCuts"
+      ]
     },
     {
       "module": "Trefoil.AnchoredSecantSelection",
       "source_sha256": "d43cdfa23979dc1944d78684ec0acad66d89e48222f053f12e4b034a98e627df",
-      "packaged_sha256": "8e997f5b68f2b06662e8d7c1730095dd5ea2961806cb03629cf23ff728ae0f49",
-      "private_helper_compatibility": false
+      "packaged_sha256": "d1deaea77bbfe1ff3178e8cc3e4fdb83937016d5ffefe3f8fe0feeb63a58e20c",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "RestoreTransverseSite",
+        "Trefoil.GenericSecants"
+      ]
     },
     {
       "module": "Trefoil.AngleSlide",
@@ -1131,20 +1249,31 @@
     {
       "module": "Trefoil.AsymmetricSmoothing",
       "source_sha256": "5a4404ca054daaa2c0d792837e2bed4af3f8b521e0d2c90f188f9492789a0389",
-      "packaged_sha256": "648778421a5da2088fdaa06a81b0a28cff21b1354c6a5771b598a28aaaa99265",
-      "private_helper_compatibility": true
+      "packaged_sha256": "f9943aa7b17738351638a27b918cec411f9a0e845a96c21fa3c70b0a0862898e",
+      "private_helper_compatibility": true,
+      "private_imports": [
+        "Trefoil.SmoothingIsotopy"
+      ]
     },
     {
       "module": "Trefoil.BandTwistLocalization",
       "source_sha256": "61aa8b79a03d50aa584ab50a462e1a762d51d416f6f73b52b1a9ca23b594d303",
-      "packaged_sha256": "415931d521ad7c36e486e0d0be6a90cb192cb12fd4a2f2b74c28b2a755d94868",
-      "private_helper_compatibility": true
+      "packaged_sha256": "4fd852db1a660c9e6f503bfded1435b5ce28072ecd3e0530af665f708774c2c4",
+      "private_helper_compatibility": true,
+      "private_imports": [
+        "CrossingBands"
+      ]
     },
     {
       "module": "Trefoil.BandTwistOffSphere",
       "source_sha256": "9097cb67226f1faee3cecd9b3d5401bea824cd01f89dda944a9456a84d48c7a7",
-      "packaged_sha256": "51b2524cef8e31bef34c3aa31033abc804535f0fe92e3c79864fc6e83adbcd5c",
-      "private_helper_compatibility": false
+      "packaged_sha256": "4cd5c8b4354073c993a9baae403f7dc76422cb839ea4ab4be136574116d16bf9",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "CrossingBands",
+        "Trefoil.BandTwistLocalization",
+        "Trefoil.FullBandSpanningArc"
+      ]
     },
     {
       "module": "Trefoil.Cap",
@@ -1155,20 +1284,33 @@
     {
       "module": "Trefoil.CappedPersistence",
       "source_sha256": "4d8bb7b667cb1da76a57d68c5b75b35fa1dbe277a78fb0abda317fafa186fe8d",
-      "packaged_sha256": "d3dbcd53ac3c3ac77034de9a9c20f2f863cb3233cb1cad570af52f2f0506a111",
-      "private_helper_compatibility": false
+      "packaged_sha256": "ed10ef9f587d94df70067d266f0491f53123da99f4ad46751e10e5b3cd43c288",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "SplitnessTransfer"
+      ]
     },
     {
       "module": "Trefoil.CappedSmoothing",
       "source_sha256": "45eab5fa1d38c281d23ef0845e0c827d9dcebaf934f7f71c6d1bcb1260d83492",
-      "packaged_sha256": "d2c95844e1948cfff31701768a20775c56da1c015e85526cfeb9307b62100a5c",
-      "private_helper_compatibility": false
+      "packaged_sha256": "ca3f1276beaaac5468ae4a673d8802b0f678197d3479a43450b6031965f95c86",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "MarkedChordSmoothingMovie",
+        "SplitnessTransfer",
+        "Trefoil.CentralPrivateSmoothing",
+        "Trefoil.PrivateCutMotion"
+      ]
     },
     {
       "module": "Trefoil.CentralPrivateSmoothing",
       "source_sha256": "7fa0f51751edaf8ec25d610f64b2a6cacef756003e120412f38afe7ce6b59c84",
-      "packaged_sha256": "8758dec7f901c90585d621871b90ecf9ab6dbdbeb4c02b5d04b69e2c642b67a2",
-      "private_helper_compatibility": false
+      "packaged_sha256": "207dd5e1cb81c178013642e0e2260481ff645b5635b8477178fe31b913e03f0e",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "SplitnessTransfer",
+        "Trefoil.SingleSiteCornerSplit"
+      ]
     },
     {
       "module": "Trefoil.ClassifiedLoss",
@@ -1185,8 +1327,11 @@
     {
       "module": "Trefoil.CommonRailShell",
       "source_sha256": "57470bea2a13071f0bf36cdfd172c8b7c38fe2d53487585e76426ebac4eadb65",
-      "packaged_sha256": "a3feb05fc437914721ffaa7434bf3c7a2f9ecef6f74c9cd75ad1a9a4f78f7c22",
-      "private_helper_compatibility": false
+      "packaged_sha256": "df7a1bf4704379f6125bef393a2ce2246195369a4fe2cd6e207bc37a0b4aea09",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "Trefoil.SphericalRailMotion"
+      ]
     },
     {
       "module": "Trefoil.Cone",
@@ -1215,8 +1360,12 @@
     {
       "module": "Trefoil.ContactClassification",
       "source_sha256": "92164cdb1fe679f9274b065e143305da21030344610f9980cd2cb7304e4e79e0",
-      "packaged_sha256": "568654d02049ef8c83e988b3c1c778dc2c3b69445d8911945ee90c94606d2af0",
-      "private_helper_compatibility": false
+      "packaged_sha256": "539dcc337c03b58d75fb515431e250a69d7df913cf7ae75772670e1eb02c25c6",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "RestoreTransverseSite",
+        "Trefoil.TangentRulingJets"
+      ]
     },
     {
       "module": "Trefoil.ContactFiniteness",
@@ -1257,8 +1406,12 @@
     {
       "module": "Trefoil.CornerFootSlide",
       "source_sha256": "8c0bbb4331ef8aa2130b0b5774a9c86cd3f0a0a4c0922d94503d611cb84e381d",
-      "packaged_sha256": "e6605d36d172b250e384c8ac6a493f91ff8f3cdc4033e4ea3a4e17cc173afb46",
-      "private_helper_compatibility": false
+      "packaged_sha256": "51684400c1854d8a8d238590a9cd20a0c2940c680e6d844159987b71e9166d8a",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "RestoreTransverseSite",
+        "Trefoil.DisplacedContraction"
+      ]
     },
     {
       "module": "Trefoil.CriticalContact",
@@ -1275,8 +1428,11 @@
     {
       "module": "Trefoil.CrossingBandShell",
       "source_sha256": "40a709cbdc42c530764ab56fe7b8c095c57121a592fbb5888bd4fadfae8273db",
-      "packaged_sha256": "9c8d73c9186339c042c9787d5ab195d9851cbc81a6cc2853183635e9e916f197",
-      "private_helper_compatibility": false
+      "packaged_sha256": "746b0682a4fd19023db38849ed0b81923eedd2bf180cd8b5e77311a91f9b3bb6",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "Trefoil.FullBandSpanningArc"
+      ]
     },
     {
       "module": "Trefoil.CrossingModel",
@@ -1377,20 +1533,33 @@
     {
       "module": "Trefoil.FixedCrossingDetour",
       "source_sha256": "7d2e65179a7880880b830e43ac863e4bb2f8f5aa466aa4a3ce3d1969aef0a5e0",
-      "packaged_sha256": "623725953df8b2c662454b7fd4a43f4ba279bc03d5749d411e7549364823fa2b",
-      "private_helper_compatibility": true
+      "packaged_sha256": "b3bf2abe6e8db29e765b7420861eb97dbe296724dfebd5f52f6f09fa6b08b1a9",
+      "private_helper_compatibility": true,
+      "private_imports": [
+        "CrossingBands",
+        "Trefoil.PhysicalExteriorTransport"
+      ]
     },
     {
       "module": "Trefoil.FourMarkedSmoothing",
       "source_sha256": "78b1e2759073130f7b2dd7c52d2bc1b183618a1c2d2631be231ebec5fd0cdd31",
-      "packaged_sha256": "2266ae6de76b16d6149b96a31bf8ede8120a1fa607ad256d0f0f8e76b0f15b2e",
-      "private_helper_compatibility": false
+      "packaged_sha256": "bd1d2741b9639029df29a1349ca5435ec3487dc7144d5385435d5966397b82d4",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "CrossingBands",
+        "Trefoil.AccessiblePhysicalSmoothing"
+      ]
     },
     {
       "module": "Trefoil.FullBandSpanningArc",
       "source_sha256": "6865e18a3742a4dc8ab52c12ef9edc1c411115f6e1ff74afcb1453d8e6e1646a",
-      "packaged_sha256": "2bda298639d6b7df83987eeea144b9a16020b9ed7ba32fa68874ea5be8581bcf",
-      "private_helper_compatibility": true
+      "packaged_sha256": "93cbbfd65c4740ef54b21e066ddd2d7a3faa26f40c4f3f466b45d2b03effc42e",
+      "private_helper_compatibility": true,
+      "private_imports": [
+        "CrossingBands",
+        "Trefoil.BandTwistLocalization",
+        "Trefoil.ThinBandSpanningArc"
+      ]
     },
     {
       "module": "Trefoil.FullLineBranches",
@@ -1464,8 +1633,13 @@
     {
       "module": "Trefoil.IsolatedCappedStrips",
       "source_sha256": "b1c9bc3856ca27074a309b066d5b839c0f8f52f6666e7546f0418995b7107a65",
-      "packaged_sha256": "cdd400fc60e082496f7f8630aa052face49a70adace27245ed1a1bd190609cf6",
-      "private_helper_compatibility": false
+      "packaged_sha256": "aadcee606b2b3d6b744ad9f5a6d4eb61ce584d8ed033f35e184e5600d96db8c8",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "RestoreEndpointSectors",
+        "RestoreSingleContact",
+        "RestoreTransverseSite"
+      ]
     },
     {
       "module": "Trefoil.IsolatedGoodPlane",
@@ -1476,8 +1650,12 @@
     {
       "module": "Trefoil.IsolatedSourceCut",
       "source_sha256": "d86c2b34fa54f5cc9869192d1af639c976b75dc7289353adc0c64ec58a84e3dd",
-      "packaged_sha256": "c3b741117832ef62a3f5be866700bb206106ff5d862cb41153dfd3b53ef70533",
-      "private_helper_compatibility": false
+      "packaged_sha256": "712093ba02559a6a057dc5a03352c0b1b44dfbee24082efcda99ed65e5702c1c",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "LoopPersistence",
+        "Trefoil.CentralPrivateSmoothing"
+      ]
     },
     {
       "module": "Trefoil.IsolatedSplitPassage",
@@ -1506,14 +1684,22 @@
     {
       "module": "Trefoil.LocalProductCrossing",
       "source_sha256": "a5fba3bbd5a67cba9ff885f63832c8e2f9df48f63d17f7bd5df6863716cb524e",
-      "packaged_sha256": "1194e595688b7b5755ab492fece2c6d95ac7352e434b7003f8a2d055e9ec60aa",
-      "private_helper_compatibility": false
+      "packaged_sha256": "9a315447546b2b7f9e3401404d55ccdb6ac8c84bcb50f1dc4a6298acea9b846f",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "CrossingBands",
+        "Trefoil.BandTwistLocalization",
+        "Trefoil.FullBandSpanningArc"
+      ]
     },
     {
       "module": "Trefoil.LocalizedSpectatorMarks",
       "source_sha256": "ee60b4f92c38ef2a9ecaa93e349b13f2b87ca2d2b62925d628003aed4dd3ab02",
-      "packaged_sha256": "752701ee8410527a1ec54be1a127594b240cbff3874305454f07f95eb5acafc9",
-      "private_helper_compatibility": false
+      "packaged_sha256": "2aa505607dadcd1ead59a20b78c0bb268e434721bf8a6264ee929a1ee5058254",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "PhysicalEventApproximation"
+      ]
     },
     {
       "module": "Trefoil.LossStatus",
@@ -1530,8 +1716,11 @@
     {
       "module": "Trefoil.MarkedCornerReturn",
       "source_sha256": "119d8f5377eef6b6645258724a3fec55ebbe21d87ce53eafaf20d2276fad6dcc",
-      "packaged_sha256": "c8f373c68f9b43353fb6c80657cea895d62788afd47800daf4513de33bf6b1f5",
-      "private_helper_compatibility": false
+      "packaged_sha256": "95eb16de7f43deab77105d21e2194935a5f3a10b5f0658d3616ac81c433b430a",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "RestoreTransverseSite"
+      ]
     },
     {
       "module": "Trefoil.MaskedSlide",
@@ -1542,8 +1731,12 @@
     {
       "module": "Trefoil.MatchedCrossingExterior",
       "source_sha256": "ea90a60b68dd9b9ad21f5a6474a10eadafbc4093848e09cd35c63250f91a566f",
-      "packaged_sha256": "6f5ad64be835807c48246b71cbd65b1e813e6f85f0c0bedae6e4f7bb0b1514aa",
-      "private_helper_compatibility": false
+      "packaged_sha256": "dfd32416964abca6f98e8870d7b06a309e7bf898b79bae2ba3f6c71d2f8cbf9c",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "CrossingBands",
+        "Trefoil.CappedSmoothing"
+      ]
     },
     {
       "module": "Trefoil.Normalize",
@@ -1584,20 +1777,31 @@
     {
       "module": "Trefoil.PhysicalExteriorTransport",
       "source_sha256": "86a834f907ee501171d88d44efa8514a9ff5a378872c0bb5950b17811b088803",
-      "packaged_sha256": "849f79935834f13babda73a0a379e1818d7c033a0b476208620f29485d7ba858",
-      "private_helper_compatibility": true
+      "packaged_sha256": "6ffb8695dca8bb9a676de7212b5d39e6c8f5d3d109a4cd73f719a2f29b9d52e2",
+      "private_helper_compatibility": true,
+      "private_imports": [
+        "CrossingBands",
+        "Trefoil.CutMovie"
+      ]
     },
     {
       "module": "Trefoil.PhysicalRadialObstruction",
       "source_sha256": "f429dde7e6ba682b3fe852646092e82de6c1783e4020b1a0b9c8ff15a9152ae3",
-      "packaged_sha256": "dbf7fc20ed92fad68e1548fa82ff0da9132f1e6fa62b6080f005ae88ac8d45a6",
-      "private_helper_compatibility": false
+      "packaged_sha256": "05988ee048960b71135963e3f68270f191df3bc6ac2b8a997fd745caeecdb47c",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "Trefoil.PhysicalCrossingConvexHulls"
+      ]
     },
     {
       "module": "Trefoil.PhysicalRailClosure",
       "source_sha256": "02ccfb5458e6e8a8542275da0c64ba39a1ba99e2abf548242dd2a0afcc2e6fa6",
-      "packaged_sha256": "514a748604dce7311600bab6388b2418ad10555fd0d6d6c97890734ae15990de",
-      "private_helper_compatibility": false
+      "packaged_sha256": "0b642f701588315e1f2bd26a7cb78863cb3487d51ea704b8c7b495f9a5063703",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "CrossingBands",
+        "Trefoil.RegularBandSphere"
+      ]
     },
     {
       "module": "Trefoil.PhysicalTransition",
@@ -1650,8 +1854,12 @@
     {
       "module": "Trefoil.PrivateCapTransport",
       "source_sha256": "d989a42992ef1e6c00d2a69e929a17910ed1ad892a3a9ba3a4835a27a11277ea",
-      "packaged_sha256": "b169a3b7837b3b4c180e55cf10f292e5275a0b8a146925af591d37774ca388fb",
-      "private_helper_compatibility": false
+      "packaged_sha256": "8f58b7df2bf237f00cbb66f7c425b8a92318566ddfc52f495d3b7fb1257990ad",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "LoopPersistence",
+        "Trefoil.CappedSmoothing"
+      ]
     },
     {
       "module": "Trefoil.PrivateCutCrossing",
@@ -1662,8 +1870,11 @@
     {
       "module": "Trefoil.PrivateCutMotion",
       "source_sha256": "a4e100f5d2d3a6c2b146fd7a7259f754f346cc6f7c1c8d90314809cdb7e3a670",
-      "packaged_sha256": "e35b68ca49da8b15af3e45c67f5b3468443c2a92242d6e669f1056cb091f9d73",
-      "private_helper_compatibility": false
+      "packaged_sha256": "43a3955a00147f2a0ef95a6abb86d67e4ecd4d4af528651faf689ef5b0c8ce38",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "LoopPersistence"
+      ]
     },
     {
       "module": "Trefoil.PrivateReturnBand",
@@ -1710,14 +1921,24 @@
     {
       "module": "Trefoil.RegularBandSphere",
       "source_sha256": "ece17be84d6dfbcb310b7efbb9d8ef165eb23d8ff7c4f7cdfe75e5f2743c1eb5",
-      "packaged_sha256": "19f8d74d5bea80752988744e7e84a2d6d5f80ad31067a2778c5f6142ac8e13e5",
-      "private_helper_compatibility": false
+      "packaged_sha256": "0963305fb9b5aa988539cf660613caa1dbb0b2fdfdb734a8d6d921e44dbf93fc",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "CrossingBands",
+        "Trefoil.FullBandSpanningArc",
+        "Trefoil.RegularRailSphere"
+      ]
     },
     {
       "module": "Trefoil.RegularRailSphere",
       "source_sha256": "f3cc6baccac588d7feb6fff537f637b0730368c03480ad603ee431f3eb7c45f2",
-      "packaged_sha256": "a271b3546d43ad334c4415c821dab4c8b28b2fa7293ce629c62e5d61966e9472",
-      "private_helper_compatibility": false
+      "packaged_sha256": "02c9de540cbe728f147b53dd81096038375085aa0456b0b8b3e13755bfbfc00c",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "CrossingBands",
+        "Trefoil.FullBandSpanningArc",
+        "Trefoil.LocalProductCrossing"
+      ]
     },
     {
       "module": "Trefoil.RegularRootBranches",
@@ -1758,8 +1979,13 @@
     {
       "module": "Trefoil.RoundPhysicalCrossing",
       "source_sha256": "f971755ed01836f0d302800552c65959d6569c243ab6ba4ace2655592d7e5432",
-      "packaged_sha256": "37a624730344524dc12e676359bd116c824b1c3af807c0aaa165ed3fca961122",
-      "private_helper_compatibility": false
+      "packaged_sha256": "f2a8f2de309a11d71a50f20246589931888a0d3d224dcacbe1cbda5eaff3394b",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "Trefoil.FullBandSpanningArc",
+        "Trefoil.IsolatedBandSphere",
+        "Trefoil.RegularBandSphere"
+      ]
     },
     {
       "module": "Trefoil.RoundRailGeometry",
@@ -1830,8 +2056,13 @@
     {
       "module": "Trefoil.SimultaneousGoodPlaneCuts",
       "source_sha256": "4579fc64955c3cb4e995b3790a440b1862eea223715f6e813ce5dda9984d3306",
-      "packaged_sha256": "d28b445a141fbdcf6ad76e60915924a2d4500aabf0e9fc1a421522425da1d06a",
-      "private_helper_compatibility": false
+      "packaged_sha256": "22deca2bb7324258ab46a75cdf1212aa953d126e0b362b1808d8badc4e9555fa",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "PhysicalEventApproximation",
+        "Trefoil.AnchoredLossResolution",
+        "Trefoil.SimultaneousCuts"
+      ]
     },
     {
       "module": "Trefoil.SingleCrossing",
@@ -1848,8 +2079,11 @@
     {
       "module": "Trefoil.SingleSiteCornerSplit",
       "source_sha256": "be5f3c3affe4b75b4cfb9dae9de861641defe0b18e45d96e50897ea3dd93c4a7",
-      "packaged_sha256": "a519fcf3843281d96702d38752d06c2a6a01a4fb7104332ce9136b23443ae7a0",
-      "private_helper_compatibility": false
+      "packaged_sha256": "bb1c8deb70a6330b112ea4c672a44a967335d3d765a773167ab6f00ad1287d00",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "TransferGeometry"
+      ]
     },
     {
       "module": "Trefoil.SingleSiteEndpointFocus",
@@ -1896,20 +2130,31 @@
     {
       "module": "Trefoil.SourceReturnCrossing",
       "source_sha256": "2520e05e96e702ecedcc349e3ff33f4fed2dcea5ae1df4423b132b4fc9670ba7",
-      "packaged_sha256": "ea6e8b4aea3dc3ec8e0ad85b71f3240a2bab6b2e457bda6d4168fe998b99b950",
-      "private_helper_compatibility": false
+      "packaged_sha256": "082e296d561762d2c2ea52644c673b877a48e9f710f7709f515ff472396b96e9",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "Trefoil.FullBandSpanningArc",
+        "Trefoil.PhysicalCrossingConvexHulls"
+      ]
     },
     {
       "module": "Trefoil.SpanningArcCrossing",
       "source_sha256": "d15b5fdf1e72cf6b39216bedc55089df0665f918dd89adf8be1d7a6e0b8beca1",
-      "packaged_sha256": "49ac377f4c5ca2e321575667b62974d13831a1b4453c73e49f5f0019dba8a0e6",
-      "private_helper_compatibility": false
+      "packaged_sha256": "57995defe1eea742396e6281e52c27e9e0237e88a653d7fa682397bf17deb16b",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "Trefoil.PhysicalRailClosure",
+        "Trefoil.RegularBandSphere"
+      ]
     },
     {
       "module": "Trefoil.SpectatorBoundaryMarks",
       "source_sha256": "846043d77b46dff703a31f5ff06e17e92cf838d52290234745052a297598a4da",
-      "packaged_sha256": "8b428c5d0183ca02301ca46d7362c1f1ce06dfb28fd407a1276a0a6dd08e9213",
-      "private_helper_compatibility": false
+      "packaged_sha256": "b88aa7ac7b1cfde5e4eef1b782b6d1894e3274db7095a0c2a876b14f36aad78d",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "Trefoil.AccessiblePhysicalSmoothing"
+      ]
     },
     {
       "module": "Trefoil.SpectatorCut",
@@ -1920,14 +2165,21 @@
     {
       "module": "Trefoil.SpectatorHeightWindows",
       "source_sha256": "4216b92b887cce833c116609575579cc15e398268220853dfe0effde9143d37d",
-      "packaged_sha256": "8f4100d24002324a162ba84b76a93a750e920f619e9e60699fa03e7c54efafb4",
-      "private_helper_compatibility": false
+      "packaged_sha256": "44d29d6414356cceb6c186ec5f8439620e574a5ca3c02d270977ca35e5592daa",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "PhysicalEventApproximation",
+        "RestoreEndpointSectors"
+      ]
     },
     {
       "module": "Trefoil.SpectatorIntersectionParameters",
       "source_sha256": "b6d46dfddb907bbbde7528fe869521f363e546e5f1cb1a16c8a85a2c2cdb2a8c",
-      "packaged_sha256": "b398db090a2fac75ab0e693d6075bde4b7bff67658efcaa6f364c0679aa4b592",
-      "private_helper_compatibility": false
+      "packaged_sha256": "cefd8a988204c0c6fd0d378eda2f1bcb09d54ffea9a4a744a040896e5d412b33",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "PhysicalEventApproximation"
+      ]
     },
     {
       "module": "Trefoil.SpectatorSmoothingMotion",
@@ -1944,14 +2196,20 @@
     {
       "module": "Trefoil.SpectatorTrackClearance",
       "source_sha256": "6b61f27db41faa9babc68c197d76f57732183e3d37292a69e0eaf1c3af719a6c",
-      "packaged_sha256": "dd1b809825ae6edaaebd8e56530c26f58340e06b5d2f1632865d3e87feb22376",
-      "private_helper_compatibility": false
+      "packaged_sha256": "673cdf75519bb7d66f364477af97b2521642b4cab009811287b9f6fa5b6881f0",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "CrossingBands"
+      ]
     },
     {
       "module": "Trefoil.SphericalRailMotion",
       "source_sha256": "f76b5d4a33b4ce1c572a3019ae149f35931b495d88b1a81236a662a2a96bc65f",
-      "packaged_sha256": "4500fe4d5e6c7507ac71f7219bb8981e0fe46714b430e8ff88f9232f75cbfc4e",
-      "private_helper_compatibility": true
+      "packaged_sha256": "ebacf7220c98e4165d47306b62e3738eae85db638c5f147378fe5a830963bbe1",
+      "private_helper_compatibility": true,
+      "private_imports": [
+        "EndpointBall"
+      ]
     },
     {
       "module": "Trefoil.SplitBandRibbon",
@@ -2028,8 +2286,12 @@
     {
       "module": "Trefoil.TerminalCapClearance",
       "source_sha256": "fd71814a1769976a30eed396af5615b32e1b8835b033b488c077063984c71479",
-      "packaged_sha256": "09a1b264bb0d20c768c6ac581e5688747e2733759ba3766fd59757a1b4d284c8",
-      "private_helper_compatibility": false
+      "packaged_sha256": "d3b51e25a3a7ed38b37e33443d1b1b835c0bb9c5589f90a675b27a74b77d308a",
+      "private_helper_compatibility": false,
+      "private_imports": [
+        "RestoreEndpointSectors",
+        "RestoreTransverseSite"
+      ]
     },
     {
       "module": "Trefoil.TerminalCornerMotion",

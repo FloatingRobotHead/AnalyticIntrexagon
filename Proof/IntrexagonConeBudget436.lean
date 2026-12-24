@@ -3,6 +3,8 @@ module
 public import IntrexagonOrderedCone436
 public import PhysicalEventApproximation
 
+import all PhysicalEventApproximation
+
 @[expose] public section
 
 /-!

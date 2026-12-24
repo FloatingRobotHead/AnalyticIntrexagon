@@ -4,6 +4,8 @@ public import Intrexagon.FixedReturn.AnchoredGeometry
 public import IntrexagonRelativeGraph436
 public import IntrexagonAvailability436
 
+import all IntrexagonRelativeGraph436
+
 @[expose] public section
 
 /-!

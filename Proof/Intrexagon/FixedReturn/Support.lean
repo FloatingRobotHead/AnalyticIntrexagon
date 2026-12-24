@@ -2,6 +2,8 @@ module
 
 public import Intrexagon.FixedReturn.Restoration
 
+import all GoodPlaneExtraction
+
 @[expose] public section
 
 /-!

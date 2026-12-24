@@ -5,6 +5,10 @@ public import Trefoil.BandTwistLocalization
 public import Trefoil.ThinBandSpanningArc
 public import Mathlib.Topology.UrysohnsLemma
 
+import all CrossingBands
+import all Trefoil.BandTwistLocalization
+import all Trefoil.ThinBandSpanningArc
+
 @[expose] public section
 
 set_option backward.privateInPublic true

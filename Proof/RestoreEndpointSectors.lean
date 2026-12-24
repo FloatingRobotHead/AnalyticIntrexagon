@@ -4,6 +4,8 @@ public import TrexagonCompat
 public import RestoreTransverseSite
 public import Mathlib.Analysis.Normed.Module.HahnBanach
 
+import all RestoreTransverseSite
+
 @[expose] public section
 
 namespace Trefoil.OneHole.Extraction

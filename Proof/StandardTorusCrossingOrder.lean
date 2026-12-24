@@ -4,6 +4,8 @@ public import TrexagonCompat
 public import StandardTorusLift
 public import StandardTorusDiagramLift
 
+import all InscribedTrefoilWithHole
+
 @[expose] public section
 
 namespace Trefoil.Diagram.StandardMatch

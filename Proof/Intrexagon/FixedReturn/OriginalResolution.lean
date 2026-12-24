@@ -4,6 +4,8 @@ public import Intrexagon.FixedReturn.PhysicalResolution
 public import Intrexagon.FixedReturn.OrderedMotion
 public import Intrexagon.FixedReturn.ResolutionBall
 
+import all GoodPlaneExtraction
+
 @[expose] public section
 
 /-!

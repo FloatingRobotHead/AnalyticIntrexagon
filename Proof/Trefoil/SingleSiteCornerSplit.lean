@@ -4,6 +4,8 @@ public import TrexagonCompat
 public import RestoreSingleContact
 public import Trexagon
 
+import all TransferGeometry
+
 @[expose] public section
 
 namespace Trefoil.OneHole.Extraction

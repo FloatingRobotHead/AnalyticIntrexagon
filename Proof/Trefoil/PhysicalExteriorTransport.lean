@@ -4,6 +4,9 @@ public import TrexagonCompat
 public import Trefoil.MatchedCrossingExterior
 public import MarkedChordLoss
 
+import all CrossingBands
+import all Trefoil.CutMovie
+
 @[expose] public section
 
 set_option backward.privateInPublic true

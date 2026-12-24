@@ -4,6 +4,9 @@ public import TrexagonCompat
 public import Trefoil.LocalizedSpectatorMarks
 public import Trefoil.AsymmetricSmoothing
 
+import all CrossingBands
+import all Trefoil.AccessiblePhysicalSmoothing
+
 @[expose] public section
 
 namespace Trefoil.OneHole.Extraction

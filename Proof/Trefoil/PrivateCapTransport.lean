@@ -3,6 +3,9 @@ module
 public import TrexagonCompat
 public import Trefoil.CappedPersistence
 
+import all LoopPersistence
+import all Trefoil.CappedSmoothing
+
 @[expose] public section
 
 namespace Trefoil.OneHole.Extraction

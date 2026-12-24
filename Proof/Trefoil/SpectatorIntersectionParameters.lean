@@ -3,6 +3,8 @@ module
 public import TrexagonCompat
 public import Trefoil.SpectatorSphereCuts
 
+import all PhysicalEventApproximation
+
 @[expose] public section
 
 namespace Trefoil.OneHole.Extraction

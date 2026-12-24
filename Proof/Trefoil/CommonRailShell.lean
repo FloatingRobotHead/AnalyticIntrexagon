@@ -3,6 +3,8 @@ module
 public import TrexagonCompat
 public import Trefoil.SphericalRailMotion
 
+import all Trefoil.SphericalRailMotion
+
 @[expose] public section
 
 namespace Trefoil.SplitBand

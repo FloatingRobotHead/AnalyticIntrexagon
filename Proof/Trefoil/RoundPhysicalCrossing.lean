@@ -4,6 +4,10 @@ public import TrexagonCompat
 public import Trefoil.RoundRailGeometry
 public import Trefoil.IsolatedBandSphere
 
+import all Trefoil.FullBandSpanningArc
+import all Trefoil.IsolatedBandSphere
+import all Trefoil.RegularBandSphere
+
 @[expose] public section
 
 namespace Trefoil.OneHole.Extraction

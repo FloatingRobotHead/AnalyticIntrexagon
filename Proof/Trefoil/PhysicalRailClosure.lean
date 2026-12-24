@@ -4,6 +4,9 @@ public import TrexagonCompat
 public import Trefoil.RegularBandSphere
 public import MarkedChordFamily
 
+import all CrossingBands
+import all Trefoil.RegularBandSphere
+
 @[expose] public section
 
 namespace Trefoil.Tangle

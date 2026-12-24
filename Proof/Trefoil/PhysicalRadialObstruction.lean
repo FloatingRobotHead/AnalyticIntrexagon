@@ -4,6 +4,8 @@ public import TrexagonCompat
 public import Trefoil.PhysicalCrossingConvexHulls
 public import Trefoil.RadialSeparatingSphere
 
+import all Trefoil.PhysicalCrossingConvexHulls
+
 @[expose] public section
 
 namespace Trefoil.OneHole.Extraction

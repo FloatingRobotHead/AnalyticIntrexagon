@@ -3,6 +3,10 @@ module
 public import TrexagonCompat
 public import Trefoil.AnchoredLossResolution
 
+import all PhysicalEventApproximation
+import all Trefoil.AnchoredLossResolution
+import all Trefoil.SimultaneousCuts
+
 @[expose] public section
 
 namespace Trefoil.OneHole.Extraction

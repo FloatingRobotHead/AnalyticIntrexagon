@@ -3,6 +3,8 @@ module
 public import TrexagonCompat
 public import Trefoil.CappedSmoothing
 
+import all SplitnessTransfer
+
 @[expose] public section
 
 namespace Trefoil.OneHole.Extraction

@@ -5,6 +5,8 @@ public import PrivateRadialClearance
 public import SplitBandCoreClearance
 public import SplitBandMarkedContraction
 
+import all Trefoil.DisplacedContraction
+
 @[expose] public section
 
 namespace Trefoil.OneHole.Extraction

@@ -4,6 +4,8 @@ public import TrexagonCompat
 public import StandardTorusHeights
 public import StandardTorusProfiles
 
+import all StandardTorusProfiles
+
 @[expose] public section
 
 set_option backward.privateInPublic true

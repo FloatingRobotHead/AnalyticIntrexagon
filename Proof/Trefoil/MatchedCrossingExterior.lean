@@ -4,6 +4,9 @@ public import TrexagonCompat
 public import Trefoil.SpanningArcCrossing
 public import Trefoil.CappedSmoothing
 
+import all CrossingBands
+import all Trefoil.CappedSmoothing
+
 @[expose] public section
 
 namespace Trefoil.Tangle

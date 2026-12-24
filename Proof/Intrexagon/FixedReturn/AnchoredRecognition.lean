@@ -3,6 +3,9 @@ module
 public import Intrexagon.FixedReturn.AnchoredConeGeometry
 public import NondevelopableTemplate
 
+import all GoodPlaneExtraction
+import all SixSourceResolutions
+
 @[expose] public section
 
 /-!

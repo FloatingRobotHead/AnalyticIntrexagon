@@ -2,6 +2,8 @@ module
 
 public import Intrexagon.FixedReturn.PreparationStatus
 
+import all PhysicalEventApproximation
+
 @[expose] public section
 
 /-!

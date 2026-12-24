@@ -3,6 +3,8 @@ module
 public import TrexagonCompat
 public import InscribedTrefoilWithHole
 
+import all InscribedTrefoilWithHole
+
 @[expose] public section
 
 namespace Trefoil.OneHole

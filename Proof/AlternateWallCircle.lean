@@ -4,6 +4,8 @@ public import TrexagonCompat
 public import AlternateWallComponents
 public import Mathlib.Topology.Instances.AddCircle.Real
 
+import all AlternateWallComponents
+
 @[expose] public section
 
 namespace Trefoil.Tangle

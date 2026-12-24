@@ -5,6 +5,9 @@ public import IntrexagonContactOrder436
 public import IntrexagonRadialChart436
 public import IntrexagonOriginalArcCone436
 
+import all GoodPlaneExtraction
+import all PhysicalEventApproximation
+
 @[expose] public section
 
 /-!

@@ -3,6 +3,8 @@ module
 public import Intrexagon.FixedReturn.PreparationCones
 public import Trefoil.PhysicalTransition
 
+import all PhysicalEventApproximation
+
 @[expose] public section
 
 /-!

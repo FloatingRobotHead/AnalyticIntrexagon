@@ -3,6 +3,8 @@ module
 public import TrexagonCompat
 public import Trefoil.SmoothingIsotopy
 
+import all Trefoil.SmoothingIsotopy
+
 @[expose] public section
 
 set_option backward.privateInPublic true

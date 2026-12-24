@@ -4,6 +4,10 @@ public import TrexagonCompat
 public import Trefoil.RegularRailSphere
 public import Trefoil.Tube
 
+import all CrossingBands
+import all Trefoil.FullBandSpanningArc
+import all Trefoil.RegularRailSphere
+
 @[expose] public section
 
 namespace Trefoil.Tangle

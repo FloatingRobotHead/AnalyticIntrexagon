@@ -3,6 +3,8 @@ module
 public import TrexagonCompat
 public import Trefoil.SpectatorHeightWindows
 
+import all CrossingBands
+
 @[expose] public section
 
 namespace Trefoil.OneHole.Extraction

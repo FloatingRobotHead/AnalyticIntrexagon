@@ -4,6 +4,10 @@ public import TrexagonCompat
 public import Trefoil.CommonRailShell
 public import Trefoil.CrossingBandShell
 
+import all CrossingBands
+import all Trefoil.BandTwistLocalization
+import all Trefoil.FullBandSpanningArc
+
 @[expose] public section
 
 namespace Trefoil.Tangle

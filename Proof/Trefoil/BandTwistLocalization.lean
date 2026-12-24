@@ -4,6 +4,8 @@ public import TrexagonCompat
 public import CrossingBands
 public import StandardTorusRadial
 
+import all CrossingBands
+
 @[expose] public section
 
 set_option backward.privateInPublic true

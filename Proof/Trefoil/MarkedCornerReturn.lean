@@ -3,6 +3,8 @@ module
 public import TrexagonCompat
 public import Trefoil.CornerFootSlide
 
+import all RestoreTransverseSite
+
 @[expose] public section
 
 namespace Trefoil.OneHole.Extraction

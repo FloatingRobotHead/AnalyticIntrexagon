@@ -3,6 +3,9 @@ module
 public import TrexagonCompat
 public import Trefoil.PrivateCapTransport
 
+import all LoopPersistence
+import all Trefoil.CentralPrivateSmoothing
+
 @[expose] public section
 
 namespace Trefoil.OneHole.Extraction

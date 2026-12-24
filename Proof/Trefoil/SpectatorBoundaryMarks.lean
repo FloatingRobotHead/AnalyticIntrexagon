@@ -3,6 +3,8 @@ module
 public import TrexagonCompat
 public import Trefoil.AccessiblePhysicalSmoothing
 
+import all Trefoil.AccessiblePhysicalSmoothing
+
 @[expose] public section
 
 namespace Trefoil.Tangle.MarkedCrossingChart

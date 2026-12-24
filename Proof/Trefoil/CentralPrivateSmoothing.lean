@@ -5,6 +5,9 @@ public import Trefoil.TerminalCornerMotion
 public import Trefoil.PrivateCutMotion
 public import Trefoil.SingleSitePhysicalSplit
 
+import all SplitnessTransfer
+import all Trefoil.SingleSiteCornerSplit
+
 @[expose] public section
 
 namespace Trefoil.Tangle.MarkedCrossingChart

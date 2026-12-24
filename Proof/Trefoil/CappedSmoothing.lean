@@ -3,6 +3,11 @@ module
 public import TrexagonCompat
 public import Trefoil.IsolatedCappedStrips
 
+import all MarkedChordSmoothingMovie
+import all SplitnessTransfer
+import all Trefoil.CentralPrivateSmoothing
+import all Trefoil.PrivateCutMotion
+
 @[expose] public section
 
 namespace Trefoil.OneHole.Extraction

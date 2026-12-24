@@ -3,6 +3,9 @@ module
 public import Intrexagon.FixedReturn.AnchoredCorner
 public import SmoothedDiskPiercing
 
+import all GoodPlaneExtraction
+import all SixSourceResolutions
+
 @[expose] public section
 
 /-!
