@@ -92,7 +92,8 @@
   {
     "module": "Clock",
     "source_sha256": "f4b21bb6351b5aae0a5c5a054116bf23b751a18631b7b60c8153ce40c88909ea",
-    "packaged_sha256": "23a6871ade8e1c6408cd5136bdf78e46b623c1a3560150697209c7cdfc320adb"
+    "packaged_sha256": "a518b667cc05ddf791199e0d0d4fe87828c9e745a1a749c77b9a18a4bbb18b07",
+    "migration_note": "Explicit Mathlib import for StrictMonoOn.union."
   },
   {
     "module": "ClosedDeletionModels",

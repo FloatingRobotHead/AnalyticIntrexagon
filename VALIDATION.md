@@ -8,9 +8,10 @@ expected to contain exactly three proof holes, one for each target theorem.
 The analytic Intrexagon source was previously built and passed Palomar's
 mechanical preflight as a separate submission. The original 4d/comparator
 development also compiled with Lean 4.36.0, and the comparator's exported
-proof passed default and paranoid Lean kernel replays. Those are separate
-checks of the source developments, not a report of a successful combined
-submission preflight. The combined module migration and verification must
+proof passed default and paranoid Lean kernel replays. The three final theorem interfaces were also elaborated together against the
+original verified developments, and each reported only propext,
+Classical.choice and Quot.sound. These are checks of the source developments
+and interfaces, not a report of a successful combined submission preflight. The combined module migration and verification must
 pass before submitting this candidate.
 
 The original proof source is retained under Proof/. The provenance manifests

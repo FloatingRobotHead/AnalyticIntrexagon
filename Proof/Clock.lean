@@ -1,6 +1,7 @@
 module
 
 public import Compression
+public import Mathlib.Order.Monotone.Union
 
 @[expose] public section
 namespace KnotRemanence.Matched
