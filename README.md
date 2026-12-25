@@ -4,15 +4,15 @@
 
 ### Analytic Intrexagon theorem
 
-Every nontrivial regular real-analytic knot K in ℝ³ contains six distinct points in cyclic order such that joining consecutive points, including the last to the first, gives an embedded hexagonal trefoil of either handedness. Nontrivial means that K is not ambient isotopic to a round circle.
+Every nontrivial regular real-analytic knot in ℝ³ contains six distinct points in cyclic order whose consecutive straight chords form an embedded hexagonal trefoil of either handedness.
 
 ### 4d-vertex theorem
 
-Let d ≥ 1 be an integer and let v be a Vassiliev invariant of oriented knots of order at most d, taking values in an arbitrary abelian group. If K is a regular real-analytic oriented knot in ℝ³ with v(K) ≠ v(unknot), then K contains an embedded inscribed polygon P with n vertices, where 3 ≤ n ≤ 4d, such that v(P) ≠ v(unknot). Moreover, one can successively insert one new point of K into P in cyclic order to obtain an embedded inscribed polygon with every larger number of vertices. All of these polygons have the same oriented ambient-isotopy type as P and remain distinguished from the unknot by v.
+If a regular real-analytic knot is distinguishable from the unknot by a Vassiliev invariant of order at most d, where d ≥ 1, then one can choose at most 4d points on the knot whose consecutive straight chords form an embedded polygon distinguishable from the unknot by that same invariant. Successive insertions of original knot points preserve the polygon’s oriented knot type for every larger vertex count.
 
 ### Comparator theorem
 
-Let d ≥ 1 be an integer and let v be a Vassiliev invariant of oriented knots of order at most d, taking values in an arbitrary abelian group. Let K and L be regular real-analytic oriented knots in ℝ³, neither contained in an affine plane, with v(K) ≠ v(L). For any fixed orientation-preserving homeomorphism from the parameter circle of K to that of L, one can choose exactly 4d distinct points on K in cyclic order. Joining consecutive points on K, and separately joining their prescribed partners on L, including both closing edges, produces embedded polygons P and Q satisfying v(P) ≠ v(Q). The correspondence is fixed before the points are chosen.
+If two nonplanar, regular real-analytic knots are distinguishable by a Vassiliev invariant of order at most d, where d ≥ 1, then, for any fixed orientation-preserving homeomorphism between their parameter circles, one can choose exactly 4d corresponding points on each knot whose consecutive straight chords form embedded polygons distinguishable by that same invariant.
 
 ## Authors
 
