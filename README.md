@@ -43,13 +43,4 @@ Let d ≥ 1 be an integer and let v be a Vassiliev invariant of oriented knots o
 
 ## Development and use of AI
 
-The initial concept came from a biological collaboration in which we investigated
-how frequently inscribed hexagonal trefoils appear in knots, with the goal of
-developing methods to identify knotting in cellular genomes. As part of this
-work, we searched online knot databases and found that every nontrivial knot
-we examined contained an inscribed hexagonal trefoil. We then used Claude
-Fable, ChatGPT Astra 6.2, and ChatGPT Astra 6.3 to develop proofs and formalize
-them in Lean. Early versions combined arguments by the authors and ChatGPT.
-In later work, we used ChatGPT to develop substantive mathematical proofs
-and formalize them. OpenAI Codex assisted with this submission package.
-The comparator proof was completed using ChatGPT with the existing 4d formalization.
+The initial concept came from a biological collaboration in which we investigated how frequently inscribed hexagonal trefoils appear in knots, with the goal of developing methods to identify knotting in cellular genomes. As part of this work, we searched online knot databases and found that every nontrivial knot we examined contained an inscribed hexagonal trefoil. We then used Claude Fable, ChatGPT Astra 6.2, and ChatGPT Astra 6.3 to develop proofs and formalize them in Lean. We combined arguments by the authors and ChatGPT to create the final results.
