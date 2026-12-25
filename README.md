@@ -39,8 +39,6 @@ Let d ≥ 1 be an integer and let v be a Vassiliev invariant of oriented knots o
 - David Weisz
 - Katharine Yao
 
-The Vassiliev order condition used in the last two theorems is the vanishing of the alternating sum of the invariant over all 2^(d+1) signed resolutions of a smooth periodic immersion with exactly d+1 ordinary transverse double points, for sufficiently small support widths and then sufficiently small transverse displacements, whenever all the resolved curves are embeddings. Oriented knot invariants are invariant under ambient isotopy and orientation-preserving changes of parametrization.
-
 [Challenge.lean](Challenge.lean) contains the three statements and their definitions, importing only Mathlib. [Solution.lean](Solution.lean) proves them.
 
 ## Development and use of AI
